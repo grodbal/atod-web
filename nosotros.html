@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - ATOD</title>
+    <meta name="description" content="Conoce la historia, misión y equipo de ATOD. Más de 25 años brindando reparación, instalación y asesoría especializada en unidades dentales en Perú.">
+    <meta name="keywords" content="servicio técnico dental, reparación unidades dentales, historia ATOD, mantenimiento odontológico">
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:title" content="Sobre Nosotros - ATOD Asistencia Técnica Odontológica">
+    <meta property="og:description" content="25 años de experiencia en el mantenimiento y reparación de equipos odontológicos.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link rel="icon" href="img/logos/logo- favicon-100.jpg" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="mainHeader">
+    <div class="header-container">
+        <div class="logo-section">
+            <a href="index.html" class="logo-link" aria-label="Ir a inicio">
+            <img src="img/logos/logo-solo.jpg" alt="Logo Asistencia Técnica Odontológica" class="logo">
+            </a>
+            <div class="company-text">
+            <span class="line1">Asistencia</span>
+            <span class="line2">Técnica</span>
+            <span class="line3">Odontológica</span>
+            <span class="line4">Diseño</span>
+            </div>
+        </div>
+       <nav class="main-nav" itemscope itemtype="https://schema.org/SiteNavigationElement" role="navigation" aria-label="Navegación principal">
+            <button class="mobile-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active" data-page="inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="nosotros.html" class="nav-link" data-page="nosotros">Nosotros</a>
+                </li>
+
+                <!-- ===== SERVICIO CON SUB-SUBMENÚ ===== -->
+                <li class="nav-item has-dropdown">
+                    <a href="servicios.html" class="nav-link" data-page="servicios" aria-haspopup="true" aria-expanded="false">
+                        Servicio</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de servicios" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                  
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de servicios">
+
+                        <!-- Reparación -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="reparacion">
+                                Reparación
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de reparación">
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-unidades-odont.html" role="menuitem">Reparación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-compresoras.html" role="menuitem">Reparación de compresoras</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-piezas-mano.html" role="menuitem">Reparación de piezas de mano</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-perifericos.html" role="menuitem">Reparación de periféricos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Mantenimiento -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="mantenimiento">
+                                Mantenimiento
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de mantenimiento">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-mantenimiento.html" role="menuitem">Mantenimientos</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repotenciacion.html" role="menuitem">Repotenciación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="retapizado-sillones.html" role="menuitem">Retapizados de sillones</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repuestos-venta-instalacion.html" role="menuitem">Repuestos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Elaboración -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="elaboracion">
+                                Elaboración
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de elaboración">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-elaboracion-centro-estudio.html" role="menuitem">Elaboración centro de estudios</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-muebles-melamina.html" role="menuitem">Elaboración módulos de melamina</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio_fabricacion_cobertor.html" role="menuitem">Elaboración cobertor acústico</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servico_tablero_electrico.html" role="menuitem">Elaboración de tablero eléctrico</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <!-- ===== PLANES CON SUBMENÚ ===== -->
+                <!--<li class="nav-item has-dropdown">
+                    <a href="planes.html" class="nav-link" data-page="planes" aria-haspopup="true" aria-expanded="false">
+                        Planes</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de planes" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                    
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de planes">
+                        <li class="dropdown-item">
+                            <a href="plan-mantenimiento.html" role="menuitem" data-service="planes">Planes de mantenimientos</a>
+                        </li>
+                        <li class="dropdown-item">
+                            <a href="membresia.html" role="menuitem" data-service="membresia">Membresía</a>
+                        </li>
+                    </ul>
+                </li>-->
+
+                <li class="nav-item">
+                    <a href="galeria.html" class="nav-link" data-page="galeria">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="clientes.html" class="nav-link" data-page="clientes">Clientes</a>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="cursos.html" class="nav-link" data-page="cursos" aria-haspopup="true" aria-expanded="false">
+                        Cursos</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de cursos" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu" role="menu" aria-label="Submenú de cursos">
+                              <li class="dropdown-item">
+                                  <a href="Curso-unidad-odontologica.html" role="menuitem" data-service="reparacion">Curso de unidad odontológica</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-compresora-dental.html" role="menuitem" data-service="reparacion">Curso de compresora dental</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-reparacion-pieza-mano.html" role="menuitem" data-service="reparacion">Curso de piezas de mano</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-perifericos.html" role="menuitem" data-service="reparacion">Curso equipos periféricos</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-Diseño-tecnico-ergonomia.html" role="menuitem" data-service="reparacion">Curso Diseño técnico y ergonomía</a>
+                              </li>
+                        </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link" data-page="blog">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contacto.html" class="nav-link" data-page="contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- ===== CABECERA HERO ===== -->
+  <!-- HERO -->
+        <section class="hero-nosotros" aria-labelledby="hero-title">
+            <h1 class="hero-title-nosotros">Nosotros</h1>
+            <!--<a href="#history" class="btn-nosotros">Conoce nuestra historia</a>-->
+        </section>
+
+<!--========================================================================================================================================-->
+<!-- Breadcrumb -->
+            <nav aria-label="breadcrumb" class="breadcrumb">
+                <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <a itemprop="item" href="index.html">
+                            <span itemprop="name">Inicio</span>
+                        </a>
+                        <meta itemprop="position" content="1">
+                    </li>
+                    <li class="separator">/</li>
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <span itemprop="name">Nosotros</span>
+                        <meta itemprop="position" content="2" >
+                    </li>
+                </ol>
+            </nav>
+
+
+
+
+  <!-- ===== SECCIÓN ACERCA DE NOSOTROS ===== -->
+  <div class="about-nosotros">
+                        <article class="about-content">
+                        <h2 id="about-title">¿Quiénes Somos?</h2>
+                        <p><strong>ATOD Asistencia Técnica Odontológica & Desing</strong> con mas de 25 años de experiencia al servicio de la odontología. Somos una empresa especializada en servicios técnicos odontológicos, dedicada al mantenimiento, reparación, instalación, asesoría y desarrollo de proyectos para equipamiento dental.</p>
+                        <p>Nuestra experiencia comenzó con un intenso entrenamiento que recibimos de una reconocida marca odontológica brasileña y, con el paso de los años, ese conocimiento se fortaleció trabajando con diferentes marcas, tecnologías y tipos de unidades odontológicas.</p>
+                        <p>Esta trayectoria nos ha permitido desarrollar un conocimiento técnico basado principalmente en la experiencia de campo, participando en proyectos, instalaciones, reparaciones y soluciones adaptadas a las necesidades de cada cliente.</p>
+                        <p>Hoy, nuestra principal fortaleza es la confianza que hemos construido durante todos estos años. Clientes que conocen nuestra forma de trabajar y que continúan confiando en nuestros servicios son el mejor respaldo de nuestro compromiso.</p>
+                        <p>Trabajamos con seriedad, responsabilidad y transparencia, porque sabemos que detrás de cada equipo odontológico existe un profesional que necesita contar con un servicio técnico confiable.
+                        </p>
+                        </article>
+                        <figure class="about-image">
+                        <img src="img/imagenes-nosotros-inicio/imagen3.fw.png" 
+                            alt="Equipo de trabajo colaborando en oficina moderna" 
+                            loading="lazy" 
+                            width="800" 
+                            height="800">
+                        </figure>
+  </div>
+
+<!--=======================================================================================================================================================-->
+ <section class="valores-empresa" aria-labelledby="titulo-valores">
+  <div class="contenedor-valores">
+    <h2 id="titulo-valores" class="titulo-seccion">Nuestros Valores</h2>
+    
+    <div class="cuadricula-valores">
+      <!-- Misión -->
+      <article class="tarjeta-valor">
+        <div class="icono-valor" aria-hidden="true">⚙️</div>
+        <h3 class="subtitulo-valor">Nuestra Misión</h3>
+        <p class="texto-valor">
+          Brindar servicios técnicos odontológicos profesionales, confiables y responsables, ofreciendo soluciones en mantenimiento, reparación, instalación, asesoría y desarrollo de proyectos para equipamiento dental.
+          <br>
+          Trabajamos con experiencia y compromiso para ayudar a nuestros clientes a mantener sus equipos en óptimas condiciones, prolongar su vida útil y garantizar un funcionamiento seguro y eficiente.
+          <br>
+          “No solo reparamos equipos; construimos relaciones de confianza que perduran en el tiempo.”
+        </p>
+      </article>
+
+      <!-- Visión -->
+      <article class="tarjeta-valor">
+        <div class="icono-valor" aria-hidden="true">👁️</div>
+        <h3 class="subtitulo-valor">Nuestra Visión</h3>
+        <p class="texto-valor">
+        Ser una empresa referente en servicios técnicos odontológicos, reconocida por nuestra experiencia, confiabilidad y capacidad para brindar soluciones integrales a profesionales, clínicas e instituciones del sector.
+        <br>
+        Buscamos continuar creciendo, incorporando nuevos conocimientos y tecnologías, manteniendo siempre la calidad del servicio y la confianza que nuestros clientes han depositado en nosotros durante años.
+        </p>
+      </article>
+
+      <!-- Valores -->
+      <article class="tarjeta-valor">
+        <div class="icono-valor" aria-hidden="true">🛡️</div>
+        <h3 class="subtitulo-valor">Valores Fundamentales</h3>
+        <ul class="lista-valores">
+          <li><strong>Compromiso:</strong> Nos involucramos en cada servicio con responsabilidad, buscando que cada trabajo sea realizado de manera cuidadosa y orientada a una solución duradera.</li>
+          <li><strong>Confianza:</strong> Construimos relaciones a largo plazo basadas en la honestidad, la transparencia y el cumplimiento de nuestros compromisos.</li>
+          <li><strong>Responsabilidad:</strong> Entendemos la importancia de que un equipo odontológico funcione correctamente. Por eso asumimos cada intervención con seriedad y responsabilidad técnica.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+<!--+=====================================================================================================================================================-->
+<!-- ESTADÍSTICAS -->
+        <section class="reveal">
+            <div class="stats">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="25">0</h3>
+                        <p>Años de Experiencia</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="1200">0</h3>
+                        <p>Reparaciones Exitosas</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="450">0</h3>
+                        <p>Clientes Satisfechos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+<!--=====================================================================================================================================================-->
+<!-- HITOS (TIMELINE) -->
+        <section class="reveal" aria-labelledby="timeline-title">
+            <h2 class="section-title" id="timeline-title">Nuestros Hitos</h2>
+            <p class="section-subtitle">Un camino de crecimiento y mejora continua.</p>
+            <div class="timeline">
+                <div class="timeline-item timeline-left">
+                    <div class="timeline-content">
+                        <h3>2001 - Iniciación</h3>
+                        <p class="hitos-parrafo">Nuestros inicios estuvieron vinculados al conocimiento y servicio de una reconocida marca de equipamiento odontológico brasileña. Esta etapa nos permitió adquirir las primeras bases técnicas y comprender de cerca el funcionamiento de las unidades odontológicas.</p>
+                    </div>
+                </div>
+                <div class="timeline-item timeline-right">
+                    <div class="timeline-content">
+                        <h3>2008 - Desarrollo</h3>
+                        <p class="hitos-parrafo">Con los años ampliamos nuestros conocimientos trabajando con diferentes marcas, modelos y tecnologías. Participamos en instalaciones, reparaciones, mantenimiento, asesorías y desarrollo de proyectos odontológicos, construyendo una experiencia basada en el trabajo real de campo.</p>
+                    </div>
+                </div>
+                <div class="timeline-item timeline-left">
+                    <div class="timeline-content">
+                        <h3>2018 - Repotenciación de unidades</h3>
+                        <p class="hitos-parrafo">Nuestra experiencia nos llevó a desarrollar soluciones de repotenciación y recuperación de unidades odontológicas, buscando mejorar su funcionamiento, renovar componentes y prolongar su vida útil, ofreciendo alternativas técnicas frente a la necesidad de adquirir un equipo nuevo.</p>
+                    </div>
+                </div>
+                <div class="timeline-item timeline-right">
+                    <div class="timeline-content">
+                        <h3>2026 - Educación Técnica</h3>
+                        <p class="hitos-parrafo">Después de años de experiencia práctica, decidimos convertir nuestro conocimiento en formación. Creamos programas de capacitación técnica en mantenimiento y reparación de equipos odontológicos, combinando teoría con práctica para transmitir conocimientos que nacen de la experiencia en campo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+  <!--=================================================================================================================================================-->
+<!-- NUESTRO EQUIPO -->
+<section class="equipo-atod" aria-label="Nuestro Equipo">
+    <div class="equipo-atod__container">
+
+      <div class="equipo-atod__header">
+        <h2>Nuestro Equipo</h2>
+        <p>Conoce a los profesionales que hacen posible cada reparación con excelencia y dedicación.</p>
+      </div>
+
+      <div class="equipo-atod__grid" role="list">
+
+        <article class="equipo-card" >
+          <figure class="equipo-card__figure">
+            <img src="img/Nuestro-equipo/imagen5A.jpg" alt="Wilfredo Rodriguez, Director Técnico de ATOD" loading="lazy">
+            <div class="equipo-card__overlay">
+              <a href="#" aria-label="LinkedIn de Carlos Mendoza"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="Correo de Carlos Mendoza"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+              <a href="#" aria-label="WhatsApp de Carlos Mendoza"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+            </div>
+          </figure>
+          <div class="equipo-card__info">
+            <h3>Wilfredo Rodriguez</h3>
+            <span class="equipo-card__cargo">Director Técnico</span>
+            <p>Técnico con 28 años de experiencia en reparación de equipos odontológicos.</p>
+            <!--<div class="equipo-card__social">
+              <a href="#" aria-label="LinkedIn de Carlos Mendoza"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="Correo de Carlos Mendoza"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+              <a href="#" aria-label="WhatsApp de Carlos Mendoza"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+            </div>-->
+          </div>
+        </article>
+
+        <article class="equipo-card">
+          <figure class="equipo-card__figure">
+            <img src="img/Nuestro-equipo/imagen2A.jpg" alt="Laura Vargas, Especialista en Piezas de Mano" loading="lazy">
+            <div class="equipo-card__overlay">
+              <a href="#" aria-label="LinkedIn de Laura Vargas"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="Correo de Laura Vargas"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+              <a href="#" aria-label="WhatsApp de Laura Vargas"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+            </div>
+          </figure>
+          <div class="equipo-card__info">
+            <h3>Carmen Baldassari</h3>
+            <span class="equipo-card__cargo">Secretaria</span>
+            <p>Experta en gestion empresarial y trato con el cliente.</p>
+           <!-- <div class="equipo-card__social">
+              <a href="#" aria-label="LinkedIn de Laura Vargas"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="Correo de Laura Vargas"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+              <a href="#" aria-label="WhatsApp de Laura Vargas"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+            </div>-->
+          </div>
+        </article>
+
+        <article class="equipo-card" >
+          <figure class="equipo-card__figure">
+            <img src="img/Nuestro-equipo/imagen7.jpg" alt="Jhonar Quispe, Técnico operativo" loading="lazy">
+            <div class="equipo-card__overlay">
+              <a href="#" aria-label="LinkedIn de Andrés Rivera"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="Correo de Andrés Rivera"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+              <a href="#" aria-label="WhatsApp de Andrés Rivera"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+            </div>
+          </figure>
+          <div class="equipo-card__info">
+            <h3>Jhonar Quispe</h3>
+            <span class="equipo-card__cargo">Tecnico de campo</span>
+            <p>Tecnico con varios años de xperiencia en la reparación de Unidades odontológicas</p>
+            <!--<div class="equipo-card__social">
+              <a href="#" aria-label="LinkedIn de Andrés Rivera"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="Correo de Andrés Rivera"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+              <a href="#" aria-label="WhatsApp de Andrés Rivera"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+            </div>-->
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!--========================================================================================================================================-->
+  <!-- CTA FINAL -->
+        <section class="cta-section reveal-necesitas" aria-labelledby="cta-title">
+            <h2 id="cta-title">¿Necesitas soporte técnico inmediato?</h2>
+            <p class="cta-parrafo">No dejes que una falla detenga tu clínica. Conversemos sobre cómo podemos ayudarte.</p>
+            <br>
+            <a href="contacto.html" class="btn">Contáctanos Hoy</a>
+            <a href="servicios.html" class="btn btn-outline" style="margin-left: 1rem;">Ver Nuestros Servicios</a>
+        </section>
+
+  
+ <!--=========================================================================================================================================-->
+  <!-- CARRUSEL LOGO -->
+ <section class="marcas-atod" aria-label="Marcas con las que trabajamos">
+    <div class="marcas-atod__header">
+      <h2>Marcas con las que trabajamos</h2>
+      <p>Repuestos originales y compatibles con las principales marcas del mercado odontológico.</p>
+    </div>
+
+    <div class="marcas-atod__wrapper">
+      <div class="marcas-atod__track" id="marquesinaTrack" role="list">
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+          <!---DUPLICADO DE LOGOS-->
+           <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+      </div>
+    </div>
+  </section>
+
+  <!--=============================================================================================================================-->
+  <!-- Footer -->
+<footer class="footer">
+    <div class="footer-background">
+        <img src="img/footer-bg.png" alt="Footer Background">
+    </div>
+    
+    <div class="footer-content">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo y descripción -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="img/logos/logo-de-tu-sitio2.png" alt="Logo Empresa">
+                    </div>
+                    <div class="footer-description">
+                        <p>ATOD Asistencia Técnica Odontológica. Respaldo técnico y confianza para tu consultorio con más de 25 años de experiencia, con soporte técnico odontológico especializado. Póngase en contacto con nosotros.</p>
+                    </div>
+                </div>
+                
+                 <!-- Columna 2: Menú -->
+<div class="footer-column">
+    <h2 class="footer-title">Menú</h2>
+    <nav class="footer-menu" aria-label="Menú del pie de página">
+        <ul>
+            <li><a href="index.html" class="footer-link">Inicio</a></li>
+            <li><a href="nosotros.html" class="footer-link">Nosotros</a></li>
+            <li><a href="servicios.html" class="footer-link">Servicios</a></li>
+            <li><a href="galeria.html" class="footer-link">Galería</a></li>
+            <li><a href="clientes.html" class="footer-link">Clientes</a></li>
+             <li><a href="cursos.html" class="footer-link">Cursos</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+        </ul>
+    </nav>
+</div>
+
+                <!-- Columna 3: Contacto -->
+                <div class="footer-column">
+                    <h2 class="footer-title">Contacto</h2>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Lima - Perú</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contact-text">+51 904105051</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <a href="mailto:info@empresa.com" class="contact-link">info@empresa.com</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna 4: Suscripción -->
+                <div class="footer-column">
+                    <h2 class="footer-title">Suscríbete</h2>
+                    <div class="footer-newsletter">
+                        <p class="newsletter-text">Recibe las últimas noticias y ofertas especiales</p>
+                        <form id="newsletter-form" class="newsletter-form">
+                            <div class="form-group">
+                                <input 
+                                    type="email" 
+                                    id="email-subscribe" 
+                                    class="newsletter-input" 
+                                    placeholder="Tu correo electrónico"
+                                    required
+                                    aria-label="Correo electrónico para suscripción"
+                                >
+                                <button type="submit" class="newsletter-button">
+                                    Suscribirse
+                                </button>
+                            </div>
+                            <div class="privacy-checkbox">
+                                <input type="checkbox" id="privacy-check" required>
+                                <label for="privacy-check">
+                                    Acepto la <a href="politica-privacidad.html" target="_blank">Política de Privacidad</a> y los <a href="terminos-condiciones.html" target="_blank">Términos y Condiciones</a>
+                                </label>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 ATOD - Asistencia técnica odontológica. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="politica-privacidad.html">Política de Privacidad</a>
+                        <span>|</span>
+                        <a href="terminos-condiciones.html">Términos y Condiciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- ===== BOTÓN SUBIR ===== -->
+  <button class="btn-subir" id="btnSubir" aria-label="Volver al inicio de la página" title="Volver arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+<script src="js/main.js"></script>
+
+</body>
+</html>

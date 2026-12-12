@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - ATOD</title>
+   <meta name="description" content="¿Necesitas reparar tu unidad dental o agendar un mantenimiento? Contáctanos. Formulario de solicitud rápido y información directa de nuestros técnicos.">
+    <meta name="keywords" content="contacto técnico dental, solicitar reparación dental, mantenimiento odontológico, email servicio técnico">
+    <!-- Open Graph para SEO -->
+    <meta property="og:title" content="Contáctanos - Asistencia Técnica Odontológica">
+    <meta property="og:description" content="Envíanos tu solicitud de reparación o mantenimiento. Respuesta inmediata.">
+     <link rel="icon" href="img/logos/logo- favicon-100.jpg" type="image/jpg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header id="mainHeader">
+    <div class="header-container">
+        <div class="logo-section">
+            <a href="index.html" class="logo-link" aria-label="Ir a inicio">
+            <img src="img/logos/logo-solo.jpg" alt="Logo Asistencia Técnica Odontológica" class="logo">
+            </a>
+            <div class="company-text">
+            <span class="line1">Asistencia</span>
+            <span class="line2">Técnica</span>
+            <span class="line3">Odontológica</span>
+            <span class="line4">Diseño</span>
+            </div>
+
+        </div>
+       
+        <nav class="main-nav" itemscope itemtype="https://schema.org/SiteNavigationElement" role="navigation" aria-label="Navegación principal">
+            <button class="mobile-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active" data-page="inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="nosotros.html" class="nav-link" data-page="nosotros">Nosotros</a>
+                </li>
+
+                <!-- ===== SERVICIO CON SUB-SUBMENÚ ===== -->
+                <li class="nav-item has-dropdown">
+                    <a href="servicios.html" class="nav-link" data-page="servicios" aria-haspopup="true" aria-expanded="false">
+                        Servicio</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de servicios" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                  
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de servicios">
+
+                        <!-- Reparación -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="reparacion">
+                                Reparación
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de reparación">
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-unidades-odont.html" role="menuitem">Reparación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-compresoras.html" role="menuitem">Reparación de compresoras</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-piezas-mano.html" role="menuitem">Reparación de piezas de mano</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-perifericos.html" role="menuitem">Reparación de periféricos</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <!-- Mantenimiento -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="mantenimiento">
+                                Mantenimiento
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de mantenimiento">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-mantenimiento.html" role="menuitem">Mantenimientos</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repotenciacion.html" role="menuitem">Repotenciación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="retapizado-sillones.html" role="menuitem">Retapizados de sillones</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repuestos-venta-instalacion.html" role="menuitem">Repuestos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Elaboración -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="elaboracion">
+                                Elaboración
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de elaboración">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-elaboracion-centro-estudio.html" role="menuitem">Elaboración centro de estudios</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-muebles-melamina.html" role="menuitem">Elaboración módulos de melamina</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio_fabricacion_cobertor.html" role="menuitem">Elaboración cobertor acústico</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servico_tablero_electrico.html" role="menuitem">Elaboración de tablero eléctrico</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <!-- ===== PLANES CON SUBMENÚ ===== -->
+                <!--<li class="nav-item has-dropdown">
+                    <a href="planes.html" class="nav-link" data-page="planes" aria-haspopup="true" aria-expanded="false">
+                        Planes</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de planes" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                  
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de planes">
+                        <li class="dropdown-item">
+                            <a href="plan-mantenimiento.html" role="menuitem" data-service="planes">Planes de mantenimientos</a>
+                        </li>
+                        <li class="dropdown-item">
+                            <a href="membresia.html" role="menuitem" data-service="membresia">Membresía</a>
+                        </li>
+                    </ul>
+                </li>-->
+
+                <li class="nav-item">
+                    <a href="galeria.html" class="nav-link" data-page="galeria">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="clientes.html" class="nav-link" data-page="clientes">Clientes</a>
+                </li>
+               <li class="nav-item has-dropdown">
+                    <a href="cursos.html" class="nav-link" data-page="cursos" aria-haspopup="true" aria-expanded="false">
+                        Cursos</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de cursos" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu" role="menu" aria-label="Submenú de cursos">
+                              <li class="dropdown-item">
+                                  <a href="Curso-unidad-odontologica.html" role="menuitem" data-service="reparacion">Curso de unidad odontológica</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-compresora-dental.html" role="menuitem" data-service="reparacion">Curso de compresora dental</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-reparacion-pieza-mano.html" role="menuitem" data-service="reparacion">Curso de piezas de mano</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-perifericos.html" role="menuitem" data-service="reparacion">Curso equipos periféricos</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-Diseño-tecnico-ergonomia.html" role="menuitem" data-service="reparacion">Curso Diseño técnico y ergonomía</a>
+                              </li>
+                        </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link" data-page="blog">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contacto.html" class="nav-link" data-page="contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- ===== CABECERA HERO ===== -->
+  <!-- HERO -->
+        <section class="hero-contacto" aria-labelledby="hero-title">
+            <h1 class="hero-title-contacto">Contacto</h1>
+            <!--<a href="#history" class="btn-nosotros">Conoce nuestra historia</a>-->
+        </section>
+
+<!--========================================================================================================================================-->
+<!-- Breadcrumb -->
+            <nav aria-label="breadcrumb" class="breadcrumb">
+                <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <a itemprop="item" href="index.html">
+                            <span itemprop="name">Inicio</span>
+                        </a>
+                        <meta itemprop="position" content="1">
+                    </li>
+                    <li class="separator">/</li>
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <span itemprop="name">Contacto</span>
+                        <meta itemprop="position" content="2" >
+                    </li>
+                </ol>
+            </nav>
+
+<!--===========================================================================================================================================-->    
+<!--CONTACTO-->
+<!-- Sección Semántica para SEO -->
+    <section id="contacto" class="contacto-seccion" aria-labelledby="contacto-titulo">
+        <div class="contacto-contenedor">
+            
+            <div class="contacto-header">
+                <h2 id="contacto-titulo" class="contacto-titulo">Contáctanos</h2>
+                <p class="contacto-subtitulo">¿Tienes una urgencia técnica o necesitas un presupuesto? Envíanos tu solicitud y te responderemos a la brevedad.</p>
+            </div>
+
+            <div class="contacto-grid">
+                
+                <!-- LADO IZQUIERDO: FORMULARIO -->
+                <div class="formulario-wrapper">
+                    <h3 class="formulario-titulo">Envíanos tu solicitud</h3>
+                    
+                    <form id="formContacto" novalidate>
+                        <div class="form-grupo">
+                            <label for="nombre" class="form-label">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" class="form-input" required placeholder="Ej: Dr. Juan Pérez">
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="email" class="form-label">Correo electrónico *</label>
+                            <input type="email" id="email" name="email" class="form-input" required placeholder="tu@correo.com">
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="telefono" class="form-label">Teléfono / WhatsApp</label>
+                            <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="+51 999 999 999">
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="mensaje" class="form-label">Describe tu solicitud *</label>
+                            <textarea id="mensaje" name="mensaje" class="form-textarea" required placeholder="Ej: Mi silla dental no sube el respaldo, marca X modelo Y..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-enviar" id="btnEnviar">
+                            <span class="spinner" id="spinner"></span>
+                            <span class="texto-btn" id="textoBtn">Enviar Solicitud</span>
+                        </button>
+                    </form>
+
+                    <!-- Mensaje de Éxito Oculto -->
+                    <div class="mensaje-exito" id="mensajeExito">
+                        <div class="check-icono">&#10003;</div>
+                        <h3>¡Gracias por enviarnos tu solicitud!</h3>
+                        <p>Nuestro equipo de soporte revisará tu mensaje y se pondrá en contacto contigo muy pronto.</p>
+                    </div>
+                </div>
+
+                <!-- LADO DERECHO: INFORMACIÓN -->
+                <aside class="info-wrapper">
+                    <h3 class="info-titulo">Información de contacto</h3>
+                    
+                    <ul class="info-lista">
+                        <li class="info-item">
+                            <div class="info-icono" aria-hidden="true">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div class="info-texto">
+                                <h4>Llamadas y WhatsApp</h4>
+                                <a href="tel:+51999999999">+51 999 999 999</a>
+                            </div>
+                        </li>
+
+                        <li class="info-item">
+                            <div class="info-icono" aria-hidden="true">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div class="info-texto">
+                                <h4>Correo Electrónico</h4>
+                                <a href="mailto:soporte@atod.com">soporte@atod.com</a>
+                            </div>
+                        </li>
+
+                        <li class="info-item">
+                            <div class="info-icono" aria-hidden="true">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div class="info-texto">
+                                <h4>Ubicación</h4>
+                                <p>Av. Innovación 123, Lima, Perú</p>
+                            </div>
+                        </li>
+
+                        <li class="info-item">
+                            <div class="info-icono" aria-hidden="true">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div class="info-texto">
+                                <h4>Horario de Atención</h4>
+                                <p>Lun - Sáb: 9:00 AM - 7:00 PM</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="info-redes">
+                        <a href="#" class="red-social" aria-label="Facebook">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+                        </a>
+                        <a href="#" class="red-social" aria-label="Instagram">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 01-1.38-.9 3.72 3.72 0 01-.9-1.38c-.16-.43-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 00-2.13 1.38A5.88 5.88 0 00.63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.73 1.46 1.38 2.13.67.65 1.34 1.07 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 002.13-1.38 5.88 5.88 0 001.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 00-1.38-2.13A5.88 5.88 0 0019.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 100 12.32 6.16 6.16 0 000-12.32zM12 16a4 4 0 110-8 4 4 0 010 8zm6.41-10.85a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/></svg>
+                        </a>
+                        <a href="#" class="red-social" aria-label="LinkedIn">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+                        </a>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+
+  <!--========================================================================================================================================-->
+  <!-- CTA FINAL -->
+        <section class="cta-section reveal-contacto" aria-labelledby="cta-title">
+            <h2 id="cta-title">¿Necesitas soporte técnico inmediato?</h2>
+            <p class="cta-parrafo">No dejes que una falla detenga tu clínica. Conversemos sobre cómo podemos ayudarte.</p>
+            <br>
+            <a href="contacto.html" class="btn">Contáctanos Hoy</a>
+            <a href="servicios.html" class="btn btn-outline" style="margin-left: 1rem;">Ver Nuestros Servicios</a>
+        </section>
+
+  
+ <!--=========================================================================================================================================-->
+  <!-- CARRUSEL LOGO -->
+ <section class="marcas-atod" aria-label="Marcas con las que trabajamos">
+    <div class="marcas-atod__header">
+      <h2>Marcas con las que trabajamos</h2>
+      <p>Repuestos originales y compatibles con las principales marcas del mercado odontológico.</p>
+    </div>
+
+    <div class="marcas-atod__wrapper">
+      <div class="marcas-atod__track" id="marquesinaTrack" role="list">
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+          <!---DUPLICADO DE LOGOS-->
+           <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+      </div>
+    </div>
+  </section>
+
+  <!--=============================================================================================================================-->
+  <!-- Footer -->
+<footer class="footer">
+    <div class="footer-background">
+        <img src="img/footer-bg.png" alt="Footer Background">
+    </div>
+    
+    <div class="footer-content">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo y descripción -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="img/logos/logo-de-tu-sitio2.png" alt="Logo Empresa">
+                    </div>
+                    <div class="footer-description">
+                        <p>ATOD Asistencia Técnica Odontológica. Respaldo técnico y confianza para tu consultorio con más de 25 años de experiencia, con soporte técnico odontológico especializado. Póngase en contacto con nosotros.</p>
+                    </div>
+                </div>
+                
+                <!-- Columna 2: Menú -->
+<div class="footer-column">
+    <h2 class="footer-title">Menú</h2>
+    <nav class="footer-menu" aria-label="Menú del pie de página">
+        <ul>
+            <li><a href="index.html" class="footer-link">Inicio</a></li>
+            <li><a href="nosotros.html" class="footer-link">Nosotros</a></li>
+            <li><a href="servicios.html" class="footer-link">Servicios</a></li>
+            <li><a href="galeria.html" class="footer-link">Galería</a></li>
+            <li><a href="clientes.html" class="footer-link">Clientes</a></li>
+             <li><a href="cursos.html" class="footer-link">Cursos</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+        </ul>
+    </nav>
+</div>
+
+                <!-- Columna 3: Contacto -->
+                <div class="footer-column">
+                    <h2 class="footer-title">Contacto</h2>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Lima - Perú</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contact-text">+51 904105051</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <a href="mailto:info@empresa.com" class="contact-link">info@empresa.com</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna 4: Suscripción -->
+                <div class="footer-column">
+                    <h2 class="footer-title">Suscríbete</h2>
+                    <div class="footer-newsletter">
+                        <p class="newsletter-text">Recibe las últimas noticias y ofertas especiales</p>
+                        <form id="newsletter-form" class="newsletter-form">
+                            <div class="form-group">
+                                <input 
+                                    type="email" 
+                                    id="email-subscribe" 
+                                    class="newsletter-input" 
+                                    placeholder="Tu correo electrónico"
+                                    required
+                                    aria-label="Correo electrónico para suscripción"
+                                >
+                                <button type="submit" class="newsletter-button">
+                                    Suscribirse
+                                </button>
+                            </div>
+                            <div class="privacy-checkbox">
+                                <input type="checkbox" id="privacy-check" required>
+                                <label for="privacy-check">
+                                    Acepto la <a href="politica-privacidad.html" target="_blank">Política de Privacidad</a> y los <a href="terminos-condiciones.html" target="_blank">Términos y Condiciones</a>
+                                </label>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 ATOD - Asistencia técnica odontológica. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="politica-privacidad.html">Política de Privacidad</a>
+                        <span>|</span>
+                        <a href="terminos-condiciones.html">Términos y Condiciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+<!-- ===== BOTÓN SUBIR ===== -->
+  <button class="btn-subir" id="btnSubir" aria-label="Volver al inicio de la página" title="Volver arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+<script src="js/main.js"></script>
+
+
+</body>
+</html>

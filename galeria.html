@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - ATOD</title>
+   <meta name="description" content="Explora nuestra galería de 60 proyectos de reparación, instalación y mantenimiento de equipos dentales. Imágenes de alta calidad con detalles de cada intervención.">
+    <meta name="keywords" content="galería técnica dental, reparación unidades dentales, instalación sillones dentales, mantenimiento odontológico">
+    <!-- Open Graph para SEO en redes sociales -->
+    <meta property="og:title" content="Galería de Proyectos Técnicos Dentales">
+    <meta property="og:description" content="Conoce nuestro trabajo especializado en unidades dentales.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link rel="icon" href="img/logos/logo- favicon-100.jpg" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    
+    <style>
+        /* ========================================
+           Reset y Base
+           ======================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #2c3e50;
+            line-height: 1.6;
+        }*/
+
+        /* ========================================
+           Sección Galería (Semántica y SEO)
+           ======================================== */
+        .galeria-section {
+            background-color: #ffffff;
+            padding: 60px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .galeria-header {
+            text-align: center;
+            margin-top: 180px;
+        }
+
+        .galeria-title {
+            color:black;
+            font-size: 2.4rem;
+            font-weight: 400;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            width: 500px;
+            margin: 0 auto;
+            line-height: 45px;
+        }
+
+        .galeria-subtitle {
+            color: #566573;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* ========================================
+           Grid de Galería
+           ======================================== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 17px;
+            margin-bottom: 50px;
+            width: 87.5rem;
+            margin: 0 auto;
+            margin-top: 80px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            aspect-ratio: 4 / 3;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .gallery-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover .gallery-image {
+            transform: scale(1.1);
+        }
+
+        /* Efecto Hover Overlay */
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(26, 82, 118, 0.95) 0%, rgba(26, 82, 118, 0.7) 60%, transparent 100%);
+            color: #ffffff;
+            padding: 30px 20px 20px 20px;
+            transform: translateY(100%);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-legend {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0;
+            border-left: 4px solid #2980b9;
+            padding-left: 10px;
+        }
+
+        /* ========================================
+           Paginación
+           ======================================== */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 70px 0;
+        }
+
+        .pagination-btn {
+            background-color: #ffffff;
+            color: #2980b9;
+            border: 2px solid #d5dbdb;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .pagination-btn:hover:not(:disabled) {
+            background-color: #2980b9;
+            color: #ffffff;
+            border-color: #2980b9;
+        }
+
+        .pagination-btn.active {
+            background-color: #1a5276;
+            color: #ffffff;
+            border-color: #1a5276;
+            transform: scale(1.05);
+        }
+
+        .pagination-btn:disabled {
+            background-color: #e0e0e0;
+            color: #a0a0a0;
+            border-color: #e0e0e0;
+            cursor: not-allowed;
+        }
+
+        /* ========================================
+           Lightbox (Ampliación)
+           ======================================== */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .lightbox.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 80vh;
+            position: relative;
+        }
+
+        .lightbox-image {
+            max-width: 100%;
+            max-height: 80vh;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            display: block;
+            object-fit: contain;
+        }
+
+        .lightbox-caption {
+            color: #ffffff;
+            text-align: center;
+            font-size: 1.3rem;
+            margin-top: 20px;
+            font-weight: 500;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #ffffff;
+            font-size: 2.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .lightbox-close:hover {
+            color: #e74c3c;
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #ffffff;
+            font-size: 3rem;
+            background: rgba(0, 0, 0, 0.5);
+            border: none;
+            padding: 15px;
+            cursor: pointer;
+            border-radius: 50%;
+            transition: background 0.3s ease;
+            z-index: 1001;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lightbox-prev { left: 20px; }
+        .lightbox-next { right: 20px; }
+
+        .lightbox-nav:hover {
+            background-color: #1a5276;
+        }
+
+        /* ========================================
+           Responsividad
+           ======================================== */
+        @media (max-width: 768px) {
+            .galeria-title {
+                font-size: 2rem;
+                width: 100%;
+                padding: 0 5px;
+            }
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                gap: 15px;
+            }
+            .lightbox-nav {
+                font-size: 2rem;
+                padding: 10px;
+            }
+            .lightbox-close {
+                top: 10px;
+                right: 15px;
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                gap: 10px;
+                 width: 100%;
+                padding: 0 5px;
+            }
+            .galeria-subtitle {
+                font-size: 1rem;
+            }
+            .gallery-legend {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header id="mainHeader">
+    <div class="header-container">
+        <div class="logo-section">
+            <a href="index.html" class="logo-link" aria-label="Ir a inicio">
+            <img src="img/logos/logo-solo.jpg" alt="Logo Asistencia Técnica Odontológica" class="logo">
+            </a>
+            <div class="company-text">
+            <span class="line1">Asistencia</span>
+            <span class="line2">Técnica</span>
+            <span class="line3">Odontológica</span>
+            <span class="line4">Diseño</span>
+            </div>
+
+        </div>
+         <nav class="main-nav" itemscope itemtype="https://schema.org/SiteNavigationElement" role="navigation" aria-label="Navegación principal">
+            <button class="mobile-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active" data-page="inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="nosotros.html" class="nav-link" data-page="nosotros">Nosotros</a>
+                </li>
+
+                <!-- ===== SERVICIO CON SUB-SUBMENÚ ===== -->
+                <li class="nav-item has-dropdown">
+                    <a href="servicios.html" class="nav-link" data-page="servicios" aria-haspopup="true" aria-expanded="false">
+                        Servicio</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de servicios" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                  
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de servicios">
+
+                        <!-- Reparación -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="reparacion">
+                                Reparación
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de reparación">
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-unidades-odont.html" role="menuitem">Reparación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-compresoras.html" role="menuitem">Reparación de compresoras</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-piezas-mano.html" role="menuitem">Reparación de piezas de mano</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-perifericos.html" role="menuitem">Reparación de periféricos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Mantenimiento -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="mantenimiento">
+                                Mantenimiento
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de mantenimiento">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-mantenimiento.html" role="menuitem">Mantenimientos</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repotenciacion.html" role="menuitem">Repotenciación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="retapizado-sillones.html" role="menuitem">Retapizados de sillones</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repuestos-venta-instalacion.html" role="menuitem">Repuestos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Elaboración -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="elaboracion">
+                                Elaboración
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de elaboración">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-elaboracion-centro-estudio.html" role="menuitem">Elaboración centro de estudios</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-muebles-melamina.html" role="menuitem">Elaboración módulos de melamina</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio_fabricacion_cobertor.html" role="menuitem">Elaboración cobertor acústico</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servico_tablero_electrico.html" role="menuitem">Elaboración de tablero eléctrico</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+                <!-- ===== PLANES CON SUBMENÚ ===== -->
+                <!--<li class="nav-item has-dropdown">
+                    <a href="planes.html" class="nav-link" data-page="planes" aria-haspopup="true" aria-expanded="false">
+                        Planes</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de planes" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                  
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de planes">
+                        <li class="dropdown-item">
+                            <a href="plan-mantenimiento.html" role="menuitem" data-service="planes">Planes de mantenimientos</a>
+                        </li>
+                        <li class="dropdown-item">
+                            <a href="membresia.html" role="menuitem" data-service="membresia">Membresía</a>
+                        </li>
+                    </ul>
+                </li>-->
+
+                <li class="nav-item">
+                    <a href="galeria.html" class="nav-link" data-page="galeria">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="clientes.html" class="nav-link" data-page="clientes">Clientes</a>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="cursos.html" class="nav-link" data-page="cursos" aria-haspopup="true" aria-expanded="false">
+                        Cursos</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de cursos" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu" role="menu" aria-label="Submenú de cursos">
+                              <li class="dropdown-item">
+                                  <a href="Curso-unidad-odontologica.html" role="menuitem" data-service="reparacion">Curso de unidad odontológica</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-compresora-dental.html" role="menuitem" data-service="reparacion">Curso de compresora dental</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-reparacion-pieza-mano.html" role="menuitem" data-service="reparacion">Curso de piezas de mano</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-perifericos.html" role="menuitem" data-service="reparacion">Curso equipos periféricos</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-Diseño-tecnico-ergonomia.html" role="menuitem" data-service="reparacion">Curso Diseño técnico y ergonomía</a>
+                              </li>
+                        </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link" data-page="blog">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contacto.html" class="nav-link" data-page="contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- ===== CABECERA HERO ===== -->
+  <!-- HERO -->
+        <section class="hero-galeria" aria-labelledby="hero-title">
+            <h1 class="hero-title-galeria">Galería</h1>
+            <!--<a href="#history" class="btn-nosotros">Conoce nuestra historia</a>-->
+        </section>
+
+<!--========================================================================================================================================-->
+<!-- Breadcrumb -->
+            <nav aria-label="breadcrumb" class="breadcrumb">
+                <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <a itemprop="item" href="index.html">
+                            <span itemprop="name">Inicio</span>
+                        </a>
+                        <meta itemprop="position" content="1">
+                    </li>
+                    <li class="separator">/</li>
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <span itemprop="name">Galería</span>
+                        <meta itemprop="position" content="2" >
+                    </li>
+                </ol>
+            </nav>
+
+<!--===========================================================================================================================================-->    
+<!-- Sección Semántica para SEO -->
+    <section id="galeria" class="galeria-section" aria-labelledby="galeria-title">
+        <div class="galeria-header">
+            <h2 id="galeria-title" class="galeria-title">Nuestra Galería de Trabajos</h2>
+            <p class="galeria-subtitle">Una recopilación visual de nuestras intervenciones técnicas especializadas en equipos dentales, reparaciones e instalaciones.</p>
+        </div>
+
+        <!-- ======================================== -->
+        <!-- CONTENEDOR DE IMÁGENES (EDITA AQUÍ)     -->
+        <!-- ======================================== -->
+        <div id="galleryGrid" class="gallery-grid" role="list">
+            
+            <!-- EJEMPLO DE IMAGEN 1 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Instalación técnica 1">
+                <img src="img/imagenes_galeria/imagen1.jpg" alt="Proyecto dental 1" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Repotenciación de Unidad odontológica</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 2 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 2">
+                <img src="img/imagenes_galeria/imagen2.jpg" alt="Proyecto dental 2" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Reparación caja de control </p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 3 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Mantenimiento preventivo 3">
+                <img src="img/imagenes_galeria/imagen3.jpg" alt="Proyecto dental 3" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Pintado de escupidera</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 4 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Instalación técnica 4">
+                <img src="img/imagenes_galeria/imagen4.jpg" alt="Proyecto dental 4" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Retapizado de sillón</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 5 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 5">
+                <img src="img/imagenes_galeria/imagen5.jpg" alt="Proyecto dental 5" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Instalación caj de control importada</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 6 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Mantenimiento preventivo 6">
+                <img src="img/imagenes_galeria/imagen6.jpg" alt="Proyecto dental 6" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Instalación de escupidera importada</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 7 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Instalación técnica 7">
+                <img src="img/imagenes_galeria/imagen7.jpg" alt="Proyecto dental 7" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Instalación caja de control importada</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 8 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 8">
+                <img src="img/imagenes_galeria/imagen8.jpg" alt="Proyecto dental 8" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Reparación de caja de control importada</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 9 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Mantenimiento preventivo 9">
+                <img src="img/imagenes_galeria/imagen9.jpg" alt="Proyecto dental 9" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de válvulas reguladoras de presión de aire</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 10 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Instalación técnica 10">
+                <img src="img/imagenes_galeria/imagen10.jpg" alt="Proyecto dental 10" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Retapizado de sillón odontológico</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 11 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 11">
+                <img src="img/imagenes_galeria/imagen11.jpg" alt="Proyecto dental 11" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Instalación de cabezal importado</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 12 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Mantenimiento preventivo 12">
+                <img src="img/imagenes_galeria/imagen12.jpg" alt="Proyecto dental 12" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento preventivo de sillón</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 13 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Instalación técnica 13">
+                <img src="img/imagenes_galeria/imagen13.jpg" alt="Proyecto dental 13" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Reparacion y mantenimiento de caja de control</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 14 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 14">
+                <img src="img/imagenes_galeria/imagen14.jpg" alt="Proyecto dental 14" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Reparación de motores de compresor</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 15 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Mantenimiento preventivo 15">
+                <img src="img/imagenes_galeria/imagen15.jpg" alt="Proyecto dental 15" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Desmontaje de unidad para pintado/p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 16 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Instalación técnica 16">
+                <img src="img/imagenes_galeria/imagen16.jpg" alt="Proyecto dental 16" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de equipo de ultrasonido</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 17 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 17">
+                <img src="img/imagenes_galeria/imagen17.jpg" alt="Proyecto dental 17" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Reparación de unidad odontológica</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 18 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Mantenimiento preventivo 18">
+                <img src="img/imagenes_galeria/imagen18.jpg" alt="Proyecto dental 18" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Plastificado de sillón odontológico</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 19 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Instalación técnica 19">
+                <img src="img/imagenes_galeria/imagen19.jpg" alt="Proyecto dental 19" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Reparación de caja de control importada</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 20 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen20.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Reparación de sillón odontológico importado</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 21 (Esta imagen pasará a la página 2 automáticamente) -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Mantenimiento preventivo 21">
+                <img src="img/imagenes_galeria/imagen21.jpg" alt="Proyecto dental 21" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Elaboración mueble de melamina</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 22 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen22.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de compresor sin aceite</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 23 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen23.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de autoclave</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 24 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen24.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de compresor con aceite</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 25 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen25.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de reflector led</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 26 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen26.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento y reparación de caja de control</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 27 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen27.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Instalación de purga fácil a compresor</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 28 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen28.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de unidad odontológica importada</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 29 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen29.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Pintado y aantenimiento de caja de control</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 30 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen30.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Plastificado de sillón odontológico</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 31 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen31.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Instalación de unidad repotenciada</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 32 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen32.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de caja de control importada</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 33 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen33.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Instalación de brazo de soporte de piezas de mano</p>
+                </div>
+            </article>
+
+             <!-- EJEMPLO DE IMAGEN 34 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen34.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento y reparacion de caja d econtrol</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 35 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen35.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento y reparacion de sillón electro-hidráulico</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 36 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen36.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento y pintado de esterilizador a seco</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 37 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen37.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de caja de control</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 38 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen38.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de compresor sin aceite</p>
+                </div>
+            </article>
+
+            <!-- EJEMPLO DE IMAGEN 39 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen39.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Desmontaje de unidad odontológica</p>
+                </div>
+            </article>
+            <!-- EJEMPLO DE IMAGEN 40 -->
+            <article class="gallery-item" role="listitem" tabindex="0" aria-label="Ver imagen: Reparación de turbina 20">
+                <img src="img/imagenes_galeria/imagen40.jpg" alt="Proyecto dental 20" class="gallery-image" loading="lazy" width="600" height="450">
+                <div class="gallery-overlay">
+                    <p class="gallery-legend">Mantenimiento de caja de control importada</p>
+                </div>
+            </article>
+
+
+        </div>
+        <!-- ======================================== -->
+        <!-- FIN DEL CONTENEDOR DE IMÁGENES           -->
+        <!-- ======================================== -->
+
+        <!-- Controles de Paginación (Generados por JS) -->
+        <nav id="paginationControls" class="pagination" aria-label="Paginación de la galería"></nav>
+    </section>
+
+    <!-- Estructura del Lightbox -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightboxCaption">
+        <button id="closeLightbox" class="lightbox-close" aria-label="Cerrar imagen">&times;</button>
+        <button id="prevImage" class="lightbox-nav lightbox-prev" aria-label="Imagen anterior">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightboxImage" class="lightbox-image" src="" alt="">
+            <p id="lightboxCaption" class="lightbox-caption"></p>
+        </div>
+        <button id="nextImage" class="lightbox-nav lightbox-next" aria-label="Imagen siguiente">&#10095;</button>
+    </div>
+
+   
+  <!--========================================================================================================================================-->
+  <!-- CTA FINAL -->
+        <section class="cta-section reveal-galeria" aria-labelledby="cta-title">
+            <h2 id="cta-title">¿Necesitas soporte técnico inmediato?</h2>
+            <p class="cta-parrafo">No dejes que una falla detenga tu clínica. Conversemos sobre cómo podemos ayudarte.</p>
+            <br>
+            <a href="contacto.html" class="btn">Contáctanos Hoy</a>
+            <a href="servicios.html" class="btn btn-outline" style="margin-left: 1rem;">Ver Nuestros Servicios</a>
+        </section>
+
+  
+ <!--=========================================================================================================================================-->
+  <!-- CARRUSEL LOGO -->
+ <section class="marcas-atod" aria-label="Marcas con las que trabajamos">
+    <div class="marcas-atod__header">
+      <h2>Marcas con las que trabajamos</h2>
+      <p>Repuestos originales y compatibles con las principales marcas del mercado odontológico.</p>
+    </div>
+
+    <div class="marcas-atod__wrapper">
+      <div class="marcas-atod__track" id="marquesinaTrack" role="list">
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+          <!---DUPLICADO DE LOGOS-->
+           <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+      </div>
+    </div>
+  </section>
+
+  <!--=============================================================================================================================-->
+  <!-- Footer -->
+<footer class="footer">
+    <div class="footer-background">
+        <img src="img/footer-bg.png" alt="Footer Background">
+    </div>
+    
+    <div class="footer-content">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo y descripción -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="img/logos/logo-de-tu-sitio2.png" alt="Logo Empresa">
+                    </div>
+                    <div class="footer-description">
+                        <p>ATOD Asistencia Técnica Odontológica. Respaldo técnico y confianza para tu consultorio con más de 25 años de experiencia, con soporte técnico odontológico especializado. Póngase en contacto con nosotros.</p>
+                    </div>
+                </div>
+                
+                 <!-- Columna 2: Menú -->
+<div class="footer-column">
+    <h2 class="footer-title">Menú</h2>
+    <nav class="footer-menu" aria-label="Menú del pie de página">
+        <ul>
+            <li><a href="index.html" class="footer-link">Inicio</a></li>
+            <li><a href="nosotros.html" class="footer-link">Nosotros</a></li>
+            <li><a href="servicios.html" class="footer-link">Servicios</a></li>
+            <li><a href="galeria.html" class="footer-link">Galería</a></li>
+            <li><a href="clientes.html" class="footer-link">Clientes</a></li>
+             <li><a href="cursos.html" class="footer-link">Cursos</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+        </ul>
+    </nav>
+</div>
+
+                <!-- Columna 3: Contacto -->
+                <div class="footer-column">
+                    <h2 class="footer-title">Contacto</h2>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Lima - Perú</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contact-text">+51 904105051</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <a href="mailto:info@empresa.com" class="contact-link">info@empresa.com</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna 4: Suscripción -->
+                <div class="footer-column">
+                    <h2 class="footer-title">Suscríbete</h2>
+                    <div class="footer-newsletter">
+                        <p class="newsletter-text">Recibe las últimas noticias y ofertas especiales</p>
+                        <form id="newsletter-form" class="newsletter-form">
+                            <div class="form-group">
+                                <input 
+                                    type="email" 
+                                    id="email-subscribe" 
+                                    class="newsletter-input" 
+                                    placeholder="Tu correo electrónico"
+                                    required
+                                    aria-label="Correo electrónico para suscripción"
+                                >
+                                <button type="submit" class="newsletter-button">
+                                    Suscribirse
+                                </button>
+                            </div>
+                            <div class="privacy-checkbox">
+                                <input type="checkbox" id="privacy-check" required>
+                                <label for="privacy-check">
+                                    Acepto la <a href="politica-privacidad.html" target="_blank">Política de Privacidad</a> y los <a href="terminos-condiciones.html" target="_blank">Términos y Condiciones</a>
+                                </label>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 ATOD - Asistencia técnica odontológica. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="politica-privacidad.html">Política de Privacidad</a>
+                        <span>|</span>
+                        <a href="terminos-condiciones.html">Términos y Condiciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+<!-- ===== BOTÓN SUBIR ===== -->
+  <button class="btn-subir" id="btnSubir" aria-label="Volver al inicio de la página" title="Volver arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+<script src="js/main.js"></script>
+
+ <script>
+        // ========================================
+        // Variables de Estado y Configuración
+        // ========================================
+        const itemsPerPage = 20; // Muestra 20 imágenes por página
+        let currentPage = 1;
+        let currentLightboxIndex = 0;
+
+        // ========================================
+        // Referencias al DOM
+        // ========================================
+        // Obtenemos todas las tarjetas que escribiste en el HTML
+        const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+        const paginationControls = document.getElementById('paginationControls');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightboxImage');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+        const closeLightbox = document.getElementById('closeLightbox');
+        const prevImageBtn = document.getElementById('prevImage');
+        const nextImageBtn = document.getElementById('nextImage');
+
+        // ========================================
+        // Lógica de Paginación y Renderizado
+        // ========================================
+        function renderGallery() {
+            const start = (currentPage - 1) * itemsPerPage;
+            const end = start + itemsPerPage;
+
+            // Mostrar u ocultar imágenes según la página actual
+            galleryItems.forEach((item, index) => {
+                if (index >= start && index < end) {
+                    item.style.display = 'block'; // Mostrar
+                } else {
+                    item.style.display = 'none'; // Ocultar
+                }
+            });
+
+            renderPagination();
+        }
+
+        function renderPagination() {
+            paginationControls.innerHTML = '';
+            const totalItems = galleryItems.length;
+            const totalPages = Math.ceil(totalItems / itemsPerPage);
+            
+            // Botón Anterior
+            const prevBtn = document.createElement('button');
+            prevBtn.className = 'pagination-btn';
+            prevBtn.innerText = '« Anterior';
+            prevBtn.disabled = currentPage === 1;
+            prevBtn.addEventListener('click', () => {
+                if (currentPage > 1) { 
+                    currentPage--; 
+                    renderGallery(); 
+                    window.scrollTo({ top: 0, behavior: 'smooth' }); 
+                }
+            });
+            paginationControls.appendChild(prevBtn);
+
+            // Lógica para mostrar máximo 5 números de página
+            let startPage = Math.max(1, currentPage - 2);
+            let endPage = Math.min(totalPages, startPage + 4);
+            
+            if (endPage - startPage < 4) {
+                startPage = Math.max(1, endPage - 4);
+            }
+
+            for (let i = startPage; i <= endPage; i++) {
+                const pageBtn = document.createElement('button');
+                pageBtn.className = 'pagination-btn' + (i === currentPage ? ' active' : '');
+                pageBtn.innerText = i;
+                pageBtn.setAttribute('aria-label', `Ir a la página ${i}`);
+                pageBtn.addEventListener('click', () => {
+                    currentPage = i;
+                    renderGallery();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+                paginationControls.appendChild(pageBtn);
+            }
+
+            // Botón Siguiente
+            const nextBtn = document.createElement('button');
+            nextBtn.className = 'pagination-btn';
+            nextBtn.innerText = 'Siguiente »';
+            nextBtn.disabled = currentPage === totalPages || totalPages === 0;
+            nextBtn.addEventListener('click', () => {
+                if (currentPage < totalPages) { 
+                    currentPage++; 
+                    renderGallery(); 
+                    window.scrollTo({ top: 0, behavior: 'smooth' }); 
+                }
+            });
+            paginationControls.appendChild(nextBtn);
+        }
+
+        // ========================================
+        // Lógica del Lightbox
+        // ========================================
+        // Asignar evento click a cada imagen existente en el HTML
+        galleryItems.forEach((item, index) => {
+            item.addEventListener('click', () => openLightbox(index));
+            item.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') openLightbox(index);
+            });
+        });
+
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            updateLightbox();
+            lightbox.classList.add('active');
+            lightbox.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden'; // Evitar scroll de fondo
+        }
+
+        function closeLightboxFunc() {
+            lightbox.classList.remove('active');
+            lightbox.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = 'auto'; // Restaurar scroll
+        }
+
+        function updateLightbox() {
+            const item = galleryItems[currentLightboxIndex];
+            const img = item.querySelector('.gallery-image');
+            const legend = item.querySelector('.gallery-legend');
+            
+            lightboxImage.src = img.src;
+            lightboxImage.alt = img.alt;
+            lightboxCaption.innerText = legend.innerText;
+        }
+
+        function nextLightbox() {
+            currentLightboxIndex = (currentLightboxIndex + 1) % galleryItems.length;
+            updateLightbox();
+        }
+
+        function prevLightbox() {
+            currentLightboxIndex = (currentLightboxIndex - 1 + galleryItems.length) % galleryItems.length;
+            updateLightbox();
+        }
+
+        // Eventos del Lightbox
+        closeLightbox.addEventListener('click', closeLightboxFunc);
+        prevImageBtn.addEventListener('click', prevLightbox);
+        nextImageBtn.addEventListener('click', nextLightbox);
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                closeLightboxFunc();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightboxFunc();
+            if (e.key === 'ArrowRight') nextLightbox();
+            if (e.key === 'ArrowLeft') prevLightbox();
+        });
+
+        // ========================================
+        // Inicializar
+        // ========================================
+        renderGallery();
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articulo blog2 - ATOD</title>
+    <meta name="description" content="Conoce la historia, misión y equipo de ATOD. Más de 25 años brindando reparación, instalación y asesoría especializada en unidades dentales en Perú.">
+    <meta name="keywords" content="servicio técnico dental, reparación unidades dentales, historia ATOD, mantenimiento odontológico">
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:title" content="Sobre Nosotros - ATOD Asistencia Técnica Odontológica">
+    <meta property="og:description" content="25 años de experiencia en el mantenimiento y reparación de equipos odontológicos.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link rel="icon" href="img/logos/logo- favicon-100.jpg" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="mainHeader">
+    <div class="header-container">
+        <div class="logo-section">
+            <a href="index.html" class="logo-link" aria-label="Ir a inicio">
+            <img src="img/logos/logo-solo.jpg" alt="Logo Asistencia Técnica Odontológica" class="logo">
+            </a>
+            <div class="company-text">
+            <span class="line1">Asistencia</span>
+            <span class="line2">Técnica</span>
+            <span class="line3">Odontológica</span>
+            <span class="line4">Diseño</span>
+            </div>
+        </div>
+       <nav class="main-nav" itemscope itemtype="https://schema.org/SiteNavigationElement" aria-label="Navegación principal">
+            <button class="mobile-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active" data-page="inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="nosotros.html" class="nav-link" data-page="nosotros">Nosotros</a>
+                </li>
+
+                <!-- ===== SERVICIO CON SUB-SUBMENÚ ===== -->
+                <li class="nav-item has-dropdown">
+                    <a href="servicios.html" class="nav-link" data-page="servicios" aria-haspopup="true" aria-expanded="false">
+                        Servicio</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de servicios" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                  
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de servicios">
+
+                        <!-- Reparación -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="reparacion">
+                                Reparación
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de reparación">
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-unidades-odont.html" role="menuitem">Reparación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-compresoras.html" role="menuitem">Reparación de compresoras</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-piezas-mano.html" role="menuitem">Reparación de piezas de mano</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-perifericos.html" role="menuitem">Reparación de periféricos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Mantenimiento -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="mantenimiento">
+                                Mantenimiento
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de mantenimiento">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-mantenimiento.html" role="menuitem">Mantenimientos</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repotenciacion.html" role="menuitem">Repotenciación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="retapizado-sillones.html" role="menuitem">Retapizados de sillones</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repuestos-venta-instalacion.html" role="menuitem">Repuestos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Elaboración -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="elaboracion">
+                                Elaboración
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de elaboración">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-elaboracion-centro-estudio.html" role="menuitem">Elaboración centro de estudios</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-muebles-melamina.html" role="menuitem">Elaboración módulos de melamina</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio_fabricacion_cobertor.html" role="menuitem">Elaboración cobertor acústico</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servico_tablero_electrico.html" role="menuitem">Elaboración de tablero eléctrico</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <!-- ===== PLANES CON SUBMENÚ ===== -->
+                <!--<li class="nav-item has-dropdown">
+                    <a href="planes.html" class="nav-link" data-page="planes" aria-haspopup="true" aria-expanded="false">
+                        Planes</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de planes" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                    
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de planes">
+                        <li class="dropdown-item">
+                            <a href="plan-mantenimiento.html" role="menuitem" data-service="planes">Planes de mantenimientos</a>
+                        </li>
+                        <li class="dropdown-item">
+                            <a href="membresia.html" role="menuitem" data-service="membresia">Membresía</a>
+                        </li>
+                    </ul>
+                </li>-->
+
+                <li class="nav-item">
+                    <a href="galeria.html" class="nav-link" data-page="galeria">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="clientes.html" class="nav-link" data-page="clientes">Clientes</a>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="cursos.html" class="nav-link" data-page="cursos" aria-haspopup="true" aria-expanded="false">
+                        Cursos</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de cursos" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu" role="menu" aria-label="Submenú de cursos">
+                              <li class="dropdown-item">
+                                  <a href="Curso-unidad-odontologica.html" role="menuitem" data-service="reparacion">Curso de unidad odontológica</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-compresora-dental.html" role="menuitem" data-service="reparacion">Curso de compresora dental</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-reparacion-pieza-mano.html" role="menuitem" data-service="reparacion">Curso de piezas de mano</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-perifericos.html" role="menuitem" data-service="reparacion">Curso equipos periféricos</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-Diseño-tecnico-ergonomia.html" role="menuitem" data-service="reparacion">Curso Diseño técnico y ergonomía</a>
+                              </li>
+                        </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link" data-page="blog">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contacto.html" class="nav-link" data-page="contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+          <div class="container">
+                <!-- Header con imagen y título -->
+                <div class="header-section">
+                    <div class="hero-image">
+                        <div class="hero-overlay"></div>
+                        <img src="img/Imagenes_articulos_blog/articulo13.fw.png" class="blog2" alt="Cómo seleccionar el compresor para su unidad dental">
+                    </div>
+                <!--<div class="main-title">
+                        <h1>La Importancia del Cuidado de los Equipos Odontológicos</h1>
+                        <div class="post-meta">
+                            <span>📅 22 de diciembre de 2025</span>
+                            <span>✍️ Dr. Carlos Martínez</span>
+                            <span>💬 <span id="comment-count">3</span> Comentarios</span>
+                        </div>
+                    </div>-->
+                </div>
+                
+                <!-- Contenido principal -->
+                <div class="main-title">
+                        <h1>Cómo seleccionar el compresor para su unidad dental</h1>
+                        <div class="post-meta">
+                            <span>📅 20 de Noviembre de 2025</span>
+                            <span>✍️ Téc. Wilfredo Rodríguez</span>
+                            <span>💬 <span id="comment-count">3</span> Comentarios</span>
+                        </div>
+                    </div>
+                <div class="main-content">
+                    
+                <!-- Artículo -->
+                <div class="article-content">
+                
+                <p class="parrafo1">Si alguna vez has estado en un consultorio odontológico (y seguro que sí), probablemente hayas escuchado ese zumbido característico que sale de algún rincón de la clínica. Ese sonido, que se parece un poco al de un aspirador industrial pero más rítmico, proviene de lo que los dentistas llaman “el corazón de la clínica”, el compresor.</p>
+                
+                <h2><strong>¿Qué es un compresor?</strong></h2>
+                <p>Un compresor dental es una máquina que comprime aire y lo almacena en un tanque para luego distribuirlo a todos los equipos neumáticos del consultorio. Piensa en él como un “generador de energía neumática” que alimenta todo lo que necesita aire para funcionar: las turbinas de alta velocidad, los equipos de succión, las jeringas triples y muchos otros instrumentos esenciales.</p>
+                <p>En términos más técnicos (pero sin ponernos demasiado densos), el compresor succiona aire del ambiente, lo comprime aumentando su presión, lo filtra para eliminar humedad y partículas, y lo almacena en un depósito listo para ser usado cuando los equipos lo demanden. Es un proceso continuo: el compresor se enciende cuando la presión baja y se apaga cuando alcanza el nivel óptimo. </p>
+                <p>Elegir el <strong>compresor adecuado para una unidad dental</strong> es una decisión clave que influye directamente en el rendimiento de los equipos, la calidad del trabajo clínico y la durabilidad de los instrumentos odontológicos. Un compresor no solo suministra aire, sino que debe proporcionar aire limpio, seco, libre de aceite y con <strong>presión estable.</strong></p>
+
+                <h2>¿Qué hace realmente un compresor para uso dental?</h2>
+                <p>El compresor es el equipo que genera y suministra aire comprimido a toda la unidad dental, por eso es muy importante en el funcionamiento de los sitemas de la unidad.</p>
+
+                <p>Ese aire comprimido alimenta:</p>
+                    <ul>
+                        <li>Piezas de mano de alta rotación.</li>
+                        <li>Piezas de mano de baja rotación.</li>
+                        <li>Jeringas triples.</li>
+                        <li>Sistema de succión venturi.</li>
+                        <li>Brazos neumáticos de la caja de control.</li>
+                        <li>Pedal neumático, etc.</li>
+                    </ul>
+                        <br>
+                <p>En este artículo solo te voy a explicar 2 tipos de compresores, que son las mas comunes (aunque hay muchos más) y todo lo que necesitas saber para tomar la mejor decisión.</p>
+                
+                <h2><strong>Tipos de compresores</strong> </h2>
+                <p>No todos los compresores son iguales. Dependiendo del tamaño de tu clínica, el número de consultorios y el tipo de tratamientos que ofrezcas, necesitarás uno u otro. Aquí te presento los principales tipos: </p>
+                
+                <h2>1. Compresor semi industrial con aceite </h2>
+               <p>El uso de un <strong>compresor semi industrial con aceite</strong> (lubricado) en odontología es un tema importante, porque aunque estos equipos son robustos y económicos, no siempre son adecuados para uso <strong> clínico directo,</strong> es decir que deben tener un sistema de filtrado para captar las partículas de agua y aceite.</p>
+                 <p>El compresor semi industrial es un compresor de aire que:</p>
+                    <ul>
+                        <li>Utiliza aceite interno para lubricar el pistón.</li>
+                        <li>Está diseñado para uso industrial ligero o continuo.</li>
+                        <li>Tiene mayor potencia y durabilidad que un compresor sin aceite.</li>
+                        <li>Puede trabajar largas jornadas.</li>
+                        <li>Necesita de filtros de aire y filtros coalescentes.</li>
+                        <li>Requiere de mantenimiento.</li>
+                    </ul>
+                <!--IMAGEN SEO-->
+                <section class="seo-figure-section" aria-labelledby="fig-title">
+                    <figure class="seo-figure" itemscope itemtype="https://schema.org/ImageObject">
+                        <!-- Imagen next-gen con respaldo -->
+                        <picture>
+                        
+                        <!-- JPG final fallback -->
+                        <img src="img/imagenes_seo_blog/imagen1.jpg"
+                            srcset="img/imagenes_seo_blog/imagen1.jpg,
+                                    img/imagenes_seo_blog/imagen1.jpg,
+                                    img/imagenes_seo_blog/imagen1.jpg"
+                            
+                            width="400" height="300"
+                            loading="lazy" decoding="async"
+                            alt="Compresor semi industrial"
+                            itemprop="contentUrl">
+                        </picture>
+
+                        <!-- Leyenda visible para usuarios y Google -->
+                        <figcaption id="fig-title" itemprop="caption">
+                        <p class="semi">Compresor semi industrial con aceite</p>
+                        </figcaption>
+
+                        <!-- Metadatos extra para rich-snippet (opcional) -->
+                        <meta itemprop="name" content="Compresor semi industrial con aceite">
+                        <meta itemprop="width" content="800">
+                        <meta itemprop="height" content="450">
+                        <meta itemprop="fileFormat" content="image/webp">
+                    </figure>
+                </section>
+                
+                <h2>2. Compresor libre de aceite (Oil-Free)</h2>
+                <p>Un compresor libre de aceite es un equipo que genera aire comprimido sin utilizar lubricantes dentro del sistema de compresión.</p>
+                <p>Esto significa algo clave: El aire que produce es 100% limpio, seco y sin contaminación de partículas de aceite.</p>
+                <p>A diferencia de los compresores tradicionales, aquí no existe riesgo de que partículas de aceite se mezclen con el aire.</p>
+                <p>El compresor libre de aceite es un compresor de aire que:</p>
+                
+                <ul>
+                    <li>No necesita de ningún lubricante para su funcionamiento</li>
+                    <li>Requiere de un filtro de aire</li>
+                    <li>Bajo mantenimiento</li>
+                    <li>Cumple normas sanitarias</li>
+                    <li>Más seguro para el paciente</li>
+                </ul>
+                
+                <!--IMAGEN SEO-->
+                <section class="seo-figure-section" aria-labelledby="fig-title">
+                    <figure class="seo-figure" itemscope itemtype="https://schema.org/ImageObject">
+                        <!-- Imagen next-gen con respaldo -->
+                        <picture>
+                        
+                        <!-- JPG final fallback -->
+                        <img src="img/imagenes_seo_blog/imagen2-A.jpg"
+                            srcset="img/imagenes_seo_blog/imagen2.jpg"
+                            width="400" height="400"
+                            loading="lazy" decoding="async"
+                            alt="Compresor sin aceite"
+                            itemprop="contentUrl">
+                        </picture>
+
+                        <!-- Leyenda visible para usuarios y Google -->
+                        <figcaption id="fig-title" itemprop="caption">
+                        <p class="semi">Compresor libre de aceite</p>
+                        </figcaption>
+
+                        <!-- Metadatos extra para rich-snippet (opcional) -->
+                        <meta itemprop="name" content="Compresor semi industrial con aceite">
+                        <meta itemprop="width" content="300">
+                        <meta itemprop="height" content="200">
+                        <meta itemprop="fileFormat" content="image/webp">
+                    </figure>
+            </section>
+
+
+                <h2>Factores clave para elegir el compresor correcto</h2>
+                <p>Aquí está la parte más importante; debes tener en cuenta algunos factores claves para poder elegir el compresor ideal de acuerdo a tus necesidades.</p>
+                <h3>Calcula el caudal de aire (L/min) necesario</h3>
+                <p>El caudal de aire, medido generalmente en litros por minuto (L/min), es la variable más importante de un compresor, ya que define cuántas unidades y qué tipo de instrumentos neumaticos puedes usar simultáneamente, mientras que la presión (PSI o Bar) indica la "fuerza", el caudal indica el volumen de aire que el equipo es capaz de entregar de forma continua.</p>
+                <h3>Cómo calcular el caudal real</h3>
+                <p>Si necesitas verificar el caudal de tu equipo, puedes usar esta fórmula basada en el tiempo de llenado del tanque: </p>
+
+                 <!--IMAGEN SEO-->
+                <section class="seo-figure-section" aria-labelledby="fig-title">
+                    <figure class="seo-figure" itemscope itemtype="https://schema.org/ImageObject">
+                        <!-- Imagen next-gen con respaldo -->
+                        <picture>
+                        
+                        <!-- JPG final fallback -->
+                        <img class="formula" src="img/imagenes_seo_blog/formula.jpg"
+                            srcset="img/imagenes_seo_blog/formula.jpg"
+                            width="700" height="100"
+                            loading="lazy" decoding="async"
+                            alt="Compresor sin aceite"
+                            itemprop="contentUrl">
+                        </picture>
+
+                        <!-- Leyenda visible para usuarios y Google -->
+                        <figcaption id="fig-title" itemprop="caption">
+                        <p class="semi">Fómula para calcular el caudal real</p>
+                        </figcaption>
+
+                        <!-- Metadatos extra para rich-snippet (opcional) -->
+                        <meta itemprop="name" content="formula caudal real">
+                        <meta itemprop="width" content="300">
+                        <meta itemprop="height" content="200">
+                        <meta itemprop="fileFormat" content="image/webp">
+                    </figure>
+            </section>
+                    <p>Ejemplo: Un tanque de 100 litros que llega a 8 bares en 210 segundos tiene un caudal de:</p>
+                    <p>(100x8/210) x 60 = 228L/min.</p>
+
+                    <h3>Unidades comunes de medida</h3>
+                    <p>Para comparar equipos, recuerda estas conversiones básicas: </p>
+                <ul>
+                    <li>1 CFM (Cubic Feet per Minute) = 28.3 L/min.</li>
+                    <li>1 m³/min = 1,000 L/min.</li>
+                </ul>
+                
+                <div class="warning-box">
+                    <ul class="recuerde">
+                        <li><strong>Recuerde:</strong></li>
+                        <li>“Aunque menos llamativo que la turbina, el micromotor de baja rotación es uno de los principales consumidores de aire en la unidad dental, con demandas que pueden superar los 60 L/min de forma continua.”</li>
+                    </ul>
+                </div>
+                
+                <h2>Conclusión</h2>
+                <p>El cuidado de la unidad odontológica no es simplemente una tarea administrativa, es una responsabilidad fundamental que impacta directamente en la calidad del servicio, la seguridad del paciente y el éxito económico de la práctica. Implementar un programa constante de mantenimiento para la unidad, no solo protege tu inversión, sino que también garantiza que pueda proporcionar el mejor cuidado posible a sus pacientes.</p>
+                
+                <p>Recuerda: en odontología, como en muchos aspectos de la vida, la prevención es siempre mejor que la cura. Un equipo bien cuidado hoy evitará problemas costosos mañana y asegurará que su clínica opere al máximo potencial durante muchos años.</p>
+                <p>Quieres una asesoría profesional, puedes contactarnos.</p>
+                      <!-- Botón Secundario -->
+                        <a href="https://web.whatsapp.com/" 
+                        class="btn btn-secondary"
+                        target="_blank"
+                        title="Contacta con nuestro equipo"
+                        aria-label="Formulario de contacto para consultas">
+                        Contactar
+                        </a>
+                
+                <!-- Navegación entre posts -->
+                <div class="post-navigation">
+                    <div class="nav-post">
+                        <a href="articulo-blog1.html">← Post Anterior:La Importancia del Cuidado de los Equipos Odontológicos</a>
+                    </div>
+                    <div class="nav-post">
+                        <a href="articulo-blog3.html">Post Siguiente: Como seleccionar las piezas de mano de alta y baja rotación →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Búsqueda funcional -->
+                <div class="search-box">
+                    <h3>Buscar en el Blog</h3>
+                    <form class="search-form" onsubmit="performSearch(event)">
+                        <input type="text" class="search-input" placeholder="Ingrese término de búsqueda..." id="searchInput">
+                        <button type="submit" class="search-button">Buscar</button>
+                    </form>
+                    <div id="searchResults" style="margin-top: 10px; font-size: 0.9em;"></div>
+                </div>
+                
+                <!-- Posts recientes -->
+                <div class="recent-posts">
+                    <h3>Post Recientes</h3>
+                    <div class="recent-post">
+                        <a href="articulo-blog1.html">La Importancia del Cuidado de los Equipos Odontológicos</a>
+                        <div class="recent-post-date">12 de Octubre 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog2.html">Cómo seleccionar el compresor para su unidad dental</a>
+                        <div class="recent-post-date">20 de Noviembre 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog3.html">Como seleccionar las piezas de mano de alta y baja rotación</a>
+                        <div class="recent-post-date">28 de diciembre 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog4.html">La manera correcta de instalar una unidad odontológica</a>
+                        <div class="recent-post-date">10 de Enero 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog5.html">La importancia de la ergonómia en la odontología.</a>
+                        <div class="recent-post-date">10 de Enero 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog6.html">Sillón: ¿mecanico-hidráulico, electro-hidráulico o eléctrico? cuál escoger</a>
+                        <div class="recent-post-date">25 de Enero 2025</div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+        
+        <!-- Sección de comentarios funcional -->
+        <section class="comments-section">
+            <h3>Comentarios</h3>
+            
+            <!-- Comentarios existentes -->
+            <div class="existing-comments" id="existingComments">
+                <div class="comment">
+                    <div class="comment-author">Dr. María González</div>
+                    <div class="comment-date">22 de diciembre 2025, 14:30</div>
+                    <div class="comment-text">Excelente artículo. El mantenimiento preventivo ha reducido mis costos de reparación en un 60%. Muy recomendable implementar estos protocolos.</div>
+                </div>
+                <div class="comment">
+                    <div class="comment-author">Lic. Ana Rodríguez</div>
+                    <div class="comment-date">22 de diciembre 2025, 16:45</div>
+                    <div class="comment-text">Como higienista, puedo confirmar que el cuidado adecuado del instrumental es fundamental. Este artículo debería ser lectura obligatoria para todo el equipo.</div>
+                </div>
+                <div class="comment">
+                    <div class="comment-author">Dr. Pedro Martínez</div>
+                    <div class="comment-date">22 de diciembre 2025, 18:20</div>
+                    <div class="comment-text">Muy completo. Añadiría la importancia de mantener registros detallados de mantenimiento para auditorías y certificaciones.</div>
+                </div>
+            </div>
+            
+            <!-- Formulario de comentarios -->
+            <form class="comment-form" onsubmit="submitComment(event)">
+                <div class="form-group">
+                    <label for="commentName">Nombre *</label>
+                    <input type="text" id="commentName" name="name" required autocomplete="name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="commentEmail">Email *</label>
+                    <input type="email" id="commentEmail" name="email" required autocomplete="email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="commentPhone">Número de Celular</label>
+                    <input type="tel" id="commentPhone" name="phone" pattern="[0-9]{10}" autocomplete="tel">
+                </div>
+                
+                <div class="form-group">
+                    <label for="commentText">Comentario *</label>
+                    <textarea id="commentText" name="comment" required placeholder="Comparte tu experiencia o pregunta sobre el cuidado de equipos odontológicos..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Enviar Comentario</button>
+            </form>
+        </section>
+    </div>
+  
+ <!--=========================================================================================================================================-->
+  <!-- CARRUSEL LOGO -->
+ <section class="marcas-atod" aria-label="Marcas con las que trabajamos">
+    <div class="marcas-atod__header">
+      <h2>Marcas con las que trabajamos</h2>
+      <p>Repuestos originales y compatibles con las principales marcas del mercado odontológico.</p>
+    </div>
+
+    <div class="marcas-atod__wrapper">
+      <div class="marcas-atod__track" id="marquesinaTrack" role="list">
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+          <!---DUPLICADO DE LOGOS-->
+           <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+      </div>
+    </div>
+  </section>
+
+  <!--=============================================================================================================================-->
+  <!-- Footer -->
+<footer class="footer">
+    <div class="footer-background">
+        <img src="img/footer-bg.png" alt="Footer Background">
+    </div>
+    
+    <div class="footer-content">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo y descripción -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="img/logos/logo-de-tu-sitio2.png" alt="Logo Empresa">
+                    </div>
+                    <div class="footer-description">
+                        <p>ATOD Asistencia Técnica Odontológica. Respaldo técnico y confianza para tu consultorio con más de 25 años de experiencia, con soporte técnico odontológico especializado. Póngase en contacto con nosotros.</p>
+                    </div>
+                </div>
+                
+                <!-- Columna 2: Menú -->
+<div class="footer-column">
+    <h2 class="footer-title">Menú</h2>
+    <nav class="footer-menu" aria-label="Menú del pie de página">
+        <ul>
+            <li><a href="index.html" class="footer-link">Inicio</a></li>
+            <li><a href="nosotros.html" class="footer-link">Nosotros</a></li>
+            <li><a href="servicios.html" class="footer-link">Servicios</a></li>
+            <li><a href="galeria.html" class="footer-link">Galería</a></li>
+            <li><a href="clientes.html" class="footer-link">Clientes</a></li>
+             <li><a href="cursos.html" class="footer-link">Cursos</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+        </ul>
+    </nav>
+</div>
+                
+                <!-- Columna 3: Contacto -->
+                <div class="footer-column">
+                    <h3 class="footer-title">CONTACTO</h3>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Lima - Perú</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contact-text">+51 904105051</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <a href="mailto:info@empresa.com" class="contact-link">info@empresa.com</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna 4: Suscripción -->
+                <div class="footer-column">
+                    <h3 class="footer-title">SUSCRÍBETE</h3>
+                    <div class="footer-newsletter">
+                        <p class="newsletter-text">Recibe las últimas noticias y ofertas especiales</p>
+                        <form id="newsletter-form" class="newsletter-form">
+                            <div class="form-group">
+                                <input 
+                                    type="email" 
+                                    id="email-subscribe" 
+                                    class="newsletter-input" 
+                                    placeholder="Tu correo electrónico"
+                                    required
+                                    aria-label="Correo electrónico para suscripción"
+                                >
+                                <button type="submit" class="newsletter-button">
+                                    Suscribirse
+                                </button>
+                            </div>
+                            <div class="privacy-checkbox">
+                                <input type="checkbox" id="privacy-check" required>
+                                <label for="privacy-check">
+                                    Acepto la <a href="politica-privacidad.html" target="_blank">Política de Privacidad</a> y los <a href="terminos-condiciones.html" target="_blank">Términos y Condiciones</a>
+                                </label>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Tu Empresa. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="politica-privacidad.html">Política de Privacidad</a>
+                        <span>|</span>
+                        <a href="terminos-condiciones.html">Términos y Condiciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- ===== BOTÓN SUBIR ===== -->
+  <button class="btn-subir" id="btnSubir" aria-label="Volver al inicio de la página" title="Volver arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+<script src="js/main.js"></script>
+
+</body>
+</html>

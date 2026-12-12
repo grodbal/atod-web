@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articulo blog1 - ATOD</title>
+    <meta name="description" content="Conoce la historia, misión y equipo de ATOD. Más de 25 años brindando reparación, instalación y asesoría especializada en unidades dentales en Perú.">
+    <meta name="keywords" content="servicio técnico dental, reparación unidades dentales, historia ATOD, mantenimiento odontológico">
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:title" content="Sobre Nosotros - ATOD Asistencia Técnica Odontológica">
+    <meta property="og:description" content="25 años de experiencia en el mantenimiento y reparación de equipos odontológicos.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link rel="icon" href="img/logos/logo- favicon-100.jpg" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="mainHeader">
+    <div class="header-container">
+        <div class="logo-section">
+            <a href="index.html" class="logo-link" aria-label="Ir a inicio">
+            <img src="img/logos/logo-solo.jpg" alt="Logo Asistencia Técnica Odontológica" class="logo">
+            </a>
+            <div class="company-text">
+            <span class="line1">Asistencia</span>
+            <span class="line2">Técnica</span>
+            <span class="line3">Odontológica</span>
+            <span class="line4">Diseño</span>
+            </div>
+        </div>
+       <nav class="main-nav" itemscope itemtype="https://schema.org/SiteNavigationElement" aria-label="Navegación principal">
+            <button class="mobile-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active" data-page="inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="nosotros.html" class="nav-link" data-page="nosotros">Nosotros</a>
+                </li>
+
+                <!-- ===== SERVICIO CON SUB-SUBMENÚ ===== -->
+                <li class="nav-item has-dropdown">
+                    <a href="servicios.html" class="nav-link" data-page="servicios" aria-haspopup="true" aria-expanded="false">
+                        Servicio</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de servicios" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                  
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de servicios">
+
+                        <!-- Reparación -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="reparacion">
+                                Reparación
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de reparación">
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-unidades-odont.html" role="menuitem">Reparación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-compresoras.html" role="menuitem">Reparación de compresoras</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-piezas-mano.html" role="menuitem">Reparación de piezas de mano</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-perifericos.html" role="menuitem">Reparación de periféricos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Mantenimiento -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="mantenimiento">
+                                Mantenimiento
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de mantenimiento">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-mantenimiento.html" role="menuitem">Mantenimientos</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repotenciacion.html" role="menuitem">Repotenciación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="retapizado-sillones.html" role="menuitem">Retapizados de sillones</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repuestos-venta-instalacion.html" role="menuitem">Repuestos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Elaboración -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="elaboracion">
+                                Elaboración
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de elaboración">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-elaboracion-centro-estudio.html" role="menuitem">Elaboración centro de estudios</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-muebles-melamina.html" role="menuitem">Elaboración módulos de melamina</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio_fabricacion_cobertor.html" role="menuitem">Elaboración cobertor acústico</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servico_tablero_electrico.html" role="menuitem">Elaboración de tablero eléctrico</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <!-- ===== PLANES CON SUBMENÚ ===== -->
+                <!--<li class="nav-item has-dropdown">
+                    <a href="planes.html" class="nav-link" data-page="planes" aria-haspopup="true" aria-expanded="false">
+                        Planes</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de planes" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                    
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de planes">
+                        <li class="dropdown-item">
+                            <a href="plan-mantenimiento.html" role="menuitem" data-service="planes">Planes de mantenimientos</a>
+                        </li>
+                        <li class="dropdown-item">
+                            <a href="membresia.html" role="menuitem" data-service="membresia">Membresía</a>
+                        </li>
+                    </ul>
+                </li>-->
+
+                <li class="nav-item">
+                    <a href="galeria.html" class="nav-link" data-page="galeria">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="clientes.html" class="nav-link" data-page="clientes">Clientes</a>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="cursos.html" class="nav-link" data-page="cursos" aria-haspopup="true" aria-expanded="false">
+                        Cursos</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de cursos" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu" role="menu" aria-label="Submenú de cursos">
+                              <li class="dropdown-item">
+                                  <a href="Curso-unidad-odontologica.html" role="menuitem" data-service="reparacion">Curso de unidad odontológica</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-compresora-dental.html" role="menuitem" data-service="reparacion">Curso de compresora dental</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-reparacion-pieza-mano.html" role="menuitem" data-service="reparacion">Curso de piezas de mano</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-perifericos.html" role="menuitem" data-service="reparacion">Curso equipos periféricos</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-Diseño-tecnico-ergonomia.html" role="menuitem" data-service="reparacion">Curso Diseño técnico y ergonomía</a>
+                              </li>
+                        </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link" data-page="blog">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contacto.html" class="nav-link" data-page="contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+  <div class="container">
+        <!-- Header con imagen y título -->
+        <div class="header-section">
+            <div class="hero-image">
+                <div class="hero-overlay"></div>
+                <img src="img/Imagenes_articulos_blog/articulo12.fw.png" alt="">
+            </div>
+        <!--<div class="main-title">
+                <h1>La Importancia del Cuidado de los Equipos Odontológicos</h1>
+                <div class="post-meta">
+                    <span>📅 22 de diciembre de 2025</span>
+                    <span>✍️ Dr. Carlos Martínez</span>
+                    <span>💬 <span id="comment-count">3</span> Comentarios</span>
+                </div>
+            </div>-->
+        </div>
+        
+        <!-- Contenido principal -->
+         <div class="main-title">
+                <h1>La Importancia del Cuidado de los Equipos Odontológicos</h1>
+                <div class="post-meta">
+                    <span>📅 12 de Octubre de 2025</span>
+                    <span>✍️ Téc. Wilfredo Rodríguez</span>
+                    <span>💬 <span id="comment-count">3</span> Comentarios</span>
+                </div>
+            </div>
+        <div class="main-content">
+            
+            <!-- Artículo -->
+            <div class="article-content">
+                <p>Cuidar de la unidad odontológica es garantizar seguridad, eficiencia y continuidad en el cuidado bucal de sus pacientes.
+                    El cuidado y mantenimiento de los equipos odontológicos representa uno de los aspectos más importantes en la práctica dental de hoy. No solo se trata de proteger una inversión significativa, sino de garantizar la seguridad de los pacientes, la eficiencia operativa y el éxito a largo plazo de cualquier consultorio particular y clínica dental.</p>
+                
+                <h2>¿Qué es la prevención en las unidades odontológicas?</h2>
+                <p>Los equipos odontológicos son el corazón de cualquier tratamiento que se realize en la boca de los pacientes. Su correcto funcionamiento influye directamente en la calidad del tratamiento, la experiencia del paciente y la reputación profesional. Un equipo que no tiene mantenimiento, puede comprometer la evaluación en los pacientes, aumentar el riesgo de infecciones y generar perdidas económicas por el tiempo de inactividad de la unidad.</p>
+                <p>La prevención en las unidades odontológicas consiste en realizar <strong>un mantenimiento preventivo programado, inspecciones técnicas, limpieza interna, lubricación, calibración y verificación de todos los sistemas de la unidad dental antes de que aparezcan fallas</strong>.
+
+                <p>El mantenimiento preventivo incluye:</p>
+                <ul>
+                    <li>Evaluación y revisión del Sistema neumático (aire y agua).</li>
+                    <li>Revision del estado de las Piezas de mano y sus mangueras.</li>
+                    <li>Sistema eléctrico y electrónico.</li>
+                    <li>Movientos independientes y automaticos del Sillón dental (motores, pistones, tapicería).</li>
+                    <li>Estado de funcioanmiento del reflector, intensidad de luz y área de trabajo.</li>
+                    <li>Revision de los sitemas de succion, salida de agua y drenaje.</li>
+                </ul>
+
+                <!--IMAGEN SEO-->
+                <div class="seo-figure-section">
+    <figure itemscope itemtype="https://schema.org">
+        <img src="img/imagenes_seo_blog/imagen9.jpg"
+             width="700" height="300"
+             loading="lazy" decoding="async"
+             alt="Mantenimiento unidad dental"
+             itemprop="contentUrl">
+        
+        <figcaption id="fig-title" itemprop="name">Mantenimiento caja de control</figcaption>
+        
+        <!-- Si no quieres mostrar el figcaption visualmente, usa esto en su lugar: -->
+        <!-- <span style="display:none;">
+            <meta itemprop="name" content="Mantenimiento caja de control">
+            <meta itemprop="width" content="700">
+            <meta itemprop="height" content="300">
+            <meta itemprop="encodingFormat" content="image/webp">
+        </span> -->
+    </figure>
+</div>
+                <div class="highlight-box">
+                    <strong>Dato importante:</strong> Estudios demuestran que el 80% de las fallas en equipos dentales se pueden prevenir con un programa adecuado de mantenimiento preventivo.
+                </div>
+                
+                <h2>Beneficios</h2>
+                <p>El cuidado de las unidades odontológicas, parte de realizar un buen mantenimiento preventivo, no solo es mirar la unidad y no revisar, sino realizar la evaluación, revisión en los componentes de la unidad y solucionar el problema. Para que siempre estén en buen estado de funcionamiento; <strong>debemos adelantarnos al problema</strong>.</p>
+                <p> A veces sucede que los mismos profesionales mencionan que desean un servicio técnico, cuando este se realiza y se les sugiere que hay otros problermas que se pueden presentar, mencionan que nunca han tenido problemas y que lo dejemos como esta; no mucho tiempo después estos empiezan a fallar y nuevamente incurren en otro servicio técnico lo que provoca un mayor gasto económico y todo por no relizar en su debido momento una evaluación y reparación completa.</p>
+                <p>Por eso mirar a la unidad odontológica como una <strong>inversión</strong> y no como un gasto, trae muchos beneficios; beneficios como:</p>
+                <ul class="beneficios-prevencion">
+                    <li><strong>1. Mayor vida útil del equipo</strong>
+                        <p>Un mantenimiento preventivo adecuado puede duplicar la vida útil de una unidad odontológica, evitando desgaste prematuro de los componentes que lo conforman, tanto en los componentes internos y externos.</p>
+                    </li>
+                    <li><strong>2. Reducción de fallas inesperadas</strong>
+                        <p>La prevención permite detectar fugas de agua o aire, ruidos anómalos, caídas de presión o problemas eléctricos antes de que se conviertan en averías graves.</p>
+                    </li>
+                    <li> <strong>3. Continuidad del servicio clínico</strong>
+                        <p>Evita la cancelación de citas y pérdidas económicas por equipos fuera de servicio y reprogramacion de los pacientes.</p>
+                    </li>
+                    <li><strong>4.Mayor seguridad para pacientes y personal</strong>
+                        <p>Equipos donde se relaizan mantenimientos preventivos, reducen riesgos eléctricos, problemas con el sistema neumático y la contaminación cruzada.</p>
+                    </li>
+                    <li><strong>5. Mejor rendimiento y precisión</strong>
+                        <p>Una unidad odontológica bien calibrada garantiza una presión de aire correcta en sus sistema y en las piezas de mano, un flujo de agua estable, un  mejor desempeño de las piezas de mano, una buena intensidad de luz en el area de trabajo  y movimientos correctos del sillón.</p>
+                    </li>
+                    <li><strong>6. Ahorro económico a largo plazo</strong>
+                        <p>El mantenimiento preventivo siempre es más económico que una reparación correctiva ya que este último conlleva en muchos casos cambios de componentes.</p>
+                    </li>
+                </ul>
+                
+                 <!--IMAGEN SEO-->
+                <div class="seo-figure-section">
+    <figure itemscope itemtype="https://schema.org">
+        <img src="img/imagenes_seo_blog/imagen7.jpg"
+             width="700" height="300"
+             loading="lazy" decoding="async"
+             alt="Mantenimiento unidad dental"
+             itemprop="contentUrl">
+        
+        <figcaption id="fig-title-2" itemprop="caption">
+            
+            <p>Mantenimiento en caja de control</p>
+            <meta itemprop="name" content="Mantenimiento caja de control">
+            <meta itemprop="width" content="800">
+            <meta itemprop="height" content="450">
+            <meta itemprop="encodingFormat" content="image/jpeg">
+        </figcaption>
+    </figure>
+</div>
+
+
+
+
+                <!--<h3>Equipos electrónicos</h3>
+                <ul>
+                    <li>Limpieza con alcohol isopropílico al 70%</li>
+                    <li>Evitar la entrada de líquidos en los componentes</li>
+                    <li>Calibración regular según el manual del fabricante</li>
+                    <li>Protección contra polvo y humedad</li>
+                </ul>
+                
+                <div class="warning-box">
+                    <strong>¡Importante!</strong> Nunca utilice lejía o productos corrosivos en equipos electrónicos, ya que pueden dañar los componentes internos.
+                </div>-->
+                
+                <h2>Características de un Mantenimiento preventivo</h2>
+                <p>El mantenimiento preventivo es la clave para evitar fallas costosas y prolongar la vida útil de los equipos es por esto que un buen programa de mantenimiento preventivo debe incluir:</p>
+                
+                <ul>
+                    <li><strong>Inspección técnica completa de la unidad odontológica</strong> Revisión diaria de signos de desgaste o daño.</li>
+                    <li><strong>Limpieza y estado del tapiz</strong> Revision de la densidad de la espuma y el tapizado y/o plastificado.</li>
+                    <li><strong>Lubricación de partes móviles</strong> Lubricación de los puntos de encaje de las piezas y las partes articulables.</li>
+                    <li><strong>Verificación de presión de aire y caudal de agua</strong> Revisión de las presiones de aire y agua en el circuito del sistema.</li>
+                    <li><strong>Revisión del sistema eléctrico y conexiones</strong> Verificacion del estado de los cables, trnaformador y estado del foco.</li>
+                    <li><strong>Ajuste y calibración de sillón y lámpara</strong> Revisión de los sistemas independientes y automáticos del movimiento del sillón y la calibración del área de trabajo del reflector.</li>
+                    <li><strong>Registro técnico de cada intervención</strong> Registro detallado de todas las actividades realizads dentro del mantenimiento.</li>
+                </ul>
+                
+                <h2>¿Qué problemas surgen al no realizar un mantenimiento preventivo?</h2>
+                <p>El cuidado de la unidad odontologica muchas veces se pasa por alto, y solo se reacciona cuando este presenta una falla en pleno tratamiento, y esto es algo común; la mayoría de las atenciones técnicas son para solucionar de forma correctiva los problemas presentados.</p>
+                <p>El no tener un mantenimiento preventivo puede derivar en lo siguiente:</p>
+                
+                <ul>
+                    <li>Fallas repentinas del sillón dental durante la atención.</li>
+                    <li>Daños en piezas de mano por aire contaminado o presión incorrecta.</li>
+                    <li>Fugas de agua o aire que afectan otros sistemas.</li>
+                    <li>Riesgo de contaminación bacteriana en las líneas de agua.</li>
+                    <li>Altos costos de reparación correctiva.</li>
+                    <li>Interrupciones constantes en la atención al paciente.</li>
+                    <li>Pérdida de confianza del paciente y mala imagen del consultorio.</li>
+                </ul>
+                
+                 <!--IMAGEN SEO-->
+                <div class="seo-figure-section">
+    <figure itemscope itemtype="https://schema.org">
+        <img src="img/imagenes_seo_blog/imagen8.fw.png"
+             width="700" height="500"
+             loading="lazy" decoding="async"
+             alt="Mantenimiento unidad dental"
+             itemprop="contentUrl">
+        
+        <figcaption id="fig-title-3" itemprop="caption">
+            <!-- Texto visible de tu pie de foto (si tienes) -->
+            <meta itemprop="name" content="Mantenimiento caja de control">
+            <meta itemprop="width" content="800">
+            <meta itemprop="height" content="450">
+            <meta itemprop="encodingFormat" content="image/png">
+        </figcaption>
+    </figure>
+</div>
+
+
+                <div class="warning-box">
+                    <ul class="recuerde">
+                        <li><strong>Recuerde:</strong></li>
+                        <li>El realizar un Mantenimiento Preventivo a su unidad odontológica es una <strong>inversión</strong>, no un gasto y lo ayudará a trabajar sin preocupaciones</li>
+                    </ul>
+                </div>
+                
+                <h2>Conclusión</h2>
+                <p>El cuidado de la unidad odontológica no es simplemente una tarea administrativa, es una responsabilidad fundamental que impacta directamente en la calidad del servicio, la seguridad del paciente y el éxito económico de la práctica. Implementar un programa constante de mantenimiento para la unidad, no solo protege tu inversión, sino que también garantiza que pueda proporcionar el mejor cuidado posible a sus pacientes.</p>
+                
+                <p>Recuerda: en odontología, como en muchos aspectos de la vida, la prevención es siempre mejor que la cura. Un equipo bien cuidado hoy evitará problemas costosos mañana y asegurará que su clínica opere al máximo potencial durante muchos años.</p>
+                <p>Quieres una asesoría profesional, puedes contactarnos.</p>
+                      <!-- Botón Secundario -->
+                        <a href="https://web.whatsapp.com/" 
+                        class="btn btn-secondary"
+                        target="_blank"
+                        title="Contacta con nuestro equipo"
+                        aria-label="Formulario de contacto para consultas">
+                        Contactar
+                        </a>
+                
+                <!-- Navegación entre posts -->
+                <div class="post-navigation">
+                    
+                    <!--<div class="nav-post">
+                        <a href="articulo-blog1.html">← Post Anterior: Prevención en Unidades Odontológicas</a>
+                    </div>-->
+                    <div class="nav-post">
+                        <a href="articulo-blog2.html">Post Siguiente: Cómo seleccionar el compresor para su unidad dental →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Búsqueda funcional -->
+                <div class="search-box">
+                    <h3>Buscar en el Blog</h3>
+                    <form class="search-form" onsubmit="performSearch(event)">
+                        <input type="text" class="search-input" placeholder="Ingrese término de búsqueda..." id="searchInput">
+                        <button type="submit" class="search-button">Buscar</button>
+                    </form>
+                    <div id="searchResults" style="margin-top: 10px; font-size: 0.9em;"></div>
+                </div>
+                
+                <!-- Posts recientes -->
+                <div class="recent-posts">
+                    <h3>Post Recientes</h3>
+                    <div class="recent-post">
+                        <a href="articulo-blog1.html">La Importancia del Cuidado de los Equipos Odontológicos</a>
+                        <div class="recent-post-date">12 de Octubre 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog2.html">Cómo seleccionar el compresor para su unidad dental</a>
+                        <div class="recent-post-date">20 de Noviembre 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog3.html">Como seleccionar las piezas de mano de alta y baja rotación</a>
+                        <div class="recent-post-date">28 de diciembre 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog4.html">La manera correcta de instalar una unidad odontológica</a>
+                        <div class="recent-post-date">10 de Enero 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog5.html">La importancia de la ergonómia en la odontología.</a>
+                        <div class="recent-post-date">10 de Enero 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog6.html">Sillón: ¿mecanico-hidráulico, electro-hidráulico o eléctrico? cuál escoger</a>
+                        <div class="recent-post-date">25 de Enero 2025</div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+        
+        <!-- Sección de comentarios funcional -->
+        <section class="comments-section">
+            <h3>Comentarios</h3>
+            
+            <!-- Comentarios existentes -->
+            <div class="existing-comments" id="existingComments">
+                <div class="comment">
+                    <div class="comment-author">Dr. María González</div>
+                    <div class="comment-date">22 de diciembre 2025, 14:30</div>
+                    <div class="comment-text">Excelente artículo. El mantenimiento preventivo ha reducido mis costos de reparación en un 60%. Muy recomendable implementar estos protocolos.</div>
+                </div>
+                <div class="comment">
+                    <div class="comment-author">Lic. Ana Rodríguez</div>
+                    <div class="comment-date">22 de diciembre 2025, 16:45</div>
+                    <div class="comment-text">Como higienista, puedo confirmar que el cuidado adecuado del instrumental es fundamental. Este artículo debería ser lectura obligatoria para todo el equipo.</div>
+                </div>
+                <div class="comment">
+                    <div class="comment-author">Dr. Pedro Martínez</div>
+                    <div class="comment-date">22 de diciembre 2025, 18:20</div>
+                    <div class="comment-text">Muy completo. Añadiría la importancia de mantener registros detallados de mantenimiento para auditorías y certificaciones.</div>
+                </div>
+            </div>
+            
+            <!-- Formulario de comentarios -->
+            <form class="comment-form" onsubmit="submitComment(event)">
+                <div class="form-group">
+                    <label for="commentName">Nombre *</label>
+                    <input type="text" id="commentName" name="name" required autocomplete="name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="commentEmail">Email *</label>
+                    <input type="email" id="commentEmail" name="email" required autocomplete="email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="commentPhone">Número de Celular</label>
+                    <input type="tel" id="commentPhone" name="phone" pattern="[0-9]{10}" autocomplete="tel">
+                </div>
+                
+                <div class="form-group">
+                    <label for="commentText">Comentario *</label>
+                    <textarea id="commentText" name="comment" required placeholder="Comparte tu experiencia o pregunta sobre el cuidado de equipos odontológicos..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Enviar Comentario</button>
+            </form>
+        </section>
+    </div>
+  
+ <!--=========================================================================================================================================-->
+  <!-- CARRUSEL LOGO -->
+ <section class="marcas-atod" aria-label="Marcas con las que trabajamos">
+    <div class="marcas-atod__header">
+      <h2>Marcas con las que trabajamos</h2>
+      <p>Repuestos originales y compatibles con las principales marcas del mercado odontológico.</p>
+    </div>
+
+    <div class="marcas-atod__wrapper">
+      <div class="marcas-atod__track" id="marquesinaTrack" role="list">
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+          <!---DUPLICADO DE LOGOS-->
+           <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+      </div>
+    </div>
+  </section>
+
+  <!--=============================================================================================================================-->
+  <!-- Footer -->
+<footer class="footer">
+    <div class="footer-background">
+        <img src="img/footer-bg.png" alt="Footer Background">
+    </div>
+    
+    <div class="footer-content">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo y descripción -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="img/logos/logo-de-tu-sitio2.png" alt="Logo Empresa">
+                    </div>
+                    <div class="footer-description">
+                        <p>ATOD Asistencia Técnica Odontológica. Respaldo técnico y confianza para tu consultorio con más de 25 años de experiencia, con soporte técnico odontológico especializado. Póngase en contacto con nosotros.</p>
+                    </div>
+                </div>
+                
+                <!-- Columna 2: Menú -->
+<div class="footer-column">
+    <h2 class="footer-title">Menú</h2>
+    <nav class="footer-menu" aria-label="Menú del pie de página">
+        <ul>
+            <li><a href="index.html" class="footer-link">Inicio</a></li>
+            <li><a href="nosotros.html" class="footer-link">Nosotros</a></li>
+            <li><a href="servicios.html" class="footer-link">Servicios</a></li>
+            <li><a href="galeria.html" class="footer-link">Galería</a></li>
+            <li><a href="clientes.html" class="footer-link">Clientes</a></li>
+             <li><a href="cursos.html" class="footer-link">Cursos</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+        </ul>
+    </nav>
+</div>
+                
+                <!-- Columna 3: Contacto -->
+                <div class="footer-column">
+                    <h3 class="footer-title">CONTACTO</h3>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Lima - Perú</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contact-text">+51 904105051</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <a href="mailto:info@empresa.com" class="contact-link">info@empresa.com</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna 4: Suscripción -->
+                <div class="footer-column">
+                    <h3 class="footer-title">SUSCRÍBETE</h3>
+                    <div class="footer-newsletter">
+                        <p class="newsletter-text">Recibe las últimas noticias y ofertas especiales</p>
+                        <form id="newsletter-form" class="newsletter-form">
+                            <div class="form-group">
+                                <input 
+                                    type="email" 
+                                    id="email-subscribe" 
+                                    class="newsletter-input" 
+                                    placeholder="Tu correo electrónico"
+                                    required
+                                    aria-label="Correo electrónico para suscripción"
+                                >
+                                <button type="submit" class="newsletter-button">
+                                    Suscribirse
+                                </button>
+                            </div>
+                            <div class="privacy-checkbox">
+                                <input type="checkbox" id="privacy-check" required>
+                                <label for="privacy-check">
+                                    Acepto la <a href="politica-privacidad.html" target="_blank">Política de Privacidad</a> y los <a href="terminos-condiciones.html" target="_blank">Términos y Condiciones</a>
+                                </label>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Tu Empresa. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="politica-privacidad.html">Política de Privacidad</a>
+                        <span>|</span>
+                        <a href="terminos-condiciones.html">Términos y Condiciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- ===== BOTÓN SUBIR ===== -->
+  <button class="btn-subir" id="btnSubir" aria-label="Volver al inicio de la página" title="Volver arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+<script src="js/main.js"></script>
+
+</body>
+</html>

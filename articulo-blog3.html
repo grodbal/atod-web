@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articulo blog3 - ATOD</title>
+    <meta name="description" content="Conoce la historia, misión y equipo de ATOD. Más de 25 años brindando reparación, instalación y asesoría especializada en unidades dentales en Perú.">
+    <meta name="keywords" content="servicio técnico dental, reparación unidades dentales, historia ATOD, mantenimiento odontológico">
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:title" content="Sobre Nosotros - ATOD Asistencia Técnica Odontológica">
+    <meta property="og:description" content="25 años de experiencia en el mantenimiento y reparación de equipos odontológicos.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link rel="icon" href="img/logos/logo- favicon-100.jpg" type="image/jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header id="mainHeader">
+    <div class="header-container">
+        <div class="logo-section">
+            <a href="index.html" class="logo-link" aria-label="Ir a inicio">
+            <img src="img/logos/logo-solo.jpg" alt="Logo Asistencia Técnica Odontológica" class="logo">
+            </a>
+            <div class="company-text">
+            <span class="line1">Asistencia</span>
+            <span class="line2">Técnica</span>
+            <span class="line3">Odontológica</span>
+            <span class="line4">Diseño</span>
+            </div>
+        </div>
+       <nav class="main-nav" itemscope itemtype="https://schema.org/SiteNavigationElement" aria-label="Navegación principal">
+            <button class="mobile-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active" data-page="inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="nosotros.html" class="nav-link" data-page="nosotros">Nosotros</a>
+                </li>
+
+                <!-- ===== SERVICIO CON SUB-SUBMENÚ ===== -->
+                <li class="nav-item has-dropdown">
+                    <a href="servicios.html" class="nav-link" data-page="servicios" aria-haspopup="true" aria-expanded="false">
+                        Servicio</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de servicios" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                  
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de servicios">
+
+                        <!-- Reparación -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="reparacion">
+                                Reparación
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de reparación">
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-unidades-odont.html" role="menuitem">Reparación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-compresoras.html" role="menuitem">Reparación de compresoras</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-piezas-mano.html" role="menuitem">Reparación de piezas de mano</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-perifericos.html" role="menuitem">Reparación de periféricos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Mantenimiento -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="mantenimiento">
+                                Mantenimiento
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de mantenimiento">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-mantenimiento.html" role="menuitem">Mantenimientos</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repotenciacion.html" role="menuitem">Repotenciación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="retapizado-sillones.html" role="menuitem">Retapizados de sillones</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repuestos-venta-instalacion.html" role="menuitem">Repuestos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Elaboración -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="elaboracion">
+                                Elaboración
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de elaboración">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-elaboracion-centro-estudio.html" role="menuitem">Elaboración centro de estudios</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-muebles-melamina.html" role="menuitem">Elaboración módulos de melamina</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio_fabricacion_cobertor.html" role="menuitem">Elaboración cobertor acústico</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servico_tablero_electrico.html" role="menuitem">Elaboración de tablero eléctrico</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <!-- ===== PLANES CON SUBMENÚ ===== -->
+                <!--<li class="nav-item has-dropdown">
+                    <a href="planes.html" class="nav-link" data-page="planes" aria-haspopup="true" aria-expanded="false">
+                        Planes</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de planes" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                    
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de planes">
+                        <li class="dropdown-item">
+                            <a href="plan-mantenimiento.html" role="menuitem" data-service="planes">Planes de mantenimientos</a>
+                        </li>
+                        <li class="dropdown-item">
+                            <a href="membresia.html" role="menuitem" data-service="membresia">Membresía</a>
+                        </li>
+                    </ul>
+                </li>-->
+
+                <li class="nav-item">
+                    <a href="galeria.html" class="nav-link" data-page="galeria">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="clientes.html" class="nav-link" data-page="clientes">Clientes</a>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="cursos.html" class="nav-link" data-page="cursos" aria-haspopup="true" aria-expanded="false">
+                        Cursos</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de cursos" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu" role="menu" aria-label="Submenú de cursos">
+                              <li class="dropdown-item">
+                                  <a href="Curso-unidad-odontologica.html" role="menuitem" data-service="reparacion">Curso de unidad odontológica</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-compresora-dental.html" role="menuitem" data-service="reparacion">Curso de compresora dental</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-reparacion-pieza-mano.html" role="menuitem" data-service="reparacion">Curso de piezas de mano</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-perifericos.html" role="menuitem" data-service="reparacion">Curso equipos periféricos</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="Curso-Diseño-tecnico-ergonomia.html" role="menuitem" data-service="reparacion">Curso Diseño técnico y ergonomía</a>
+                              </li>
+                        </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link" data-page="blog">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contacto.html" class="nav-link" data-page="contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+           <div class="container">
+        <!-- Header con imagen y título -->
+        <div class="header-section">
+            <div class="hero-image">
+                <div class="hero-overlay"></div>
+                <img src="img/Imagenes_articulos_blog/articulo14A.jpg" class="blog2" alt="Como seleccionar las piezas de mano de alta y baja rotación">
+            </div>
+        <!--<div class="main-title">
+                <h1>La Importancia del Cuidado de los Equipos Odontológicos</h1>
+                <div class="post-meta">
+                    <span>📅 22 de diciembre de 2025</span>
+                    <span>✍️ Dr. Carlos Martínez</span>
+                    <span>💬 <span id="comment-count">3</span> Comentarios</span>
+                </div>
+            </div>-->
+        </div>
+        
+        <!-- Contenido principal -->
+         <div class="main-title">
+                <h1>Como seleccionar las piezas de mano de alta y baja rotación</h1>
+                <div class="post-meta">
+                    <span>📅 28 de diciembre de 2025</span>
+                    <span>✍️ Téc. Wilfredo Rodríguez</span>
+                    <span>💬 <span id="comment-count">3</span> Comentarios</span>
+                </div>
+            </div>
+        <div class="main-content">
+            
+            <!-- Artículo -->
+            <div class="article-content">
+                
+                <p class="parrafo1">Elegir correctamente las piezas de mano odontológicas es clave para garantizar precisión clínica, comodidad de trabajo y durabilidad del equipo. Tanto las piezas de alta rotación (turbinas) como las de baja rotación (micromotores, contra ángulos y punta recta) cumplen funciones específicas y requieren criterios técnicos claros al momento de seleccionarlas.</p>
+                
+                <h2><strong>¿Qué son las piezas de mano?</strong></h2>
+                <p>Son instrumentos rotatorios utilizados en odontología para realizar procedimientos como:</p>
+                <ul>
+                    <li>Corte en las piezas dentales</li>
+                    <li>Eliminación de caries</li>
+                    <li>Prepracin de cavidades</li>
+                    <li>Pulido</li>
+                    <li>Profilaxis</li>
+                </ul>
+
+                <h2>Piezas de alta rotación (turbinas)</h2>
+                <h3>¿Que son?</h3>
+                <p>Son herramientas que funcionan con aire comprimido y alcanzan <strong>altísimas velocidades.</strong></p>
+                <p>Las velocidades que alcanzan son entre 300,000 y 450,000 rpm. ideales para cortes rapidos y precisos. En el mercado existen varios tipos de piezas de mano de alta rotación, en este blog solo hablaremos de las piezas de las piezas de mano de alta rotación convencionales, no de las piezas de mano electricas, ese es otro tema que tocaremos en otro artículo.</p>
+                
+                 <h2>Tipos de piezas de mano de alta rotación:</h2>
+
+                <ul class="icon-list">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Piezas de mano standar</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Pieza de mano Push Buttom</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Pieza de mano con Luz led</span>
+                    </li>  
+                </ul>
+                <br>
+                <p><strong>Pieza de mano standar: </strong> esta pieza de mano esta compuesta esencialmente por un canal de aire, uno de agua y un sistema de retorno de aire, utiliza en la mayoría de los casos un salida de refrigeración, la colocacion y extracción de la fresa se realiza mediante un llave, la mayoría de este modelo de piezas de mano no cuentan con luz led, el cambio de fresa es más lento, son resistentes al uso, de fácil mantenimiento  y muy económicas.</p>
+                <p><strong>Pieza de mano Push Buttom: </strong> este tipo de piezas de mano utilizan un sistema de botón que permite cambiar la fresa de forma rápida sin herramientas externas.
+                Esta se encuentra ubicado en la tapa de la cabeza de la turbina, su sistema de sujeción se encuentra en la parte interna (eje), la pieza de mano cuenta con un diseño moderno y ergonómico, es más costosa que la pieza de mano standar, utiliza 2,3 o 4 puntos de refrigeración.</p>
+                <p><strong>Pieza de mano con Luz led: </strong> la pieza de mano con luz led, incorpora iluminación integrada (LED o fibra óptica) para mejorar la visibilidad en el campo o area a trabajar, la alimentación del led es por una fuente de alimentación (fibra optica) o por presión de aire (internamente en la pieza de mano). Se realizan trabajos con más presición ya que el campo o zona de trabajo está mas iluminada, se reducen los errores en el trabajo y es ideal para trabajos de tallado, cuanta con 2,3 o 4 puntos de refrigeración.</p>
+
+               
+                <!--IMAGEN SEO-->
+                <div class="seo-figure-section">
+                   <figure itemscope itemtype="https://schema.org">
+                        <img src="img/imagenes_seo_blog/imagen3.jpg"
+                            width="700" height="300"
+                            loading="lazy" decoding="async"
+                            alt="Tipos de piezas de mano de alta rotación"
+                            itemprop="contentUrl">
+                        <!-- Si usas figcaption, debe ir estrictamente al final (o al principio de todo) -->
+                        <figcaption>Descripción visible de la imagen</figcaption>
+                    </figure>
+                </div>
+
+                <div class="highlight-box">
+                    <strong>Dato importante:</strong> Las turbinas dentales son herramientas esenciales que influyen directamente en la calidad del tratamiento odontológico. Elegir entre una turbina estándar, push button o con luz LED dependerá de tus necesidades, presupuesto y nivel de exigencia clínica.
+                </div>
+                
+                <h2>Piezas de mano de baja rotación</h2>
+                <h3>¿Que són?</h3>
+                <p>En el ámbito odontológico, las piezas de baja rotación son instrumentos motorizados diseñados para trabajar a velocidades moderadas (generalmente entre 0 y 40,000 rpm, aunque en uso clínico frecuente suelen estar entre 5,000 y 20,000 rpm).  
+                A diferencia de la turbina (alta rotación, que corta por velocidad), las piezas de baja rotación cortan, pulen y desgastan por medio de la fuerza (torque). Esto las hace ideales para trabajos de acabado, pulido, eliminación de caries sin riesgo de perforar la pulpa, y procedimientos específicos como endodoncia o cirugía. </p>
+                
+                <h2>Tipos de piezas de mano de baja rotación:</h2>
+
+                    <ul class="icon-list">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Contrángulo</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Pieza recta</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Micromotor</span>
+                    </li>  
+                </ul>
+
+                <br>
+                <p><strong>Contrángulo: </strong> es el más utilizado en los tratamientos, en esta sección nos ocuparemos solo del contrángulo simple (ya que hay otro tipos de contrangulos como el de Reducción, Fibra Optica y el contrangulo por refrigeracion). El contrangulo simple es una pieza con un ángulo (generalmente entre 90° y 100°) en la cabeza, diseñada para facilitar el acceso a la cavidad oral, especialmente en las zonas posteriores (molares y premolares). Utiliza fresas de mango recto corto (con sistema de anclaje por fricción o pestillo). Existen diversos tipos de contrangulos desde los mas comodos hasta los más completos, desde los que usan pestillos para sujetar la fresa hasta los de push buttom.</p>
+
+                                <!--IMAGEN SEO CONTRA-->
+                <div class="seo-figure-section">
+                    <figure itemscope itemtype="https://schema.org">
+                        <img src="img/imagenes_seo_blog/imagen4.jpg"
+                            width="700" height="280"
+                            loading="lazy" decoding="async"
+                            alt="Tipos de contrangulos"
+                            itemprop="contentUrl">
+                        <figcaption id="fig-title-2" itemprop="caption">Tipos de contrangulos</figcaption>
+                    </figure>
+                </div>
+
+
+                <p><strong>Pieza o punta recta: </strong> A diferencia del contrángulo, esta pieza es completamente recta (sin ángulos). La fresa se inserta directamente y se convierte en una prolongación del cuerpo de la pieza, no se usa de forma rutinaria dentro de la boca por la dificultad de acceso a los dientes posteriores. Existen diferentes modelos desde los más económicos hasta los más caros.</p>
+                <p>Usos especificos:</p>
+                <ul>
+                    <li><strong>Cirugía oral:</strong> Para osteotomías (cortar hueso), regularización de crestas alveolares o incluso para corte de tejido óseo en exodoncias complejas (usando fresas de carburo o diamantadas).</li>
+                    <li><strong>Laboratorio dental: </strong> Para tallar prótesis, ajustar estructuras metálicas o de acrílico fuera de la boca del paciente.</li>
+                    <li><strong>Ortodoncia: </strong> En algunos casos, para desgastar o cortar alambres brackets.</li>
+                </ul>
+
+                 <!--IMAGEN SEO PUNTA RECTA-->
+                <div class="seo-figure-section">
+                    <figure class="seo-figure" itemscope itemtype="https://schema.org/ImageObject">
+                        <!-- Imagen next-gen con respaldo -->
+                        <picture>
+                        
+                        <!-- JPG final fallback -->
+                        <img src="img/imagenes_seo_blog/imagen5.jpg"
+                            width="700" height="300"
+                            loading="lazy" decoding="async"
+                            alt="Tipos de puntas rectas"
+                            itemprop="contentUrl">
+
+
+                        </picture>
+                        <!-- Leyenda visible para usuarios y Google -->
+                        <figcaption itemprop="caption">
+                        <p class="semi">Tipos de Puntas Rectas</p>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <p><strong>Micromotor: </strong> No se puede hablar de piezas de baja rotación sin mencionar el micromotor. Para entenderlo de forma sencilla: si las piezas de baja rotación (como el contrángulo) son "el dedo" del dentista, el micromotor es "el brazo y el músculo" que le da la fuerza.</p>
+                <p>El micromotor dental de baja rotación es un dispositivo electromecánico (o neumático) que se acopla al equipo dental y cuya función es generar y transmitir la energía necesaria para hacer girar las fresas y accesorios a velocidades controladas (generalmente de 0 a 40,000 rpm) pero con un alto grado de fuerza (torque). A diferencia de la turbina de alta velocidad, que corta por la pura velocidad (y no tiene fuerza, si la aprietas contra el diente se detiene), el micromotor corta por fuerza bruta controlada.</p>
+                <p>Los micromotores neumaticos funcionan con el aire comprimido de la unidad dental, son ruidosos y menos precisos, su mayor defecto es que no tienen control de torque real: si encuentras resistencia, las revoluciones (rpm) caen drásticamente.</p>
+                <p>A diferencia del micromotro neumatico, la magia del micromotor eléctrico moderno es que es "inteligente". Si tú le programas 20,000 rpm y un torque de 3Ncm, el motor garantiza que, aunque estés presionando muy fuerte contra un diente duro (como retirar una corona de metal), la fresa no bajará de las 20,000 rpm porque el motor inyectará automáticamente más fuerza (torque) para mantener la velocidad. Solo se detendrá si la resistencia supera los 3 Ncm para así evitar romper la fresa o dañar el diente.</p>
+
+                <div class="highlight-box">
+                    <strong>Dato importante:</strong> Esta es la característica más importante de un micromotor: 
+                    <p>Velocidad (rpm): Qué tan rápido gira la fresa.</p>
+                    <p>Torque (medido en Ncm - Newton centímetros): Qué tanta fuerza de empuje hace la fresa mientras gira.</p>
+                </div>
+
+                <!--IMAGEN SEO PUNTA RECTA-->
+                <div class="seo-figure-section">
+                    <figure class="seo-figure" itemscope itemtype="https://schema.org/ImageObject">
+                        <!-- Imagen next-gen con respaldo -->
+                        <picture>
+                        
+                        <!-- JPG final fallback -->
+                        <img src="img/imagenes_seo_blog/imagen6.jpg"
+                            width="700" height="280"
+                            loading="lazy" decoding="async"
+                            alt="Micromotores neumáticos y eléctricos"
+                            itemprop="contentUrl">
+
+                        </picture>
+
+                        <!-- Leyenda visible para usuarios y Google -->
+                        <figcaption itemprop="caption">
+                        <p class="semi">Tipos de Micromotores</p>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                
+                <h2>Conclusión</h2>
+                <p> Las piezas de baja rotación son, sin exagerar, el verdadero "cerebro y músculo" del instrumental odontológico. Si bien la turbina de alta velocidad destaca por su rapidez, son las piezas de baja rotación las que otorgan la precisión, el control y la seguridad que exigen los procedimientos modernos. Desde un meticuloso pulido profiláctico hasta la compleja instrumentación de un conducto radicular o la colocación de un implante, su capacidad para generar alto torque a velocidades controladas las hace insustituibles. Acompañadas de la tecnología actual de los micromotores eléctricos, estas piezas han dejado de ser un simple accesorio para convertirse en las aliadas estratégicas que definen la calidad y el éxito de cualquier tratamiento dental. Asi que esta en Ud, evaluar cual de las piezas de mano de alta y baja rotación elegir.</p>
+                <p>Quieres una asesoría profesional, puedes contactarnos.</p>
+                      <!-- Botón Secundario -->
+                        <a href="https://web.whatsapp.com/" 
+                        class="btn btn-secondary"
+                        target="_blank"
+                        title="Contacta con nuestro equipo"
+                        aria-label="Formulario de contacto para consultas">
+                        Contactar
+                        </a>
+                
+                <!-- Navegación entre posts -->
+                <div class="post-navigation">
+                        <div class="nav-post">
+                            <a href="articulo-blog2.html">← Post Anterior: Cómo seleccionar el compresor para su unidad dental.</a>
+                        </div>
+                    <div class="nav-post">
+                            <a href="articulo-blog4.html">Post Siguiente: La manera correcta de instalar una unidad odontológica →</a>
+                        </div>
+                </div>
+            </div>
+            
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Búsqueda funcional -->
+                <div class="search-box">
+                    <h3>Buscar en el Blog</h3>
+                    <form class="search-form" onsubmit="performSearch(event)">
+                        <input type="text" class="search-input" placeholder="Ingrese término de búsqueda..." id="searchInput">
+                        <button type="submit" class="search-button">Buscar</button>
+                    </form>
+                    <div id="searchResults" style="margin-top: 10px; font-size: 0.9em;"></div>
+                </div>
+                
+                <!-- Posts recientes -->
+                <div class="recent-posts">
+                    <h3>Post Recientes</h3>
+                    <div class="recent-post">
+                        <a href="articulo-blog1.html">La Importancia del Cuidado de los Equipos Odontológicos</a>
+                        <div class="recent-post-date">12 de Octubre 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog2.html">Cómo seleccionar el compresor para su unidad dental</a>
+                        <div class="recent-post-date">20 de Noviembre 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog3.html">Como seleccionar las piezas de mano de alta y baja rotación</a>
+                        <div class="recent-post-date">28 de diciembre 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog4.html">La manera correcta de instalar una unidad odontológica</a>
+                        <div class="recent-post-date">10 de Enero 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog5.html">La importancia de la ergonómia en la odontología.</a>
+                        <div class="recent-post-date">10 de Enero 2025</div>
+                    </div>
+                    <div class="recent-post">
+                        <a href="articulo-blog6.html">Sillón: ¿mecanico-hidráulico, electro-hidráulico o eléctrico? cuál escoger</a>
+                        <div class="recent-post-date">25 de Enero 2025</div>
+                    </div>
+                    
+                </div>
+            </aside>
+        </div>
+        
+        <!-- Sección de comentarios funcional -->
+        <section class="comments-section">
+            <h3>Comentarios</h3>
+            
+            <!-- Comentarios existentes -->
+            <div class="existing-comments" id="existingComments">
+                <div class="comment">
+                    <div class="comment-author">Dr. María González</div>
+                    <div class="comment-date">22 de diciembre 2025, 14:30</div>
+                    <div class="comment-text">Excelente artículo. El mantenimiento preventivo ha reducido mis costos de reparación en un 60%. Muy recomendable implementar estos protocolos.</div>
+                </div>
+                <div class="comment">
+                    <div class="comment-author">Lic. Ana Rodríguez</div>
+                    <div class="comment-date">22 de diciembre 2025, 16:45</div>
+                    <div class="comment-text">Como higienista, puedo confirmar que el cuidado adecuado del instrumental es fundamental. Este artículo debería ser lectura obligatoria para todo el equipo.</div>
+                </div>
+                <div class="comment">
+                    <div class="comment-author">Dr. Pedro Martínez</div>
+                    <div class="comment-date">22 de diciembre 2025, 18:20</div>
+                    <div class="comment-text">Muy completo. Añadiría la importancia de mantener registros detallados de mantenimiento para auditorías y certificaciones.</div>
+                </div>
+            </div>
+            
+            <!-- Formulario de comentarios -->
+            <form class="comment-form" onsubmit="submitComment(event)">
+                <div class="form-group">
+                    <label for="commentName">Nombre *</label>
+                    <input type="text" id="commentName" name="name" required autocomplete="name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="commentEmail">Email *</label>
+                    <input type="email" id="commentEmail" name="email" required autocomplete="email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="commentPhone">Número de Celular</label>
+                    <input type="tel" id="commentPhone" name="phone" pattern="[0-9]{10}" autocomplete="tel">
+                </div>
+                
+                <div class="form-group">
+                    <label for="commentText">Comentario *</label>
+                    <textarea id="commentText" name="comment" required placeholder="Comparte tu experiencia o pregunta sobre el cuidado de equipos odontológicos..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Enviar Comentario</button>
+            </form>
+        </section>
+    </div>
+    
+  
+ <!--=========================================================================================================================================-->
+  <!-- CARRUSEL LOGO -->
+ <section class="marcas-atod" aria-label="Marcas con las que trabajamos">
+    <div class="marcas-atod__header">
+      <h2>Marcas con las que trabajamos</h2>
+      <p>Repuestos originales y compatibles con las principales marcas del mercado odontológico.</p>
+    </div>
+
+    <div class="marcas-atod__wrapper">
+      <div class="marcas-atod__track" id="marquesinaTrack" role="list">
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+          <!---DUPLICADO DE LOGOS-->
+           <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Adec"><img src="img/imagens_logos_SEO/logo-adec.jpg" alt="Adec" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Engel"><img src="img/imagens_logos_SEO/logo-dental_engel.jpg" alt="Engel" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Anthos"><img src="img/imagens_logos_SEO/logo_anthos.jpg" alt="Anthos" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Bienair"><img src="img/imagens_logos_SEO/logo_bienair.jpg" alt="Bienair" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Campell"><img src="img/imagens_logos_SEO/logo_campell_hausfeld.jpg" alt="Campell" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Dabi"><img src="img/imagens_logos_SEO/logo_dabi.jpg" alt="Dabi" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Emedsa"><img src="img/imagens_logos_SEO/logo_emedsa.jpg" alt="Emedsa" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Faredent"><img src="img/imagens_logos_SEO/logo_faredent.jpg" alt="Faredent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fona &amp; Crane"><img src="img/imagens_logos_SEO/logo_fona.jpg" alt="Fona &amp; Crane" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Foshion"><img src="img/imagens_logos_SEO/logo_foshion.jpg" alt="Foshion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Fusion"><img src="img/imagens_logos_SEO/logo_fusion.jpg" alt="Fusion" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gladent"><img src="img/imagens_logos_SEO/logo_gladent.jpg" alt="Gladent" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Gantus"><img src="img/imagens_logos_SEO/logo_gnatus.jpg" alt="Gantus" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de KaVo"><img src="img/imagens_logos_SEO/logo_kavo.jpg" alt="Kavo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de NSK"><img src="img/imagens_logos_SEO/logo_nsk.jpg" alt="NSK" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Olsen"><img src="img/imagens_logos_SEO/logo_olsen.jpg" alt="Olsen" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Ritter"><img src="img/imagens_logos_SEO/logo_ritter.jpg" alt="Ritter" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Saevo"><img src="img/imagens_logos_SEO/logo_saevo.jpg" alt="Saevo" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Shultz"><img src="img/imagens_logos_SEO/logo_shultz.jpg" alt="Shultz" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sirona"><img src="img/imagens_logos_SEO/logo_sirona.jpg" alt="Sirona" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Strong"><img src="img/imagens_logos_SEO/logo_strong.jpg" alt="Strong" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Sunlight"><img src="img/imagens_logos_SEO/logo_sunlightjpg.jpg" alt="Sunligh" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Trophy"><img src="img/imagens_logos_SEO/logo_trophy.jpg" alt="Trophy" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Tutnauer"><img src="img/imagens_logos_SEO/logo_tuttnauer.jpg" alt="Tutnauer" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de W&H"><img src="img/imagens_logos_SEO/logo_w&h.jpg" alt="W&H" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Wookpecker"><img src="img/imagens_logos_SEO/logo_wookpecker.jpg" alt="Wookpecker" loading="lazy" width="150" height="80"></div>
+          <div class="marcas-atod__logo" role="listitem" aria-label="Logo de Woson"><img src="img/imagens_logos_SEO/logo_woson.jpg" alt="Woson" loading="lazy" width="150" height="80"></div>
+      </div>
+    </div>
+  </section>
+
+  <!--=============================================================================================================================-->
+  <!-- Footer -->
+<footer class="footer">
+    <div class="footer-background">
+        <img src="img/footer-bg.png" alt="Footer Background">
+    </div>
+    
+    <div class="footer-content">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo y descripción -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="img/logos/logo-de-tu-sitio2.png" alt="Logo Empresa">
+                    </div>
+                    <div class="footer-description">
+                        <p>ATOD Asistencia Técnica Odontológica. Respaldo técnico y confianza para tu consultorio con más de 25 años de experiencia, con soporte técnico odontológico especializado. Póngase en contacto con nosotros.</p>
+                    </div>
+                </div>
+                
+                <!-- Columna 2: Menú -->
+<div class="footer-column">
+    <h2 class="footer-title">Menú</h2>
+    <nav class="footer-menu" aria-label="Menú del pie de página">
+        <ul>
+            <li><a href="index.html" class="footer-link">Inicio</a></li>
+            <li><a href="nosotros.html" class="footer-link">Nosotros</a></li>
+            <li><a href="servicios.html" class="footer-link">Servicios</a></li>
+            <li><a href="galeria.html" class="footer-link">Galería</a></li>
+            <li><a href="clientes.html" class="footer-link">Clientes</a></li>
+             <li><a href="cursos.html" class="footer-link">Cursos</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+        </ul>
+    </nav>
+</div>
+                
+                <!-- Columna 3: Contacto -->
+                <div class="footer-column">
+                    <h3 class="footer-title">CONTACTO</h3>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Lima - Perú</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contact-text">+51 904105051</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <a href="mailto:info@empresa.com" class="contact-link">info@empresa.com</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna 4: Suscripción -->
+                <div class="footer-column">
+                    <h3 class="footer-title">SUSCRÍBETE</h3>
+                    <div class="footer-newsletter">
+                        <p class="newsletter-text">Recibe las últimas noticias y ofertas especiales</p>
+                        <form id="newsletter-form" class="newsletter-form">
+                            <div class="form-group">
+                                <input 
+                                    type="email" 
+                                    id="email-subscribe" 
+                                    class="newsletter-input" 
+                                    placeholder="Tu correo electrónico"
+                                    required
+                                    aria-label="Correo electrónico para suscripción"
+                                >
+                                <button type="submit" class="newsletter-button">
+                                    Suscribirse
+                                </button>
+                            </div>
+                            <div class="privacy-checkbox">
+                                <input type="checkbox" id="privacy-check" required>
+                                <label for="privacy-check">
+                                    Acepto la <a href="politica-privacidad.html" target="_blank">Política de Privacidad</a> y los <a href="terminos-condiciones.html" target="_blank">Términos y Condiciones</a>
+                                </label>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Tu Empresa. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="politica-privacidad.html">Política de Privacidad</a>
+                        <span>|</span>
+                        <a href="terminos-condiciones.html">Términos y Condiciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- ===== BOTÓN SUBIR ===== -->
+  <button class="btn-subir" id="btnSubir" aria-label="Volver al inicio de la página" title="Volver arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+<script src="js/main.js"></script>
+
+</body>
+</html>
