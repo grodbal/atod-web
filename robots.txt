@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atod.com.pe/sitemap.xml

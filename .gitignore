@@ -1,0 +1,22 @@
+# Sistema operativo
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Credenciales y secretos locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets.*
+tokens.*
+
+# Salidas locales de pruebas
+screenshots/
+playwright-report/
+test-results/
+/_headers

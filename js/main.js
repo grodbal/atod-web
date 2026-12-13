@@ -551,7 +551,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const div = document.createElement('div');
     div.className = 'marcas-atod__logo';
     // Se remueve role="listitem" y aria-label redundantes; el alt de la imagen es suficiente
-    div.innerHTML = `<img src="https://placehold.co{encodeURIComponent(nombre)}" alt="Logo de ${nombre}" loading="lazy">`;
+    div.innerHTML = `<img src="img/imagens_logos_SEO/logo-adec.jpg" alt="${nombre}" loading="lazy" width="150" height="80">`;
     fragment.appendChild(div);
   });
 
@@ -564,69 +564,8 @@ document.addEventListener('DOMContentLoaded', () => {
 })(typeof marcas !== 'undefined' ? marcas : []); // Pasamos 'marcas' de forma segura
 
 //===========================================================================================================
-// FOOTER - Newsletter Subscription
-document.getElementById('newsletter-form').addEventListener('submit', function(e) {
-    e.preventDefault();
-    
-    const email = document.getElementById('email-subscribe').value;
-    const privacyCheck = document.getElementById('privacy-check').checked;
-    
-    if (!email) {
-        alert('Por favor, ingresa tu correo electrónico');
-        return;
-    }
-    
-    if (!privacyCheck) {
-        alert('Debes aceptar la Política de Privacidad y Términos y Condiciones');
-        return;
-    }
-    
-    // Validar email
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
-        alert('Por favor, ingresa un correo electrónico válido');
-        return;
-    }
-    
-    // Simular envío del formulario
-    const button = this.querySelector('.newsletter-button');
-    const originalText = button.textContent;
-    
-    button.textContent = 'Suscribiendo...';
-    button.disabled = true;
-    
-    // Simular proceso de suscripción
-    setTimeout(() => {
-        alert(`¡Gracias por suscribirte! Hemos enviado un correo de confirmación a ${email}`);
-        
-        // Limpiar formulario
-        this.reset();
-        
-        // Restaurar botón
-        button.textContent = originalText;
-        button.disabled = false;
-        
-        // Log para desarrollo
-        console.log('Nueva suscripción:', {
-            email: email,
-            fecha: new Date().toISOString(),
-            ip: '127.0.0.1' // En producción, esto vendría del servidor
-        });
-        
-    }, 2000);
-});
-
-// Validación en tiempo real del email
-document.getElementById('email-subscribe').addEventListener('input', function(e) {
-    const email = e.target.value;
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    
-    if (email && !emailRegex.test(email)) {
-        this.style.borderColor = '#e74c3c';
-    } else {
-        this.style.borderColor = email ? '#27ae60' : '#34495e';
-    }
-});
+// El newsletter se gestiona en el bloque de inicialización inferior y queda desactivado
+// hasta contar con proveedor, consentimiento y destinatario confirmados.
 
 // Smooth scroll solo para enlaces internos (#) del footer
 document.querySelectorAll('.footer-link').forEach(link => {
@@ -681,54 +620,6 @@ function trackNewsletterEvent(eventType, email) {
         timestamp: new Date().toISOString()
     });
 }
-
-// Cargar políticas de privacidad y términos
-function loadLegalDocuments() {
-    // Verificar si los archivos existen
-    const checkFileExists = async (url) => {
-        try {
-            const response = await fetch(url, { method: 'HEAD' });
-            return response.ok;
-        } catch (error) {
-            return false;
-        }
-    };
-    
-    // Crear archivos de políticas si no existen
-    Promise.all([
-        checkFileExists('politica-privacidad.html'),
-        checkFileExists('terminos-condiciones.html')
-    ]).then(results => {
-        if (!results[0]) {
-            console.warn('politica-privacidad.html no encontrado');
-        }
-        if (!results[1]) {
-            console.warn('terminos-condiciones.html no encontrado');
-        }
-    });
-}
-
-// Inicializar
-document.addEventListener('DOMContentLoaded', function() {
-    loadLegalDocuments();
-});
-
-// Accesibilidad mejorada
-document.querySelectorAll('input[type="email"]').forEach(input => {
-    input.setAttribute('aria-describedby', 'email-help');
-});
-
-// Agregar mensaje de ayuda para el email
-if (!document.getElementById('email-help')) {
-    const helpText = document.createElement('div');
-    helpText.id = 'email-help';
-    helpText.className = 'sr-only';
-    helpText.textContent = 'Ingresa tu correo electrónico para suscribirte a nuestro newsletter';
-    document.querySelector('.newsletter-form').appendChild(helpText);
-}
-
-
-
 
     //=========================================================================================================
     // BOTON SUBIR
@@ -819,51 +710,121 @@ if (!document.getElementById('email-help')) {
             counterObserver.observe(counter);
         });
 
-    //CONTACTO
-     // ========================================
-        // Lógica del Formulario Funcional
-        // ========================================
-       const formContacto = document.getElementById('formContacto');
-const mensajeExito = document.getElementById('mensajeExito');
-const btnEnviar = document.getElementById('btnEnviar');
-const spinner = document.getElementById('spinner');
-const textoBtn = document.getElementById('textoBtn');
+    // CONTACTO — Netlify Forms; el éxito solo se muestra después de una respuesta 2xx.
+    const formContacto = document.getElementById('formContacto');
+    const mensajeExito = document.getElementById('mensajeExito');
+    const btnEnviar = document.getElementById('btnEnviar');
+    const spinner = document.getElementById('spinner');
+    const textoBtn = document.getElementById('textoBtn');
 
-if (formContacto) 
-    formContacto.addEventListener('submit', async function(e) {
-        e.preventDefault();
+    if (formContacto) {
+        const params = new URLSearchParams(window.location.search);
+        const setValue = (name, value) => {
+            const field = formContacto.elements.namedItem(name);
+            if (field && value) field.value = value;
+        };
+        setValue('pagina_origen', window.location.pathname);
+        setValue('utm_source', params.get('utm_source'));
+        setValue('utm_medium', params.get('utm_medium'));
+        setValue('utm_campaign', params.get('utm_campaign'));
+        setValue('utm_content', params.get('utm_content'));
+        setValue('utm_term', params.get('utm_term'));
 
-        if (!formContacto.checkValidity()) {
-            formContacto.reportValidity();
-            return;
-        }
-    // 1. Estado de carga
-    btnEnviar.disabled = true;
-    spinner.style.display = 'block';
-    textoBtn.textContent = 'Enviando...';
+        formContacto.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            if (!formContacto.checkValidity()) {
+                formContacto.reportValidity();
+                return;
+            }
+            if (formContacto.dataset.submitting === 'true') return;
+            formContacto.dataset.submitting = 'true';
+            btnEnviar.disabled = true;
+            spinner.style.display = 'block';
+            textoBtn.textContent = 'Enviando...';
 
-    try {
-        // 2. Simulación de petición real (Reemplazar con fetch a tu API en el futuro)
-        await new Promise(resolve => setTimeout(resolve, 2000));
-        
-        // En un caso real aquí harías: 
-        // const response = await fetch('/api/contacto', { method: 'POST', body: new FormData(formContacto) });
-
-        // 3. Éxito: Ocultar formulario y mostrar mensaje
-        formContacto.style.display = 'none';
-        mensajeExito.classList.add('activo');
-        formContacto.reset();
-
-    } catch (error) {
-        console.error("Error al enviar:", error);
-        alert("Hubo un problema al enviar el formulario. Inténtalo de nuevo.");
-        
-        // 4. Revertir estado del botón SOLO si falla para que puedan reintentar
-        btnEnviar.disabled = false;
-        spinner.style.display = 'none';
-        textoBtn.textContent = 'Enviar Solicitud';
+            try {
+                const response = await fetch(formContacto.action || window.location.pathname, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: new URLSearchParams(new FormData(formContacto)).toString()
+                });
+                if (!response.ok) throw new Error(`Netlify Forms respondió ${response.status}`);
+                formContacto.style.display = 'none';
+                if (mensajeExito) mensajeExito.classList.add('activo');
+                formContacto.reset();
+            } catch (error) {
+                console.error('No fue posible enviar el formulario:', error);
+                const errorMessage = document.getElementById('mensajeErrorContacto');
+                if (errorMessage) {
+                    errorMessage.textContent = 'No pudimos enviar tu solicitud. Revisa tu conexión e inténtalo nuevamente.';
+                    errorMessage.hidden = false;
+                }
+                btnEnviar.disabled = false;
+                spinner.style.display = 'none';
+                textoBtn.textContent = 'Intentar nuevamente';
+                formContacto.dataset.submitting = 'false';
+            }
+        });
     }
-});
+
+    // El newsletter queda desactivado hasta confirmar proveedor, consentimiento y destinatario.
+    document.querySelectorAll('.newsletter-form').forEach((form) => {
+        form.addEventListener('submit', (event) => event.preventDefault());
+        const submit = form.querySelector('button[type="submit"], input[type="submit"]');
+        if (submit) {
+            submit.disabled = true;
+            submit.setAttribute('aria-disabled', 'true');
+            submit.title = 'Suscripción temporalmente deshabilitada';
+        }
+        const notice = document.createElement('small');
+        notice.className = 'newsletter-disabled-notice';
+        notice.textContent = 'Suscripción temporalmente deshabilitada.';
+        form.appendChild(notice);
+    });
+
+    // Normaliza contactos visibles y enlaces telefónicos desde la configuración central.
+    if (window.ATOD_CONFIG) {
+        const pageName = document.querySelector('h1')?.textContent.trim() || document.title;
+        const pathName = window.location.pathname.toLowerCase();
+        const courseNames = {
+            'curso-unidad-odontologica.html': 'Reparación y Mantenimiento de Unidades Odontológicas',
+            'curso-reparacion-pieza-mano.html': 'Reparación de Piezas de Mano',
+            'curso-compresora-dental.html': 'Mantenimiento y Reparación de Compresoras',
+            'curso-perifericos.html': 'Reparación de Equipos Periféricos',
+            'curso-diseno-tecnico-ergonomia.html': 'Diseño Técnico y Ergonomía de Consultorios Dentales'
+        };
+        const currentCourse = Object.entries(courseNames).find(([file]) => pathName.endsWith(file))?.[1]
+            || (pathName.includes('disen') ? courseNames['curso-diseno-tecnico-ergonomia.html'] : null);
+        const whatsappMessage = currentCourse
+            ? window.ATOD_CONFIG.messages.course(currentCourse)
+            : window.ATOD_CONFIG.messages.service;
+
+        document.querySelectorAll('[data-atod-phone]').forEach((node) => {
+            node.textContent = window.ATOD_CONFIG.phoneDisplay;
+            if (node.tagName === 'A') node.href = window.ATOD_CONFIG.phoneHref;
+        });
+        document.querySelectorAll('[data-atod-email]').forEach((node) => {
+            node.textContent = window.ATOD_CONFIG.email;
+            if (node.tagName === 'A') node.href = `mailto:${window.ATOD_CONFIG.email}`;
+        });
+        document.querySelectorAll('[data-atod-whatsapp]').forEach((node) => {
+            const message = node.dataset.message || whatsappMessage;
+            node.href = window.atodWhatsAppUrl(message);
+            node.target = '_blank';
+            node.rel = 'noopener';
+        });
+
+        document.querySelectorAll('.plan__cta, .card-boton[href="#"]').forEach((node) => {
+            node.href = window.atodWhatsAppUrl(
+                node.classList.contains('plan__cta')
+                    ? `${window.ATOD_CONFIG.messages.plan} Plan: ${node.dataset.plan || 'por confirmar'}.`
+                    : whatsappMessage
+            );
+            node.target = '_blank';
+            node.rel = 'noopener';
+        });
+
+    }
 
 //=========================================================================================================================
 

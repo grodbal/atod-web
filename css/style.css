@@ -419,7 +419,7 @@
       height: 60vh;
       min-height: 280px;
       background: linear-gradient(135deg, rgba(30,58,138,0.85) 0%, rgba(15,23,42,0.9) 100%),
-                  url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+                  url('../img/slider/banner1.png') center/cover no-repeat;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -659,7 +659,7 @@
       }
     }
 
-        /* ===== CONTENIDO DEMO ===== */
+        /* ===== CONTENIDO DE ATOD ===== */
         .hero-section {
             padding: 150px 20px 100px;
             text-align: center;
@@ -909,7 +909,7 @@
     box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
 }
 
-/* Sección de servicios de demostración */
+/* Sección de servicios */
 .servicios-section {
     padding: 4rem 2rem;
     text-align: center;
@@ -1747,7 +1747,7 @@ a, button {
       text-align: center;
       padding: 80px 24px;
       overflow: hidden;
-      background-image: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+      background-image: url('../img/Marquesina_servicios/servicio2.jpg');
       background-attachment: fixed;
       background-position: center;
       background-repeat: no-repeat;
@@ -1810,7 +1810,7 @@ a, button {
         min-height: 400px;
         height: auto;
         padding: 60px 20px;
-        background-image: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+        background-image: url('../img/Marquesina_servicios/servicio2.jpg');
       background-attachment: fixed;
       background-position: center;
       background-repeat: no-repeat;
@@ -3103,6 +3103,16 @@ a, button {
 }
 
 @media screen and (max-width: 768px) {
+    /* El override global del blog deja el footer pegado al viewport.
+       Se mantiene una zona segura independiente para el pie de página. */
+    .footer-content > .container {
+        padding-inline: 1.25rem;
+    }
+
+    .footer-logo img {
+        max-width: 140px;
+    }
+
     .footer-grid {
         grid-template-columns: 1fr;
         gap: 2rem;
@@ -3123,16 +3133,16 @@ a, button {
 }
 
 @media screen and (max-width: 480px) {
-    .container {
-        padding: 0 1rem;
+    .footer-content > .container {
+        padding-inline: 1.25rem;
     }
-    
+
     .footer-content {
         padding: 3rem 0 1rem;
     }
     
     .footer-logo img {
-        max-width: 150px;
+        max-width: 120px;
     }
 }
 
@@ -3512,7 +3522,7 @@ a, button {
 /*========================================================================================================================*/
  /* CTA FINAL */
         .cta-section {
-           background: linear-gradient(135deg, #2D8EE8 0%, #315994 100%), url('https://picsum.photos/seed/dentaltools/1200/600') center/cover;
+           background: linear-gradient(135deg, #2D8EE8 0%, #315994 100%), url('../img/Imagene_servicio_cards/imagen_1.fw.png') center/cover;
             color: #FFFFFF;
             text-align: center;
             padding: 8.125rem 0;

@@ -1,0 +1,21 @@
+/* Datos compartidos de ATOD. Mantener aquí los valores de contacto confirmados. */
+window.ATOD_CONFIG = Object.freeze({
+  brand: 'ATOD Asistencia Técnica Odontológica',
+  domain: 'https://atod.com.pe',
+  phoneDisplay: '+51 904 105 051',
+  phoneHref: 'tel:+51904105051',
+  whatsappNumber: '51904105051',
+  whatsappBase: 'https://wa.me/51904105051',
+  email: 'info@atod.com.pe',
+  emailStatus: 'pendiente de confirmación definitiva',
+  messages: {
+    service: 'Hola ATOD, estoy interesado en solicitar asistencia técnica para mi equipo odontológico.',
+    contact: 'Hola ATOD, deseo solicitar información sobre un servicio técnico.',
+    plan: 'Hola ATOD, estoy interesado en recibir información sobre un plan de mantenimiento.',
+    course: (courseName) => `Hola ATOD, estoy interesado en recibir información sobre el curso de ${courseName}.`
+  }
+});
+
+window.atodWhatsAppUrl = function atodWhatsAppUrl(message) {
+  return `${window.ATOD_CONFIG.whatsappBase}?text=${encodeURIComponent(message)}`;
+};

@@ -1,0 +1,9 @@
+# Legacy routes: one-hop permanent redirects to normalized public URLs.
+/Curso-unidad-odontologica.html /curso-unidad-odontologica.html 301
+/Curso-reparacion-pieza-mano.html /curso-reparacion-pieza-mano.html 301
+/Curso-compresora-dental.html /curso-compresora-dental.html 301
+/Curso-perifericos.html /curso-perifericos.html 301
+/Curso-Dise%C3%B1o-tecnico-ergonomia.html /curso-diseno-tecnico-ergonomia.html 301
+/Curso-Disen%CC%83o-tecnico-ergonomia.html /curso-diseno-tecnico-ergonomia.html 301
+/servicio_fabricacion_cobertor.html /servicio-fabricacion-cobertor.html 301
+/servico_tablero_electrico.html /servicio-tablero-electrico.html 301
