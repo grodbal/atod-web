@@ -35,7 +35,7 @@ Se actualizaron enlaces internos, canonical, Open Graph, sitemap y el mensaje co
 - El newsletter permanece deshabilitado.
 - No se añadieron políticas legales ni datos corporativos no confirmados.
 
-Información corporativa/legal que continúa pendiente: razón social y RUC publicables, dirección y horario oficiales, redes sociales, responsable del tratamiento de datos, aviso de privacidad, base legal y texto de consentimiento del formulario, términos y condiciones, garantías documentales y derechos de uso de imágenes/logos. No se inventó ni publicó ninguno de esos datos.
+Información corporativa/legal que continúa pendiente: razón social y RUC publicables, dirección y horario oficiales, Instagram y YouTube, aviso de privacidad, base legal y texto de consentimiento del formulario, términos y condiciones, garantías documentales y derechos de uso de imágenes/logos. El responsable confirmado del tratamiento es WILFREDO RODRIGUEZ CARRRION. No se inventó ni publicó ninguno de esos datos.
 
 Para probar Forms en staging:
 

@@ -803,9 +803,15 @@ function trackNewsletterEvent(eventType, email) {
             node.textContent = window.ATOD_CONFIG.phoneDisplay;
             if (node.tagName === 'A') node.href = window.ATOD_CONFIG.phoneHref;
         });
+        document.querySelectorAll('[data-atod-coverage]').forEach((node) => {
+            node.textContent = window.ATOD_CONFIG.coverage;
+        });
         document.querySelectorAll('[data-atod-email]').forEach((node) => {
             node.textContent = window.ATOD_CONFIG.email;
             if (node.tagName === 'A') node.href = window.ATOD_CONFIG.emailHref;
+        });
+        document.querySelectorAll('[data-atod-facebook]').forEach((node) => {
+            if (window.ATOD_CONFIG.social.facebook) node.href = window.ATOD_CONFIG.social.facebook;
         });
         document.querySelectorAll('[data-atod-whatsapp]').forEach((node) => {
             const message = node.dataset.message || whatsappMessage;
@@ -817,7 +823,7 @@ function trackNewsletterEvent(eventType, email) {
         document.querySelectorAll('.plan__cta, .card-boton[href="#"]').forEach((node) => {
             node.href = window.atodWhatsAppUrl(
                 node.classList.contains('plan__cta')
-                    ? `${window.ATOD_CONFIG.messages.plan} Plan: ${node.dataset.plan || 'por confirmar'}.`
+                    ? `${window.ATOD_CONFIG.messages.plan} Plan: ${node.dataset.plan || 'seleccionado'}.`
                     : whatsappMessage
             );
             node.target = '_blank';

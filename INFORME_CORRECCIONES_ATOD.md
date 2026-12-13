@@ -104,8 +104,8 @@ Se implementaron correcciones de contacto, formularios, contenido ficticio, SEO 
 
 - La operatividad de `info@atod.com.pe` y la recepción/notificación de Netlify Forms fueron confirmadas oficialmente.
 - Dirección física, horario y enlace de Google Maps.
-- Redes sociales oficiales.
-- Aviso de privacidad, términos y condiciones, responsable del tratamiento y base legal de captación.
+- Instagram y YouTube; Facebook quedó confirmado como único perfil oficial.
+- Aviso de privacidad, términos y condiciones y base legal de captación. El responsable confirmado del tratamiento es WILFREDO RODRIGUEZ CARRRION.
 - URLs de producción finales si se eliminará `.html` mediante reglas de Netlify.
 - Derechos de uso y relación comercial de logos, fotografías, imágenes de equipo, clientes y marcas.
 - Fechas, precios, cupos, pagos y condiciones específicas de cada curso.
