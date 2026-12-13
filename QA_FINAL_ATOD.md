@@ -121,7 +121,7 @@ Las comprobaciones estáticas no sustituyen estas pruebas visuales ni de interac
 - No se realizó commit, push ni despliegue.
 - Pendiente ejecutar una pasada visual/interactiva en Chrome o Playwright disponible.
 - Pendiente probar el formulario en un entorno Netlify/staging real.
-- Pendiente confirmar que `info@atod.com.pe` sea una bandeja receptora operativa.
+- `info@atod.com.pe` confirmado como bandeja receptora operativa.
 - Pendiente validar externamente enlaces, analítica, políticas legales y servicios de terceros.
 
 ## Corrección posterior solicitada: footer responsive

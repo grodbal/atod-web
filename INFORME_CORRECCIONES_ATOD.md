@@ -13,12 +13,12 @@ Se implementaron correcciones de contacto, formularios, contenido ficticio, SEO 
 
 - Se centralizaron los datos compartidos en `js/site-config.js`.
 - Se normalizó el teléfono oficial a `+51 904 105 051` y `https://wa.me/51904105051`.
-- Se retiraron teléfonos ficticios y el correo `soporte@atod.com`.
+- Se retiraron teléfonos ficticios y un correo provisional anterior.
 - Se añadieron marcadores `data-atod-phone`, `data-atod-email` y `data-atod-whatsapp` para evitar cambios manuales repetidos.
 - Los planes enlazan a WhatsApp con el nombre del plan.
 - Los cinco cursos tienen mensajes de WhatsApp específicos por curso.
 - Los artículos enlazan a WhatsApp oficial en lugar de `web.whatsapp.com`.
-- `info@atod.com.pe` se conserva como correo pendiente de confirmación; no se afirma que la bandeja esté operativa.
+- `info@atod.com.pe` está confirmado oficialmente como correo corporativo operativo y receptor de solicitudes.
 
 ### Formularios
 
@@ -102,7 +102,7 @@ Se implementaron correcciones de contacto, formularios, contenido ficticio, SEO 
 
 ## Información aún pendiente de confirmar
 
-- Operatividad definitiva de `info@atod.com.pe`.
+- La operatividad de `info@atod.com.pe` y la recepción/notificación de Netlify Forms fueron confirmadas oficialmente.
 - Dirección física, horario y enlace de Google Maps.
 - Redes sociales oficiales.
 - Aviso de privacidad, términos y condiciones, responsable del tratamiento y base legal de captación.
@@ -113,6 +113,6 @@ Se implementaron correcciones de contacto, formularios, contenido ficticio, SEO 
 ## Problemas no resueltos
 
 - No se habilitaron legalmente los documentos de privacidad ni términos porque ATOD no proporcionó el contenido oficial.
-- No se confirmó la entrega de correo de Netlify porque no se desplegó el sitio.
+- La entrega y notificación de correo de Netlify Forms fueron confirmadas oficialmente.
 - No se cambiaron precios ni promesas comerciales confirmadas.
 - No se hizo commit, push ni despliegue.

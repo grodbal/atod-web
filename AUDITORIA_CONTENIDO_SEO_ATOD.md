@@ -19,7 +19,7 @@ Se hicieron búsquedas por patrones y revisión semántica. Los datos marcados c
 
 ## Estado posterior a la implementación
 
-La implementación posterior está documentada en [INFORME_CORRECCIONES_ATOD.md](INFORME_CORRECCIONES_ATOD.md). En términos de seguimiento: contacto y placeholders principales están resueltos; formularios están parcialmente resueltos porque requieren despliegue y prueba real en Netlify; datos legales, correo receptor, redes sociales y derechos de imágenes siguen pendientes de confirmación.
+La implementación posterior está documentada en [INFORME_CORRECCIONES_ATOD.md](INFORME_CORRECCIONES_ATOD.md). En términos de seguimiento: contacto y placeholders principales están resueltos; los formularios y el correo receptor `info@atod.com.pe` fueron confirmados operativos en Netlify; permanecen pendientes los datos legales, redes sociales y derechos de imágenes.
 
 ## Dictamen ejecutivo
 
@@ -44,7 +44,7 @@ Los bloqueadores principales son:
 | P0-03 | Curso con proveedor ficticio y dominio de prueba | `Curso-unidad-odontologica.html:12-40`, repetido en los cinco cursos: `Academia Técnica Dental`, `https://www.tudominio.com` | Confirmar proveedor real, URL definitiva y nombre comercial oficial. |
 | P0-04 | Canonical y Open Graph incorrectos y duplicados | Los cinco cursos tienen el mismo canonical y `og:url`: `https://www.tudominio.com/curso-reparacion-unidades-odontologicas` | Definir una URL canónica real por curso bajo `atod.com.pe`. Añadir canonical a las demás páginas. |
 | P0-05 | Formulario de contacto simulado | `js/main.js:850-866`: `setTimeout`, comentario “Simulación de petición real” y fetch comentado | Implementar endpoint seguro o integración real, validación servidor, protección anti-spam y confirmación verificable. |
-| P0-06 | Contactos contradictorios | `contacto.html:279` usa `+51 999 999 999`; `contacto.html:289` usa `soporte@atod.com`; footer general usa `+51 904105051` e `info@atod.com.pe` | Confirmar un teléfono, WhatsApp, correo receptor y horarios oficiales; retirar los demás hasta validación. |
+| P0-06 | Contactos contradictorios | La versión histórica usaba un teléfono y un correo provisional; el footer general usa `+51 904105051` e `info@atod.com.pe` | Mantener un teléfono, WhatsApp y correo receptor oficiales; la confirmación actual ya está documentada. |
 | P0-07 | WhatsApp de cursos no coincide con ATOD | `Curso-*.html` alrededor de las líneas 2478-2771: `https://wa.me/51999888777` | Confirmar el número comercial; actualizar mensajes por curso solo después de validarlo. |
 | P0-08 | Rutas inexistentes y documentos legales ausentes | Menús de cursos/servicios enlazan `membresia.html`, `planes.html`, `politica-privacidad.html`, `terminos-condiciones.html` y otras rutas que no existen | Crear las páginas o retirar los enlaces. No publicar formularios sin política de privacidad y términos aplicables. |
 
@@ -58,8 +58,8 @@ Los bloqueadores principales son:
 | `+51-904105051` | JSON-LD de varias páginas de servicios, por ejemplo `servicio-mantenimiento.html:30` | Misma referencia con formato inconsistente. Normalizar a formato internacional válido. |
 | `+51 999 999 999` / `+51999999999` | `contacto.html:246`, `contacto.html:279` | Placeholder explícito; retirar. |
 | `51999888777` | CTA de WhatsApp de cinco páginas de cursos | Número alternativo no documentado; validar o retirar. |
-| `info@atod.com.pe` | Footer de las páginas | Parece correo oficial, pero requiere confirmación de recepción. |
-| `soporte@atod.com` | `contacto.html:289` | Dominio distinto a `atod.com.pe`; probablemente provisional o incorrecto. |
+| `info@atod.com.pe` | Footer de las páginas | Confirmado como correo corporativo operativo y receptor de solicitudes. |
+| Correo provisional anterior | `contacto.html:289` en la versión auditada | Retirado; no forma parte de la implementación actual. |
 | `tu@correo.com` | `contacto.html:241` | Placeholder de formulario; no es un destinatario, pero evidencia plantilla. |
 | `012345678` | `servicio-plan-mantenimiento.html:1114,1145` y `servicio-plan-membresia.html:949,980` | Cadena de ejemplo dentro de lógica/recursos; revisar y eliminar si es visible o funcional. |
 | `123456789` | `reparacion-compresoras.html:30`, `reparacion-piezas-mano.html:30`, `reparacion-unidades-odont.html:30` | Teléfono ficticio en JSON-LD. |

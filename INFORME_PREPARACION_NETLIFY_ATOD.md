@@ -31,8 +31,11 @@ Se actualizaron enlaces internos, canonical, Open Graph, sitemap y el mensaje co
 - `netlify.toml` define `publish = "."`.
 - `_redirects` contiene las rutas heredadas y sus destinos finales.
 - El formulario `contacto` mantiene `data-netlify="true"`, `name="contacto"`, `method="POST"`, `form-name`, honeypot y campos UTM.
+- `info@atod.com.pe` está centralizado en `js/site-config.js`, confirmado como operativo y reflejado en enlaces `mailto`, footer, contacto y JSON-LD.
 - El newsletter permanece deshabilitado.
 - No se añadieron políticas legales ni datos corporativos no confirmados.
+
+Información corporativa/legal que continúa pendiente: razón social y RUC publicables, dirección y horario oficiales, redes sociales, responsable del tratamiento de datos, aviso de privacidad, base legal y texto de consentimiento del formulario, términos y condiciones, garantías documentales y derechos de uso de imágenes/logos. No se inventó ni publicó ninguno de esos datos.
 
 Para probar Forms en staging:
 

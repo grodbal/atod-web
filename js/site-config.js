@@ -7,7 +7,8 @@ window.ATOD_CONFIG = Object.freeze({
   whatsappNumber: '51904105051',
   whatsappBase: 'https://wa.me/51904105051',
   email: 'info@atod.com.pe',
-  emailStatus: 'pendiente de confirmación definitiva',
+  emailHref: 'mailto:info@atod.com.pe',
+  emailStatus: 'confirmado y operativo',
   messages: {
     service: 'Hola ATOD, estoy interesado en solicitar asistencia técnica para mi equipo odontológico.',
     contact: 'Hola ATOD, deseo solicitar información sobre un servicio técnico.',

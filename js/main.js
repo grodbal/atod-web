@@ -805,7 +805,7 @@ function trackNewsletterEvent(eventType, email) {
         });
         document.querySelectorAll('[data-atod-email]').forEach((node) => {
             node.textContent = window.ATOD_CONFIG.email;
-            if (node.tagName === 'A') node.href = `mailto:${window.ATOD_CONFIG.email}`;
+            if (node.tagName === 'A') node.href = window.ATOD_CONFIG.emailHref;
         });
         document.querySelectorAll('[data-atod-whatsapp]').forEach((node) => {
             const message = node.dataset.message || whatsappMessage;
