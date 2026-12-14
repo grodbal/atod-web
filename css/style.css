@@ -4299,8 +4299,8 @@ a, button {
       height: 22px;
       stroke-width: 2;
     }
-    .clientes-btn-anterior { left: -64px; }
-    .clientes-btn-siguiente { right: -64px; }
+    .clientes-btn-anterior { left: 8px; }
+    .clientes-btn-siguiente { right: 8px; }
 
     /* ── Botón cerrar ── */
     .clientes-btn-cerrar {
@@ -4349,8 +4349,8 @@ a, button {
       .clientes-galeria {
         grid-template-columns: repeat(3, 1fr);
       }
-      .clientes-btn-anterior { left: -56px; }
-      .clientes-btn-siguiente { right: -56px; }
+      .clientes-btn-anterior { left: 8px; }
+      .clientes-btn-siguiente { right: 8px; }
     }
     @media (max-width: 767px) {
       .clientes-galeria {
