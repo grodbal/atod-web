@@ -3326,7 +3326,7 @@ a, button {
         }
 
         .hero-blog {
-           background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagens-banner-interno/imagen_blog1.jpg) center / cover no-repeat;
+           background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagens-banner-interno/imagen_blog1.webp) center / cover no-repeat;
             color: #FFFFFF;
             text-align: center;
             padding: 9.5rem 5%;
@@ -3335,7 +3335,7 @@ a, button {
         }
 
         .hero-contacto {
-           background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagens-banner-interno/imagen_contacto1.fw.png) center / cover no-repeat;
+           background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagens-banner-interno/imagen_contacto1.fw.webp) center / cover no-repeat;
             color: #FFFFFF;
             text-align: center;
             padding: 9.5rem 5%;
@@ -3443,7 +3443,7 @@ a, button {
         }
 
         .hero-desarrollo-proyecto {
-          background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagenes-desarrollo-proyectos/slider_desarrollo.fw.png) center / cover no-repeat;
+          background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagenes-desarrollo-proyectos/slider_desarrollo.fw.webp) center / cover no-repeat;
             color: #FFFFFF;
             text-align: center;
             padding: 10rem 5%;
@@ -3461,7 +3461,7 @@ a, button {
         }  
         
         .hero-tablero-electrico {
-          background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagenes_tablero-electrico/slider_tablero_electrico.fw.-fotor-enhance-20260602121345.jpg) center / cover no-repeat;
+          background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagenes_tablero-electrico/slider_tablero_electrico.fw.-fotor-enhance-20260602121345.webp) center / cover no-repeat;
             color: #FFFFFF;
             text-align: center;
             padding: 10rem 5%;
@@ -3470,7 +3470,7 @@ a, button {
         }  
 
          .hero-planes-mantenimiento {
-          background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagenes-plan-mantenimiento/baner.fw.png) center / cover no-repeat;
+          background: linear-gradient(135deg, rgba(10, 10, 10, 0.4) 0%, rgba(20, 20, 20, 0.2) 100%), url(../img/imagenes-plan-mantenimiento/baner.fw.webp) center / cover no-repeat;
             color: #FFFFFF;
             text-align: center;
             padding: 10rem 5%;
@@ -5411,7 +5411,7 @@ a, button {
 
 /* Parallax */
 .parallax {
-  background: url('../img/imagens-rep-equipos/parallax.fw.png') center/cover fixed;
+  background: url('../img/imagens-rep-equipos/parallax.fw.webp') center/cover fixed;
   height: 600px;
   position: relative;
   overflow: hidden;
