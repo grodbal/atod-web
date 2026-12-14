@@ -2758,7 +2758,8 @@ a, button {
     /* Wrapper con máscara de difuminado en los bordes */
     .marcas-atod__wrapper {
       position: relative;
-      width: 1600px;
+      width: 100%;
+      max-width: 1600px;
       margin: 0 auto ; 
       overflow: hidden;
       background: #f8f9fa;
@@ -4109,7 +4110,8 @@ a, button {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 12px;
-      width: 1200px;
+      width: 100%;
+      max-width: 1200px;
       margin: 0 auto;
     }
 
