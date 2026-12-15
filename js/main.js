@@ -265,6 +265,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         break;
                     case ' ':
                     case 'Enter':
+                        // No anular la activación de enlaces, botones y otros controles
+                        if (e.target.closest('a, button, select, summary, [tabindex]')) return;
                         e.preventDefault();
                         const servicios = document.querySelector('#servicios');
                         if (servicios) servicios.scrollIntoView({ behavior: 'smooth' });
@@ -681,7 +683,7 @@ function trackNewsletterEvent(eventType, email) {
         });
 
         // Animación de Contadores
-        const counters = document.querySelectorAll('.counter');
+        const counters = document.querySelectorAll('.counter[data-target]');
         const counterObserver = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -730,6 +732,16 @@ function trackNewsletterEvent(eventType, email) {
         setValue('utm_content', params.get('utm_content'));
         setValue('utm_term', params.get('utm_term'));
 
+        // Página de ATOD desde la que se llegó al formulario (curso o servicio)
+        if (document.referrer) {
+            const origen = new URL(document.referrer);
+            const pagina = origen.pathname.split('/').pop().replace(/\.html$/, '').toLowerCase();
+            if (origen.origin === window.location.origin) {
+                if (/^curso-/.test(pagina)) setValue('curso_interes', pagina);
+                else if (/^(servicio|reparacion|retapizado)-/.test(pagina)) setValue('servicio_interes', pagina);
+            }
+        }
+
         formContacto.addEventListener('submit', async (event) => {
             event.preventDefault();
             if (!formContacto.checkValidity()) {
@@ -738,6 +750,8 @@ function trackNewsletterEvent(eventType, email) {
             }
             if (formContacto.dataset.submitting === 'true') return;
             formContacto.dataset.submitting = 'true';
+            const errorPrevio = document.getElementById('mensajeErrorContacto');
+            if (errorPrevio) errorPrevio.hidden = true;
             btnEnviar.disabled = true;
             spinner.style.display = 'block';
             textoBtn.textContent = 'Enviando...';
@@ -766,6 +780,45 @@ function trackNewsletterEvent(eventType, email) {
             }
         });
     }
+
+    // Buscador del blog: busca en el texto de los artículos enlazados en «Post Recientes».
+    document.querySelectorAll('.search-form').forEach((form) => {
+        const normalizar = (texto) => texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        form.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            const resultados = document.getElementById('searchResults');
+            const termino = normalizar(form.querySelector('.search-input').value.trim());
+            if (!resultados) return;
+            if (!termino) {
+                resultados.textContent = 'Escribe un término de búsqueda.';
+                return;
+            }
+            resultados.textContent = 'Buscando...';
+            try {
+                const enlaces = Array.from(document.querySelectorAll('.recent-post a'));
+                const textos = await Promise.all(enlaces.map(async (enlace) => {
+                    const respuesta = await fetch(enlace.href);
+                    if (!respuesta.ok) throw new Error(`Error ${respuesta.status}`);
+                    const pagina = new DOMParser().parseFromString(await respuesta.text(), 'text/html');
+                    const articulo = pagina.querySelector('.article-content');
+                    return normalizar(`${enlace.textContent} ${articulo ? articulo.textContent : ''}`);
+                }));
+                const hallados = enlaces.filter((enlace, i) => textos[i].includes(termino));
+                resultados.textContent = hallados.length ? '' : 'No se encontraron artículos.';
+                hallados.forEach((enlace) => {
+                    const fila = document.createElement('p');
+                    const copia = document.createElement('a');
+                    copia.href = enlace.href;
+                    copia.textContent = enlace.textContent;
+                    fila.appendChild(copia);
+                    resultados.appendChild(fila);
+                });
+            } catch (error) {
+                console.error('Buscador del blog:', error);
+                resultados.textContent = 'No se pudo completar la búsqueda. Inténtalo nuevamente.';
+            }
+        });
+    });
 
     // El newsletter queda desactivado hasta confirmar proveedor, consentimiento y destinatario.
     document.querySelectorAll('.newsletter-form').forEach((form) => {

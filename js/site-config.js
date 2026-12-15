@@ -19,7 +19,7 @@ window.ATOD_CONFIG = Object.freeze({
     tiktok: null
   }),
   privacy: Object.freeze({
-    dataController: 'WILFREDO RODRIGUEZ CARRRION',
+    dataController: 'Wilfredo Rodríguez Carrión',
     privacyPolicyUrl: null,
     termsUrl: null
   }),

@@ -3077,6 +3077,7 @@ a, button {
 
 .footer-links {
     display: flex;
+    flex-wrap: wrap;
     gap: 1rem;
     align-items: center;
 }
@@ -3123,6 +3124,10 @@ a, button {
     .footer-bottom-content {
         flex-direction: column;
         text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
     }
     
     .form-group {
@@ -4210,7 +4215,7 @@ a, button {
       font-weight: 500;
       padding-top: 50px;
       position: relative;
-      left: 100px;
+      padding-left: 100px;
     }
 
     .clientes-tarjeta:hover .clientes-icono-zoom {
@@ -4374,11 +4379,11 @@ a, button {
       .clientes-galeria {
         grid-template-columns: repeat(1, 1fr);
         gap: 8px;
-        width: 350px;
+        max-width: 350px;
       }
       
 .clientes{
-  left: 75px;
+  padding-left: 75px;
   margin-bottom: 65px;
 }
       .clientes-overlay { padding: 12px; }
@@ -6333,7 +6338,7 @@ line-height: 35px;
         /* Layout principal */
         .main-content {
             display: grid;
-            grid-template-columns: 1fr 300px;
+            grid-template-columns: minmax(0, 1fr) 300px;
             gap: 30px;
             margin-top: 40px;
         }
@@ -6674,7 +6679,7 @@ line-height: 35px;
             padding: 0;
         }
             .main-content {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
             }
          
 
@@ -6711,3 +6716,22 @@ line-height: 35px;
         
         }
 
+.mensaje-error-contacto {
+    margin-top: .8rem;
+    color: #c0392b;
+    font-weight: 600;
+}
+
+/* Imágenes de los artículos: no superar el ancho disponible */
+.hero-image img,
+.article-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Títulos de cabecera en celulares estrechos */
+@media (max-width: 400px) {
+    h1[class^="hero-title"] {
+        font-size: 2.2rem;
+    }
+}

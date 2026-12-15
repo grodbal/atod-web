@@ -213,7 +213,6 @@
                         <div class="post-meta">
                             <span>📅 22 de diciembre de 2025</span>
                             <span>✍️ Dr. Carlos Martínez</span>
-                            <span>💬 <span id="comment-count">3</span> Comentarios</span>
                         </div>
                     </div>-->
                 </div>
@@ -224,7 +223,6 @@
                         <div class="post-meta">
                             <span>📅 20 de Noviembre de 2025</span>
                             <span>✍️ Téc. Wilfredo Rodríguez</span>
-                            <span>💬 <span id="comment-count">3</span> Comentarios</span>
                         </div>
                     </div>
                 <div class="main-content">
@@ -314,7 +312,7 @@
                 </ul>
 
                 <!--IMAGEN SEO-->
-                <section class="seo-figure-section" aria-labelledby="fig-title">
+                <section class="seo-figure-section" aria-labelledby="fig-title-2">
                     <figure class="seo-figure" itemscope itemtype="https://schema.org/ImageObject">
                         <!-- Imagen next-gen con respaldo -->
                         <picture>
@@ -329,7 +327,7 @@
                         </picture>
 
                         <!-- Leyenda visible para usuarios y Google -->
-                        <figcaption id="fig-title" itemprop="caption">
+                        <figcaption id="fig-title-2" itemprop="caption">
                         <p class="semi">Compresor libre de aceite</p>
                         </figcaption>
 
@@ -350,7 +348,7 @@
                 <p>Si necesitas verificar el caudal de tu equipo, puedes usar esta fórmula basada en el tiempo de llenado del tanque: </p>
 
                  <!--IMAGEN SEO-->
-                <section class="seo-figure-section" aria-labelledby="fig-title">
+                <section class="seo-figure-section" aria-labelledby="fig-title-3">
                     <figure class="seo-figure" itemscope itemtype="https://schema.org/ImageObject">
                         <!-- Imagen next-gen con respaldo -->
                         <picture>
@@ -365,7 +363,7 @@
                         </picture>
 
                         <!-- Leyenda visible para usuarios y Google -->
-                        <figcaption id="fig-title" itemprop="caption">
+                        <figcaption id="fig-title-3" itemprop="caption">
                         <p class="semi">Fómula para calcular el caudal real</p>
                         </figcaption>
 
@@ -399,11 +397,11 @@
                 <p>Recuerda: en odontología, como en muchos aspectos de la vida, la prevención es siempre mejor que la cura. Un equipo bien cuidado hoy evitará problemas costosos mañana y asegurará que su clínica opere al máximo potencial durante muchos años.</p>
                 <p>Quieres una asesoría profesional, puedes contactarnos.</p>
                       <!-- Botón Secundario -->
-                        <a href="https://web.whatsapp.com/"
+                        <a href="https://wa.me/51904105051" data-atod-whatsapp rel="noopener"
                         class="btn btn-secondary"
                         target="_blank"
                         title="Contacta con nuestro equipo"
-                        aria-label="Formulario de contacto para consultas">
+                        aria-label="Contactar con ATOD por WhatsApp">
                         Contactar
                         </a>
 
@@ -423,11 +421,11 @@
                 <!-- Búsqueda funcional -->
                 <div class="search-box">
                     <h3>Buscar en el Blog</h3>
-                    <form class="search-form" onsubmit="performSearch(event)">
-                        <input type="text" class="search-input" placeholder="Ingrese término de búsqueda..." id="searchInput">
+                    <form class="search-form">
+                        <input type="text" class="search-input" placeholder="Ingrese término de búsqueda..." id="searchInput" aria-label="Buscar en el blog">
                         <button type="submit" class="search-button">Buscar</button>
                     </form>
-                    <div id="searchResults" style="margin-top: 10px; font-size: 0.9em;"></div>
+                    <div id="searchResults" role="status" style="margin-top: 10px; font-size: 0.9em;"></div>
                 </div>
 
                 <!-- Posts recientes -->
@@ -449,54 +447,6 @@
             </aside>
         </div>
 
-        <!-- Sección de comentarios funcional -->
-        <section class="comments-section">
-            <h3>Comentarios</h3>
-
-            <!-- Comentarios existentes -->
-            <div class="existing-comments" id="existingComments">
-                <div class="comment">
-                    <div class="comment-author">Dr. María González</div>
-                    <div class="comment-date">22 de diciembre 2025, 14:30</div>
-                    <div class="comment-text">Excelente artículo. El mantenimiento preventivo ha reducido mis costos de reparación en un 60%. Muy recomendable implementar estos protocolos.</div>
-                </div>
-                <div class="comment">
-                    <div class="comment-author">Lic. Ana Rodríguez</div>
-                    <div class="comment-date">22 de diciembre 2025, 16:45</div>
-                    <div class="comment-text">Como higienista, puedo confirmar que el cuidado adecuado del instrumental es fundamental. Este artículo debería ser lectura obligatoria para todo el equipo.</div>
-                </div>
-                <div class="comment">
-                    <div class="comment-author">Dr. Pedro Martínez</div>
-                    <div class="comment-date">22 de diciembre 2025, 18:20</div>
-                    <div class="comment-text">Muy completo. Añadiría la importancia de mantener registros detallados de mantenimiento para auditorías y certificaciones.</div>
-                </div>
-            </div>
-
-            <!-- Formulario de comentarios -->
-            <form class="comment-form" onsubmit="submitComment(event)">
-                <div class="form-group">
-                    <label for="commentName">Nombre *</label>
-                    <input type="text" id="commentName" name="name" required autocomplete="name">
-                </div>
-
-                <div class="form-group">
-                    <label for="commentEmail">Email *</label>
-                    <input type="email" id="commentEmail" name="email" required autocomplete="email">
-                </div>
-
-                <div class="form-group">
-                    <label for="commentPhone">Número de Celular</label>
-                    <input type="tel" id="commentPhone" name="phone" pattern="[0-9]{10}" autocomplete="tel">
-                </div>
-
-                <div class="form-group">
-                    <label for="commentText">Comentario *</label>
-                    <textarea id="commentText" name="comment" required placeholder="Comparte tu experiencia o pregunta sobre el cuidado de equipos odontológicos..."></textarea>
-                </div>
-
-                <button type="submit" class="submit-button">Enviar Comentario</button>
-            </form>
-        </section>
     </div>
 
  <!--=========================================================================================================================================-->
@@ -660,6 +610,8 @@
                     <p>&copy; 2026 ATOD - Asistencia técnica odontológica. Todos los derechos reservados.</p>
                     <div class="footer-links">
                         <a href="politica-privacidad.html">Política de Privacidad</a>
+                        <a href="terminos-condiciones.html">Términos y Condiciones</a>
+                        <a href="libro-reclamaciones.html">Libro de Reclamaciones</a>
                     </div>
                 </div>
             </div>
