@@ -2856,6 +2856,14 @@ a, button {
     margin-top: 4rem;
 }
 
+/* Barra amarilla decorativa en la parte superior del pie */
+.footer::before {
+    content: "";
+    display: block;
+    height: 8px;
+    background: #ffc107;
+}
+
 .footer-background {
     position: absolute;
     top: 0;
