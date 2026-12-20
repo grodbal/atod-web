@@ -22,7 +22,7 @@ Sitio estático de HTML, CSS y JavaScript, sin framework, dependencias ni compil
 
 ## Formularios y UTM
 
-Hay dos formularios operativos, ambos con Netlify Forms: `contacto`, en `contacto.html`, y `libro-reclamaciones`, en `libro-reclamaciones.html`.
+Hay tres formularios operativos, todos con Netlify Forms: `contacto`, en `contacto.html`; `libro-reclamaciones`, en `libro-reclamaciones.html`; e `inscripcion`, en las seis páginas `inscripcion-curso-*.html`: una por curso y otra para el Programa Integral.
 
 En `contacto`, conservar:
 
@@ -33,6 +33,8 @@ En `contacto`, conservar:
 - El comportamiento de envío: validación, bloqueo de doble envío, éxito solo con respuesta 2xx y posibilidad de reintentar.
 
 `js/main.js` rellena los UTM desde la URL de `contacto.html`; no se conservan al navegar entre páginas. También rellena `curso_interes` o `servicio_interes` con la página de ATOD desde la que llegó el visitante.
+
+`inscripcion` reutiliza el código de envío y UTM de `contacto` en `js/main.js`, por lo que debe mantener los mismos identificadores, incluido `formContacto`. Las seis páginas comparten el mismo formulario: deben tener los mismos campos, y solo cambian el campo oculto `curso`, el `action` y los importes. Si cambia el precio o el temario de un curso, actualizar también su página de inscripción y, para el temario, las dos del Programa Integral, que reúne los cinco cursos.
 
 En `libro-reclamaciones`, conservar los mismos atributos de Netlify, `form-name`, el campo trampa y los campos ocultos `subject`, `numero_hoja`, `fecha` y `menor_de_edad`. Todo campo que se envíe debe existir en el HTML. La copia para el consumidor solo se muestra tras una respuesta 2xx.
 
@@ -83,5 +85,5 @@ Informar qué se probó, dónde y qué quedó sin probar.
 
 Retirar cada punto cuando se resuelva.
 
-- Comprobar en un despliegue de staging que Netlify detecta los dos formularios, que llegan los envíos y que las redirecciones `Curso-*` funcionan.
+- Comprobar en un despliegue de staging que Netlify detecta los tres formularios, que llegan los envíos y que las redirecciones `Curso-*` funcionan.
 - Los textos legales (política, términos y libro de reclamaciones) están pendientes de aprobación del responsable.

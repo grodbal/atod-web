@@ -844,7 +844,8 @@ function trackNewsletterEvent(eventType, email) {
             'curso-reparacion-pieza-mano.html': 'Reparación de Piezas de Mano',
             'curso-compresora-dental.html': 'Mantenimiento y Reparación de Compresoras',
             'curso-perifericos.html': 'Reparación de Equipos Periféricos',
-            'curso-diseno-tecnico-ergonomia.html': 'Diseño Técnico y Ergonomía de Consultorios Dentales'
+            'curso-diseno-tecnico-ergonomia.html': 'Diseño Técnico y Ergonomía de Consultorios Dentales',
+            'curso-programa-integral.html': 'Programa Integral: Especialista en Equipamiento Dental, Diseño e Infraestructura'
         };
         const currentCourse = Object.entries(courseNames).find(([file]) => pathName.endsWith(file))?.[1]
             || (pathName.includes('disen') ? courseNames['curso-diseno-tecnico-ergonomia.html'] : null);

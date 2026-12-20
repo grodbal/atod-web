@@ -6431,7 +6431,7 @@ line-height: 35px;
         
         /* Artículo principal */
         .article-content {
-            text-align: justify;
+            text-align: inherit;
             font-size: 1.1em;
             line-height: 1.8;
         }
@@ -6462,6 +6462,7 @@ line-height: 35px;
           .article-content ul li {
             margin-left: 25px;
             font-size: 17px;
+            font-weight: 300;
             line-height: 30px;
         }
         
@@ -6733,5 +6734,85 @@ line-height: 35px;
 @media (max-width: 400px) {
     h1[class^="hero-title"] {
         font-size: 2.2rem;
+    }
+}
+
+/* ===== CURSOS: BANNER E IMÁGENES DEL TEMARIO EN CELULAR Y TABLET =====
+   --banner-foco se define en cada página y centra el equipo principal de la foto.
+   La consulta táctil incluye las tabletas grandes en horizontal. */
+@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
+    header.hero-curso {
+        background-attachment: scroll;
+        background-size: cover;
+        background-position: var(--banner-foco, 50%) center;
+    }
+
+    header.hero-curso .hero-curso__overlay {
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.65) 100%);
+    }
+
+    section.ins-hero {
+        background-position: var(--banner-foco, 50%) center;
+    }
+
+    .accordion__panel .accordion__body {
+        align-items: start;
+        gap: 24px;
+    }
+
+    .accordion__panel .module-media {
+        width: fit-content;
+        max-width: 100%;
+        margin: 0 auto;
+        aspect-ratio: auto;
+        background: none;
+        border-radius: 12px;
+    }
+
+    .accordion__panel .module-media img {
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 460px;
+        object-fit: contain;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .accordion__panel .module-media:hover img {
+        transform: none;
+    }
+}
+
+/* Celular horizontal y tablet: la imagen va al lado del texto */
+@media (min-width: 600px) and (max-width: 1024px) {
+    .accordion__panel .accordion__body {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    }
+}
+
+/* Celular horizontal: el banner y las imágenes caben en la pantalla */
+@media (orientation: landscape) and (max-height: 500px) {
+    header.hero-curso {
+        height: auto;
+        min-height: calc(100vh - 105px);
+        padding: 18px 0;
+    }
+
+    header.hero-curso .hero-curso__tag {
+        margin-bottom: 10px;
+    }
+
+    header.hero-curso .hero-curso__title {
+        font-size: 1.75rem;
+        margin-bottom: 10px;
+    }
+
+    header.hero-curso .hero-curso__text {
+        margin-bottom: 16px;
+    }
+
+    .accordion__panel .module-media img {
+        max-height: max(220px, calc(100vh - 170px));
     }
 }

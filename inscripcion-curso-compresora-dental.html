@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción al Curso de Compresoras Dentales | ATOD Perú</title>
+    <meta name="description" content="Inscríbete en el curso de compresoras dentales desde cero: 2 meses, 10 módulos, máximo 6 alumnos. S/ 1,000 o 2 cuotas de S/ 500. Certificado ATOD.">
+    <meta name="author" content="ATOD Asistencia Técnica Odontológica">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="img/logos/favicon-48.png" type="image/png" sizes="48x48">
+    <link rel="icon" href="img/logos/favicon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="img/logos/apple-touch-icon.png" sizes="180x180">
+    <link rel="canonical" href="https://atod.com.pe/inscripcion-curso-compresora-dental.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:title" content="Inscripción al Curso de Compresoras Dentales desde Cero">
+    <meta property="og:description" content="Inscríbete en el curso de compresoras dentales desde cero: 2 meses, 10 módulos, máximo 6 alumnos. S/ 1,000 o 2 cuotas de S/ 500. Certificado ATOD.">
+    <meta property="og:url" content="https://atod.com.pe/inscripcion-curso-compresora-dental.html">
+    <meta property="og:image" content="https://atod.com.pe/img/logos/logo-atod-512.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="Logo ATOD Asistencia Técnica Odontológica">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Inscripción al Curso de Compresoras Dentales desde Cero">
+    <meta name="twitter:description" content="Inscríbete en el curso de compresoras dentales desde cero: 2 meses, 10 módulos, máximo 6 alumnos. S/ 1,000 o 2 cuotas de S/ 500. Certificado ATOD.">
+    <meta name="twitter:image" content="https://atod.com.pe/img/logos/logo-atod-512.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        html { scroll-behavior: smooth; }
+        .ins { background: #fff; color: #334155; line-height: 1.65; }
+        .ins-caja { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+        .ins p, .ins li { font-weight: 400; }
+        .ins h2 { color: #0f2a3d; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 600; line-height: 1.25; margin-bottom: 18px; }
+        .ins h3 { color: #0f2a3d; font-size: 1.1rem; font-weight: 600; margin-bottom: 8px; }
+        .ins a:not(.btn) { color: #315994; text-decoration: underline; }
+        .ins :focus-visible { outline: 3px solid #3394EF; outline-offset: 2px; }
+        .ins [id] { scroll-margin-top: 130px; }
+        .ins-bloque { padding: 64px 0; }
+        .ins-bloque--gris { background: #f1f7fa; }
+
+        .ins-hero { --banner-foco: 53%; background: linear-gradient(100deg, rgba(9, 26, 40, .93) 0%, rgba(9, 26, 40, .78) 50%, rgba(9, 26, 40, .3) 100%), url("img/imagenes-curso/slider_cursos_compresoras.fw.webp") center / cover no-repeat; padding: 180px 0 70px; }
+        .ins-hero h1 { font-family: "Roboto", sans-serif; font-size: clamp(1.9rem, 4.4vw, 3.1rem); line-height: 1.15; max-width: 720px; text-shadow: none; text-align: left; }
+        .ins-hero p { color: #e2eef3; font-size: 1.1rem; max-width: 580px; margin-bottom: 28px; text-align: left; }
+        .ins-hero .btn { margin: 0 10px 10px 0; }
+        .ins-hero .ins-precio { color: #fff; margin-bottom: 22px; }
+        .ins-precio strong { display: block; font-size: 2.3rem; line-height: 1.2; font-weight: 700; }
+
+        .ins .ins-ruta { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 14px 0; font-size: .92rem; }
+        .ins-ruta li + li::before { content: "/"; margin-right: 8px; color: #64748b; }
+
+        .ins-datos { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #cfe0e9; }
+        .ins-datos div { padding: 18px 18px 18px 0; border-bottom: 1px solid #cfe0e9; }
+        .ins-datos dt { font-size: .9rem; color: #526175; }
+        .ins-datos dd { color: #0f2a3d; font-weight: 600; font-size: 1.08rem; }
+
+        .ins-inscripcion { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 56px; align-items: start; }
+        .ins-lista { list-style: none; margin-bottom: 34px; }
+        .ins-lista li { position: relative; padding: 7px 0 7px 30px; }
+        .ins-lista li::before { content: ""; position: absolute; left: 4px; top: 13px; width: 7px; height: 13px; border: solid #315994; border-width: 0 3px 3px 0; transform: rotate(45deg); }
+        .ins-pasos { padding-left: 22px; margin-bottom: 34px; }
+        .ins-pasos li { padding: 5px 0 5px 6px; }
+        .ins-pasos li::marker { color: #315994; font-weight: 700; }
+        .ins-form fieldset { border: 0; margin-bottom: 20px; min-width: 0; }
+        .ins-form legend { padding: 0; }
+        .ins-form .form-input, .ins-form .form-textarea { font-family: inherit; border-color: #8393a7; }
+        .ins-form .form-input:focus-visible, .ins-form .form-textarea:focus-visible { outline: 3px solid #3394EF; outline-offset: 1px; }
+        .ins-form .form-textarea { min-height: 90px; }
+        .ins-opcion { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border: 1px solid #8393a7; border-radius: 8px; margin-bottom: 8px; cursor: pointer; }
+        .ins-opcion:has(input:checked) { border-color: #315994; background: #eef5fc; box-shadow: inset 0 0 0 1px #315994; }
+        .ins-form input[type="radio"], .ins-form input[type="checkbox"] { flex: none; width: 18px; height: 18px; margin-top: 4px; accent-color: #315994; }
+        .ins-acepto { display: flex; gap: 10px; align-items: flex-start; font-size: .93rem; margin-bottom: 20px; cursor: pointer; }
+        .ins-form .btn-enviar { background: #315994; width: 100%; }
+        .ins-form .btn-enviar:hover { background: #24456f; }
+        .ins-form .btn-enviar:disabled { background: #5b6b80; }
+        .ins-nota { font-size: .9rem; color: #526175; margin-top: 12px; }
+        .ins-form .mensaje-error-contacto { color: #b42318; margin-top: 12px; }
+
+        .ins-modulo { border-bottom: 1px solid #cfe0e9; }
+        .ins-modulo:first-of-type { border-top: 1px solid #cfe0e9; }
+        .ins-modulo summary { display: grid; grid-template-columns: 92px minmax(0, 1fr) auto 14px; gap: 16px; align-items: center; padding: 18px 4px; cursor: pointer; list-style: none; }
+        .ins-modulo summary::-webkit-details-marker { display: none; }
+        .ins-modulo summary::after { content: ""; width: 9px; height: 9px; border: solid #315994; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s; }
+        .ins-modulo[open] summary::after { transform: rotate(-135deg); }
+        .ins-modulo summary:hover .ins-modulo__titulo { color: #315994; }
+        .ins-modulo__num, .ins-modulo__horas { font-size: .92rem; color: #526175; }
+        .ins-modulo__titulo { color: #0f2a3d; font-weight: 600; }
+        .ins-modulo__cuerpo { padding: 0 4px 24px 112px; }
+        .ins-modulo__cuerpo ul { columns: 2; column-gap: 40px; padding-left: 18px; margin-bottom: 14px; }
+        .ins-modulo__cuerpo li { break-inside: avoid; padding: 3px 0; }
+
+        .ins-dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: start; }
+        .ins-dos img { width: 100%; height: auto; display: block; }
+        .ins-dos--medio { align-items: center; }
+        .ins-instructor { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 26px; align-items: center; }
+        .ins-instructor img { border-radius: 50%; }
+        .ins-faq dt { color: #0f2a3d; font-weight: 600; }
+        .ins-faq dd { margin: 4px 0 20px; }
+        .ins-cierre { background: #0f2a3d; padding: 60px 0; }
+        .ins-cierre h2 { color: #fff; margin-bottom: 8px; }
+        .ins-cierre p { color: #d5e3ea; margin-bottom: 22px; }
+        .ins-cierre .btn { margin: 0 10px 10px 0; }
+
+        @media (max-width: 900px) {
+            .ins-inscripcion, .ins-dos { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+            .ins-inscripcion > .formulario-wrapper { order: -1; }
+            .ins-datos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 600px) {
+            .ins-bloque { padding: 46px 0; }
+            .ins-hero { padding: 150px 0 50px; }
+            .ins-modulo summary { grid-template-columns: minmax(0, 1fr) auto 14px; gap: 4px 12px; }
+            .ins-modulo__titulo { grid-column: 1 / 3; grid-row: 2; }
+            .ins-modulo summary::after { grid-column: 3; grid-row: 1 / 3; }
+            .ins-modulo__cuerpo { padding-left: 4px; }
+            .ins-modulo__cuerpo ul { columns: 1; }
+            .ins-instructor { grid-template-columns: 96px minmax(0, 1fr); gap: 18px; align-items: start; }
+        }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .ins * { transition: none !important; } }
+    </style>
+</head>
+<body>
+
+<header id="mainHeader">
+    <div class="header-container">
+        <div class="logo-section">
+            <a href="index.html" class="logo-link" aria-label="Ir a inicio">
+            <img src="img/logos/logo-solo.jpg" alt="Logo Asistencia Técnica Odontológica" class="logo">
+            </a>
+            <div class="company-text">
+            <span class="line1">Asistencia</span>
+            <span class="line2">Técnica</span>
+            <span class="line3">Odontológica</span>
+            <span class="line4">Diseño</span>
+            </div>
+
+        </div>
+
+        <nav class="main-nav" itemscope itemtype="https://schema.org/SiteNavigationElement" role="navigation" aria-label="Navegación principal">
+            <button class="mobile-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active" data-page="inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="nosotros.html" class="nav-link" data-page="nosotros">Nosotros</a>
+                </li>
+
+                <!-- ===== SERVICIO CON SUB-SUBMENÚ ===== -->
+                <li class="nav-item has-dropdown">
+                    <a href="servicios.html" class="nav-link" data-page="servicios" aria-haspopup="true" aria-expanded="false">
+                        Servicio</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de servicios" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de servicios">
+
+                        <!-- Reparación -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="reparacion">
+                                Reparación
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de reparación">
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-unidades-odont.html" role="menuitem">Reparación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-compresoras.html" role="menuitem">Reparación de compresoras</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-piezas-mano.html" role="menuitem">Reparación de piezas de mano</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="reparacion-perifericos.html" role="menuitem">Reparación de periféricos</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <!-- Mantenimiento -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="mantenimiento">
+                                Mantenimiento
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de mantenimiento">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-mantenimiento.html" role="menuitem">Mantenimientos</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repotenciacion.html" role="menuitem">Repotenciación de unidades dentales</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="retapizado-sillones.html" role="menuitem">Retapizados de sillones</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-repuestos-venta-instalacion.html" role="menuitem">Repuestos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Elaboración -->
+                        <li class="dropdown-item has-sub">
+                            <a href="#" role="menuitem" data-service="elaboracion">
+                                Elaboración
+                                <span class="sub-indicator">▶</span>
+                            </a>
+                            <ul class="sub-dropdown-menu" role="menu" aria-label="Submenú de elaboración">
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-elaboracion-centro-estudio.html" role="menuitem">Elaboración centro de estudios</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-muebles-melamina.html" role="menuitem">Elaboración módulos de melamina</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-fabricacion-cobertor.html" role="menuitem">Elaboración cobertor acústico</a>
+                                </li>
+                                <li class="sub-dropdown-item">
+                                    <a href="servicio-tablero-electrico.html" role="menuitem">Elaboración de tablero eléctrico</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <!-- ===== PLANES CON SUBMENÚ ===== -->
+                <!--<li class="nav-item has-dropdown">
+                    <a href="servicio-plan-mantenimiento.html" class="nav-link" data-page="planes" aria-haspopup="true" aria-expanded="false">
+                        Planes</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de planes" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+
+                    <ul class="dropdown-menu" role="menu" aria-label="Submenú de planes">
+                        <li class="dropdown-item">
+                            <a href="servicio-plan-mantenimiento.html" role="menuitem" data-service="planes">Planes de mantenimientos</a>
+                        </li>
+                        <li class="dropdown-item">
+                            <a href="servicio-plan-membresia.html" role="menuitem" data-service="membresia">Membresía</a>
+                        </li>
+                    </ul>
+                </li>-->
+
+                <li class="nav-item">
+                    <a href="galeria.html" class="nav-link" data-page="galeria">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="clientes.html" class="nav-link" data-page="clientes">Clientes</a>
+                </li>
+               <li class="nav-item has-dropdown">
+                    <a href="cursos.html" class="nav-link" data-page="cursos" aria-haspopup="true" aria-expanded="false">
+                        Cursos</a>
+                        <button class="dropdown-toggle" aria-label="Abrir submenú de cursos" aria-expanded="false">
+                            <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 10l5 5 5-5z"/>
+                            </svg>
+                        </button>
+                        <ul class="dropdown-menu" role="menu" aria-label="Submenú de cursos">
+                              <li class="dropdown-item">
+                                  <a href="curso-unidad-odontologica.html" role="menuitem" data-service="reparacion">Curso de unidad odontológica</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="curso-compresora-dental.html" role="menuitem" data-service="reparacion">Curso de compresora dental</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="curso-reparacion-pieza-mano.html" role="menuitem" data-service="reparacion">Curso de piezas de mano</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="curso-perifericos.html" role="menuitem" data-service="reparacion">Curso equipos periféricos</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="curso-diseno-tecnico-ergonomia.html" role="menuitem" data-service="reparacion">Curso Diseño técnico y ergonomía</a>
+                              </li>
+                              <li class="dropdown-item">
+                                  <a href="curso-programa-integral.html" role="menuitem" data-service="reparacion">Programa Integral</a>
+                              </li>
+                        </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link" data-page="blog">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contacto.html" class="nav-link" data-page="contacto">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="ins">
+
+    <section class="ins-hero" aria-labelledby="hero-title">
+        <div class="ins-caja">
+            <h1 id="hero-title">Inscripción al curso de Compresoras Dentales desde Cero</h1>
+            <p>Aprende a instalar, diagnosticar y reparar compresoras dentales con y sin aceite, practicando con equipos reales.</p>
+            <div class="ins-precio"><strong>S/ 1,000.00</strong> o 2 cuotas mensuales de S/ 500.00</div>
+            <a href="#inscripcion" class="btn">Inscribirme</a>
+            <a href="#temario" class="btn btn-outline">Ver el temario</a>
+        </div>
+    </section>
+
+    <div class="ins-caja">
+        <nav aria-label="Ruta de navegación">
+            <ol class="ins-ruta" itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a itemprop="item" href="index.html"><span itemprop="name">Inicio</span></a><meta itemprop="position" content="1"></li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a itemprop="item" href="cursos.html"><span itemprop="name">Cursos</span></a><meta itemprop="position" content="2"></li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a itemprop="item" href="curso-compresora-dental.html"><span itemprop="name">Compresoras Dentales</span></a><meta itemprop="position" content="3"></li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" aria-current="page"><span itemprop="name">Inscripción</span><meta itemprop="position" content="4"></li>
+            </ol>
+        </nav>
+    </div>
+
+    <section class="ins-bloque" style="padding-top: 30px;" aria-labelledby="datos-title">
+        <div class="ins-caja">
+            <h2 id="datos-title">Datos del curso</h2>
+            <dl class="ins-datos">
+                <div><dt>Duración</dt><dd>2 meses</dd></div>
+                <div><dt>Modalidad</dt><dd>Presencial</dd></div>
+                <div><dt>Contenido</dt><dd>10 módulos, 70% práctica en taller</dd></div>
+                <div><dt>Grupo</dt><dd>Máximo 6 alumnos</dd></div>
+                <div><dt>Requisitos</dt><dd>Sin experiencia previa</dd></div>
+                <div><dt>Fecha de inicio y horario</dt><dd>Consultar con ATOD</dd></div>
+            </dl>
+        </div>
+    </section>
+
+    <section class="ins-bloque ins-bloque--gris" id="inscripcion" aria-labelledby="inscripcion-title">
+        <div class="ins-caja ins-inscripcion">
+            <div>
+                <h2>Qué incluye tu inscripción</h2>
+                <ul class="ins-lista">
+                <li>Manual técnico completo, impreso y en PDF</li>
+                <li>Acceso al módulo de prácticas ATOD</li>
+                <li>Uso de herramientas durante las clases</li>
+                <li>Compresoras reales para las prácticas</li>
+                <li>Visitas guiadas a consultorios odontológicos</li>
+                <li>Clases de refuerzo sin costo adicional</li>
+                <li>Asesoría personalizada</li>
+                <li>Certificado de estudios al culminar y aprobar el curso</li>
+                </ul>
+
+                <h2>Cómo inscribirte</h2>
+                <ol class="ins-pasos">
+                    <li>Completa el formulario con tus datos.</li>
+                    <li>Coordina con ATOD la fecha de inicio, el horario y los datos para el pago.</li>
+                    <li>Realiza el pago único o la primera cuota. Con ese pago reservas tu cupo.</li>
+                </ol>
+
+                <h2>Formas de pago</h2>
+                <ul class="ins-lista">
+                    <li><strong>Pago único:</strong> S/ 1,000.00</li>
+                    <li><strong>En cuotas:</strong> 2 pagos mensuales de S/ 500.00</li>
+                    <li><strong>Medios:</strong> Yape, Plin, o transferencia y depósito en agente BCP</li>
+                </ul>
+            </div>
+
+            <div class="formulario-wrapper ins-form">
+                <h2 id="inscripcion-title">Solicita tu inscripción</h2>
+                <form id="formContacto" name="inscripcion" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/inscripcion-curso-compresora-dental.html" novalidate>
+                    <input type="hidden" name="form-name" value="inscripcion">
+                    <input type="hidden" name="curso" value="Compresoras Dentales desde Cero: Mantenimiento Preventivo y Correctivo">
+                    <input type="hidden" name="pagina_origen" value="">
+                    <input type="hidden" name="utm_source" value="">
+                    <input type="hidden" name="utm_medium" value="">
+                    <input type="hidden" name="utm_campaign" value="">
+                    <input type="hidden" name="utm_content" value="">
+                    <input type="hidden" name="utm_term" value="">
+                    <div class="form-grupo" hidden>
+                        <label for="bot-field">No completar este campo</label>
+                        <input type="text" id="bot-field" name="bot-field" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="nombre" class="form-label">Nombres y apellidos *</label>
+                        <input type="text" id="nombre" name="nombre" class="form-input" autocomplete="name" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="telefono" class="form-label">Teléfono o WhatsApp *</label>
+                        <input type="tel" id="telefono" name="telefono" class="form-input" autocomplete="tel" required pattern="[+0-9 \(\)\-]{7,20}" title="Entre 7 y 20 números; puedes incluir +, espacios, paréntesis y guiones">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="email" class="form-label">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" class="form-input" autocomplete="email" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="ciudad" class="form-label">Ciudad *</label>
+                        <input type="text" id="ciudad" name="ciudad" class="form-input" autocomplete="address-level2" required>
+                    </div>
+                    <fieldset>
+                        <legend class="form-label">¿Cómo prefieres pagar? *</legend>
+                        <label class="ins-opcion"><input type="radio" name="forma_pago" value="Pago único de S/ 1,000" required><span>Pago único de S/ 1,000.00</span></label>
+                        <label class="ins-opcion"><input type="radio" name="forma_pago" value="2 cuotas mensuales de S/ 500"><span>2 cuotas mensuales de S/ 500.00</span></label>
+                    </fieldset>
+                    <div class="form-grupo">
+                        <label for="medio_pago" class="form-label">Medio de pago *</label>
+                        <select id="medio_pago" name="medio_pago" class="form-input" required>
+                            <option value="">Elige una opción</option>
+                            <option>Yape</option>
+                            <option>Plin</option>
+                            <option>Transferencia o depósito BCP</option>
+                            <option>Aún no lo decido</option>
+                        </select>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="mensaje" class="form-label">Consulta (opcional)</label>
+                        <textarea id="mensaje" name="mensaje" class="form-textarea" placeholder="Ej.: ¿cuándo empieza el próximo grupo?"></textarea>
+                    </div>
+                    <label class="ins-acepto"><input type="checkbox" name="acepta_condiciones" value="Sí" required><span>Acepto los <a href="terminos-condiciones.html" target="_blank" rel="noopener">Términos y Condiciones</a> y la <a href="politica-privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>. *</span></label>
+
+                    <button type="submit" class="btn-enviar" id="btnEnviar">
+                        <span class="spinner" id="spinner"></span>
+                        <span class="texto-btn" id="textoBtn">Enviar solicitud de inscripción</span>
+                    </button>
+                    <p class="mensaje-error-contacto" id="mensajeErrorContacto" role="alert" hidden></p>
+                    <p class="ins-nota">Enviar la solicitud no genera ningún cobro ni reserva el cupo.</p>
+                </form>
+
+                <div class="mensaje-exito" id="mensajeExito" role="status" tabindex="-1">
+                    <div class="check-icono" aria-hidden="true">&#10003;</div>
+                    <h3>Recibimos tu solicitud de inscripción</h3>
+                    <p>ATOD se pondrá en contacto contigo para coordinar el inicio, el horario y el pago. Tu cupo queda reservado con el pago único o la primera cuota.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ins-bloque" id="temario" aria-labelledby="temario-title">
+        <div class="ins-caja">
+            <h2 id="temario-title">Temario completo</h2>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 01</span><span class="ins-modulo__titulo">Introducción a los compresores dental y semi industrial</span><span class="ins-modulo__horas">6 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>El Compresor y su funcionamiento</li>
+                        <li>Qué es el aire comprimido</li>
+                        <li>Unidades que el técnico debe dominar</li>
+                        <li>Caudal: desplazamiento frente a aire libre entregado (FAD)</li>
+                        <li>Humedad, condensado y temperatura</li>
+                        <li>Seguridad</li>
+                        <li>Partes de una compresora dental</li>
+                        <li>Analizando cada una de las partes de un compresor</li>
+                        <li>Presostato y su calibración</li>
+                        <li>Tanque del compresor</li>
+                        <li>Filtro de admisión</li>
+                        <li>Manómetros</li>
+                        <li>Filtro regulador de aire</li>
+                        <li>Llave de purga de tanque</li>
+                        <li>Línea de transmisión de aire de cabezal a tanque</li>
+                        <li>Válvula check o válvula de retención</li>
+                        <li>Válvula de seguridad</li>
+                        <li>Motor de baja y alta potencia</li>
+                        <li>Importancia del compresor en la unidad odontológica</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 02</span><span class="ins-modulo__titulo">Tipos de compresoras y sus componentes</span><span class="ins-modulo__horas">6 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>Cuadro comparativo de los compresores</li>
+                        <li>Componentes comunes</li>
+                        <li>Componentes propios de cada tipo</li>
+                    </ul>
+                    <p><strong>Práctica:</strong> Identificar y nombrar cada componente en los dos equipos del taller y dibujar el recorrido del aire, desde el filtro de aspiración hasta la salida regulada.</p>
+                </div>
+            </details>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 03</span><span class="ins-modulo__titulo">Sistema eléctrico y diagnóstico</span><span class="ins-modulo__horas">9 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>Circuito básico (monofásico 220 V, 60 Hz)</li>
+                        <li>El motor monofásico de inducción</li>
+                        <li>Prueba del estado de las bobinas del motor</li>
+                        <li>Prueba de funcionamiento del capacitor</li>
+                        <li>Prueba de funcionamiento del presostato</li>
+                        <li>Pruebas con instrumento</li>
+                        <li>Cálculo de la corriente y la protección</li>
+                    </ul>
+                    <p><strong>Práctica:</strong> Dibujar el diagrama eléctrico real de los dos equipos del taller, medir capacitores y devanados, simular fallas y regular el presostato.</p>
+                </div>
+            </details>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 04</span><span class="ins-modulo__titulo">Requisitos para una buena instalación del compresor</span><span class="ins-modulo__horas">9 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>Caudal de aire</li>
+                        <li>Factores que se deben considerar para el caudal de aire</li>
+                        <li>Cómo seleccionar correctamente un compresor dental</li>
+                        <li>Tuberías a utilizar en la instalación</li>
+                        <li>Llave de purga</li>
+                        <li>Drenador automático con temporizador</li>
+                        <li>Instalación del circuito de aire</li>
+                        <li>Tipos de circuitos de aire</li>
+                        <li>Válvula reguladora de aire</li>
+                        <li>Instalación Eléctrica del Compresor</li>
+                        <li>Caja acústica para un compresor</li>
+                    </ul>
+                    <p><strong>Práctica:</strong> Diseñar todo el sistema de circuito de aire, seleccionando su filtro de aire y la instalación del compresor con su tablero eléctrico.</p>
+                </div>
+            </details>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 05</span><span class="ins-modulo__titulo">Desmontaje y montaje completo de un compresor con y sin aceite</span><span class="ins-modulo__horas">6 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>Desmontaje completo del compresor y reconocimiento de sus partes</li>
+                        <li>Desmontaje completo del cabezal del compresor sin aceite</li>
+                        <li>Desmontaje completo del cabezal del compresor con aceite</li>
+                        <li>Tipos de cabezal de compresor</li>
+                        <li>Desmontaje completo del motor</li>
+                        <li>Desmontaje de la faja de transmisión</li>
+                        <li>Desmontaje del presostato</li>
+                        <li>Desmontaje de válvula check de compresor con aceite</li>
+                        <li>Desmontaje de válvula check de compresor sin aceite</li>
+                        <li>Desmontaje del tanque de compresor</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 06</span><span class="ins-modulo__titulo">Reparación del cabezal, faja y poleas</span><span class="ins-modulo__horas">12 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>Desmontaje ordenado de cada cabezal (ambos tipos)</li>
+                        <li>Cabezal oil-free (dental)</li>
+                        <li>Cabezal lubricado de faja (semi industrial)</li>
+                        <li>Poleas y faja</li>
+                        <li>Prueba de llenado (verifica la reparación)</li>
+                    </ul>
+                    <p><strong>Práctica:</strong> Reparación completa de un cabezal oil-free y de uno de faja, con su prueba de llenado antes y después, y su informe técnico.</p>
+                </div>
+            </details>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 07</span><span class="ins-modulo__titulo">Control, tanque y calidad del aire dental</span><span class="ins-modulo__horas">6 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>Válvulas de control</li>
+                        <li>El tanque</li>
+                        <li>Tratamiento del aire</li>
+                        <li>Normas de referencia</li>
+                    </ul>
+                    <p><strong>Práctica:</strong> Probar la check, la descarga y la seguridad. Armar un tren de tratamiento (secador, filtro y regulador) y comprobar con papel o espejo que no salga agua ni aceite.</p>
+                </div>
+            </details>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 08</span><span class="ins-modulo__titulo">Diagnóstico y fallas de un compresor con o sin aceite</span><span class="ins-modulo__horas">9 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>Fallas en los diferentes tipos de cabezal del compresor</li>
+                        <li>Fallas en el presostato</li>
+                        <li>Fallas en la válvula check</li>
+                        <li>Fallas de los pistones con banda de teflón</li>
+                        <li>Fallas de los pistones con anillos</li>
+                        <li>Fallas en el motor</li>
+                        <li>Fallas en el sistema de purga</li>
+                        <li>Fallas en las empaquetaduras</li>
+                        <li>Fallas en las paletas de admisión</li>
+                        <li>Fallas en la faja de transmisión</li>
+                        <li>Fallas en la válvula de seguridad</li>
+                        <li>Fallas en el filtro regulador de aire</li>
+                        <li>Utilización del sonómetro</li>
+                        <li>Utilización del tacómetro digital láser</li>
+                    </ul>
+                    <p><strong>Práctica:</strong> Diagnosticar y detectar las fallas en el compresor y darle solución.</p>
+                </div>
+            </details>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 09</span><span class="ins-modulo__titulo">Cálculos de selección e instalación con tubería de cobre</span><span class="ins-modulo__horas">6 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>Consumo de cada unidad</li>
+                        <li>Simultaneidad y caudal de la compresora</li>
+                        <li>Presiones de trabajo</li>
+                        <li>Volumen del tanque</li>
+                        <li>Diámetro de la tubería de cobre</li>
+                        <li>Buenas prácticas de instalación</li>
+                    </ul>
+                    <p><strong>Práctica:</strong> Cada alumno calcula la compresora, el tanque y la tubería de un consultorio real (1, 2 o 3 unidades), y arma el circuito neumático con sus llaves y reducciones.</p>
+                </div>
+            </details>
+            <details class="ins-modulo">
+                <summary><span class="ins-modulo__num">Módulo 10</span><span class="ins-modulo__titulo">Proyecto de fin de curso</span><span class="ins-modulo__horas">6 horas</span></summary>
+                <div class="ins-modulo__cuerpo">
+                    <ul>
+                        <li>Evaluación inicial del compresor</li>
+                        <li>Diagnóstico de fallas</li>
+                        <li>Desmontaje completo del compresor</li>
+                        <li>Desmontaje del motor</li>
+                        <li>Reparación de componentes</li>
+                        <li>Montaje del compresor</li>
+                        <li>Montaje del motor</li>
+                        <li>Calibración del presostato</li>
+                        <li>Instalación eléctrica del compresor</li>
+                        <li>Prueba de funcionamiento</li>
+                        <li>Recomendaciones para el buen mantenimiento del compresor</li>
+                    </ul>
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <section class="ins-bloque ins-bloque--gris" aria-labelledby="aprender-title">
+        <div class="ins-caja ins-dos">
+            <div>
+                <h2 id="aprender-title">Lo que aprenderás</h2>
+                <ul class="ins-lista">
+                <li>Identificar los distintos tipos de compresores y cómo funciona el aire comprimido dental</li>
+                <li>Detectar fallas eléctricas, mecánicas y neumáticas</li>
+                <li>Realizar mantenimiento preventivo correctamente</li>
+                <li>Hacer la reparación correctiva paso a paso</li>
+                <li>Evaluar el rendimiento y la eficiencia del compresor</li>
+                <li>Calcular, seleccionar e instalar un compresor con su circuito de aire</li>
+                </ul>
+            </div>
+            <div>
+                <h2>A quién está dirigido</h2>
+                <ul class="ins-lista">
+                <li>Personas sin experiencia que desean aprender desde cero</li>
+                <li>Técnicos que desean especializarse en compresoras odontológicas</li>
+                <li>Técnicos de mantenimiento que buscan ampliar sus conocimientos</li>
+                <li>Técnicos en equipos odontológicos que quieren profundizar</li>
+                <li>Emprendedores que desean ofrecer reparación de compresoras dentales</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="ins-bloque" aria-labelledby="certificado-title">
+        <div class="ins-caja ins-dos ins-dos--medio">
+            <img src="img/Imagen_certificado/Certificado.png" alt="Modelo del certificado de culminación de estudios de ATOD" width="2000" height="1414" loading="lazy">
+            <div>
+                <h2 id="certificado-title">Certificado e instructor</h2>
+                <p style="margin-bottom: 30px;">Recibes el certificado de ATOD si culminas el curso completo y apruebas todas las evaluaciones. Lleva un número único y un código QR para verificar su autenticidad.</p>
+                <div class="ins-instructor">
+                    <img src="img/imagenes-curso/instructor.jpg" alt="Wilfredo Rodríguez, instructor del curso" width="641" height="640" loading="lazy">
+                    <div>
+                        <h3>Técnico Wilfredo Rodríguez</h3>
+                        <p>Especialista en equipamiento odontológico con más de 25 años de experiencia en consultorios particulares, clínicas y hospitales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ins-bloque ins-bloque--gris" aria-labelledby="condiciones-title">
+        <div class="ins-caja">
+            <h2 id="condiciones-title">Antes de inscribirte</h2>
+            <dl class="ins-faq">
+                <dt>¿Cuándo queda reservado mi cupo?</dt>
+                <dd>Cuando realizas el pago único o la primera cuota.</dd>
+                <dt>¿Qué pasa si desisto?</dt>
+                <dd>Se devuelve el importe si avisas con 7 días de anticipación al inicio. Una vez iniciado el curso no hay devolución, pero puedes pasar a otra fecha.</dd>
+                <dt>¿Y si ATOD cancela el curso?</dt>
+                <dd>Se te devuelve el importe pagado o puedes trasladar tu inscripción a otra fecha.</dd>
+                <dt>¿Practicaré con compresoras reales?</dt>
+                <dd>Sí. Desarmas, mides, reparas y vuelves a armar cabezales de compresoras con y sin aceite, y compruebas el resultado.</dd>
+                <dt>¿Y si necesito más práctica?</dt>
+                <dd>Puedes agendar sesiones de refuerzo en el taller sin costo extra, en horarios acordados.</dd>
+            </dl>
+            <p>Consulta las condiciones completas en los <a href="terminos-condiciones.html">Términos y Condiciones</a>.</p>
+        </div>
+    </section>
+
+    <section class="ins-cierre" aria-labelledby="cierre-title">
+        <div class="ins-caja">
+            <h2 id="cierre-title">Inscripciones abiertas</h2>
+            <p>Grupos de máximo 6 alumnos. Envía tu solicitud o consulta la próxima fecha por WhatsApp.</p>
+            <a href="#inscripcion" class="btn">Inscribirme</a>
+            <a href="https://wa.me/51904105051?text=Hola%20ATOD%2C%20quiero%20inscribirme%20en%20el%20curso%20de%20Compresoras%20Dentales%20desde%20Cero%3A%20Mantenimiento%20Preventivo%20y%20Correctivo." class="btn btn-outline" data-atod-whatsapp data-message="Hola ATOD, quiero inscribirme en el curso de Compresoras Dentales desde Cero: Mantenimiento Preventivo y Correctivo." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-background">
+        <img src="img/footer-bg.png" alt="Footer Background">
+    </div>
+
+    <div class="footer-content">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo y descripción -->
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="img/logos/logo-de-tu-sitio2.png" alt="Logo ATOD Asistencia Técnica Odontológica">
+                    </div>
+                    <div class="footer-description">
+                        <p>ATOD Asistencia Técnica Odontológica. Respaldo técnico y confianza para tu consultorio con más de 25 años de experiencia, con soporte técnico odontológico especializado. Póngase en contacto con nosotros.</p>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Menú -->
+<div class="footer-column">
+    <h2 class="footer-title">Menú</h2>
+    <nav class="footer-menu" aria-label="Menú del pie de página">
+        <ul>
+            <li><a href="index.html" class="footer-link">Inicio</a></li>
+            <li><a href="nosotros.html" class="footer-link">Nosotros</a></li>
+            <li><a href="servicios.html" class="footer-link">Servicios</a></li>
+            <li><a href="galeria.html" class="footer-link">Galería</a></li>
+            <li><a href="clientes.html" class="footer-link">Clientes</a></li>
+             <li><a href="cursos.html" class="footer-link">Cursos</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+        </ul>
+    </nav>
+</div>
+
+                <!-- Columna 3: Contacto -->
+                <div class="footer-column">
+                    <h2 class="footer-title">Contacto</h2>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Todo el Perú</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contact-text">+51 904 105 051</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <a href="mailto:info@atod.com.pe" class="contact-link">info@atod.com.pe</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna 4: Suscripción -->
+                <div class="footer-column">
+                    <h2 class="footer-title">Suscríbete</h2>
+                    <div class="footer-newsletter">
+                        <p class="newsletter-text">Recibe las últimas noticias y ofertas especiales</p>
+                        <form id="newsletter-form" class="newsletter-form">
+                            <div class="form-group">
+                                <input
+                                    type="email"
+                                    id="email-subscribe"
+                                    class="newsletter-input"
+                                    placeholder="Tu correo electrónico"
+                                    required
+                                    aria-label="Correo electrónico para suscripción"
+                                >
+                                <button type="submit" class="newsletter-button">
+                                    Suscribirse
+                                </button>
+                            </div>
+                            <div class="privacy-checkbox">
+                                <input type="checkbox" id="privacy-check" required>
+                                <label for="privacy-check">
+                                    Acepto la <a href="politica-privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>
+                                </label>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 ATOD - Asistencia técnica odontológica. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="politica-privacidad.html">Política de Privacidad</a>
+                        <a href="terminos-condiciones.html">Términos y Condiciones</a>
+                        <a href="libro-reclamaciones.html">Libro de Reclamaciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- ===== BOTÓN SUBIR ===== -->
+<button class="btn-subir" id="btnSubir" aria-label="Volver al inicio de la página" title="Volver arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+<script src="js/site-config.js"></script>
+<script src="js/main.js"></script>
+<script>
+    // Al confirmarse el envío, lleva a la persona hasta el mensaje de éxito.
+    (function () {
+        var exito = document.getElementById('mensajeExito');
+        new MutationObserver(function () {
+            if (!exito.classList.contains('activo')) return;
+            exito.scrollIntoView({ block: 'center' });
+            exito.focus({ preventScroll: true });
+        }).observe(exito, { attributes: true, attributeFilter: ['class'] });
+    })();
+</script>
+</body>
+</html>
