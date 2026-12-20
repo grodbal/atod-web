@@ -1,0 +1,38 @@
+name: Deploy ATOD to Netlify
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atod-netlify-production
+  cancel-in-progress: true
+
+jobs:
+  trigger-netlify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Validate Netlify Build Hook
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$NETLIFY_BUILD_HOOK" ]; then
+            echo "::error::NETLIFY_BUILD_HOOK no está configurado"
+            exit 1
+          fi
+
+      - name: Trigger Netlify production deployment
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          curl --fail --silent --show-error \
+            --request POST \
+            --header "Content-Type: application/json" \
+            --data '{}' \
+            "$NETLIFY_BUILD_HOOK"
