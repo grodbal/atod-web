@@ -1748,7 +1748,7 @@ a, button {
       text-align: center;
       padding: 80px 24px;
       overflow: hidden;
-      background-image: url('../img/Marquesina_servicios/servicio2.jpg');
+      background-image: url('../img/parallax-servicio-tecnico.jpg');
       background-attachment: fixed;
       background-position: center;
       background-repeat: no-repeat;
@@ -1811,7 +1811,7 @@ a, button {
         min-height: 400px;
         height: auto;
         padding: 60px 20px;
-        background-image: url('../img/Marquesina_servicios/servicio2.jpg');
+        background-image: url('../img/parallax-servicio-tecnico.jpg');
       background-attachment: fixed;
       background-position: center;
       background-repeat: no-repeat;
