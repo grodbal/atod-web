@@ -3748,13 +3748,20 @@ img {
                     <h3 class="footer-title">SUSCRÍBETE</h3>
                     <div class="footer-newsletter">
                         <p class="newsletter-text">Recibe las últimas noticias y ofertas especiales</p>
-                        <form id="newsletter-form" class="newsletter-form">
+                        <form id="newsletter-form" class="newsletter-form" name="newsletter" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+                            <input type="hidden" name="form-name" value="newsletter">
+                            <input type="hidden" name="pagina_origen" value="">
+                            <div class="newsletter-trap" hidden>
+                                <label>No completar este campo <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label>
+                            </div>
                             <div class="form-group">
                                 <input
                                     type="email"
                                     id="email-subscribe"
+                                    name="email"
                                     class="newsletter-input"
                                     placeholder="Tu correo electrónico"
+                                    autocomplete="email"
                                     required
                                     aria-label="Correo electrónico para suscripción"
                                 >
@@ -3762,6 +3769,13 @@ img {
                                     Suscribirse
                                 </button>
                             </div>
+                            <div class="privacy-checkbox">
+                                <input type="checkbox" id="privacy-check" name="consentimiento" value="Acepta la Política de Privacidad" required>
+                                <label for="privacy-check">
+                                    Acepto la <a href="politica-privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>
+                                </label>
+                            </div>
+                            <small class="newsletter-status" role="status" aria-live="polite"></small>
                         </form>
                     </div>
                 </div>

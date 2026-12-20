@@ -566,8 +566,7 @@ document.addEventListener('DOMContentLoaded', () => {
 })(typeof marcas !== 'undefined' ? marcas : []); // Pasamos 'marcas' de forma segura
 
 //===========================================================================================================
-// El newsletter se gestiona en el bloque de inicialización inferior y queda desactivado
-// hasta contar con proveedor, consentimiento y destinatario confirmados.
+// El newsletter se envia por Netlify Forms (formulario "newsletter"); ver el bloque de inicializacion inferior.
 
 // Smooth scroll solo para enlaces internos (#) del footer
 document.querySelectorAll('.footer-link').forEach(link => {
@@ -820,19 +819,48 @@ function trackNewsletterEvent(eventType, email) {
         });
     });
 
-    // El newsletter queda desactivado hasta confirmar proveedor, consentimiento y destinatario.
+    // Newsletter: Netlify Forms (formulario "newsletter"). El aviso a info@atod.com.pe se configura en el panel de Netlify.
     document.querySelectorAll('.newsletter-form').forEach((form) => {
-        form.addEventListener('submit', (event) => event.preventDefault());
-        const submit = form.querySelector('button[type="submit"], input[type="submit"]');
-        if (submit) {
-            submit.disabled = true;
-            submit.setAttribute('aria-disabled', 'true');
-            submit.title = 'Suscripción temporalmente deshabilitada';
-        }
-        const notice = document.createElement('small');
-        notice.className = 'newsletter-disabled-notice';
-        notice.textContent = 'Suscripción temporalmente deshabilitada.';
-        form.appendChild(notice);
+        const status = form.querySelector('.newsletter-status');
+        const submit = form.querySelector('button[type="submit"]');
+        const origen = form.elements.namedItem('pagina_origen');
+        if (origen) origen.value = window.location.pathname;
+
+        const mostrar = (mensaje, tipo) => {
+            if (!status) return;
+            status.textContent = mensaje;
+            status.className = 'newsletter-status newsletter-status--' + tipo;
+        };
+
+        form.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+            if (form.dataset.submitting === 'true') return;
+            form.dataset.submitting = 'true';
+            if (submit) submit.disabled = true;
+            mostrar('Enviando...', 'info');
+
+            try {
+                const response = await fetch(form.getAttribute('action') || '/', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: new URLSearchParams(new FormData(form)).toString()
+                });
+                if (!response.ok) throw new Error('Netlify Forms respondió ' + response.status);
+                form.reset();
+                if (origen) origen.value = window.location.pathname;
+                mostrar('¡Gracias, te has suscrito correctamente.', 'ok');
+            } catch (error) {
+                console.error('No fue posible enviar la suscripción:', error);
+                mostrar('No pudimos completar la suscripción. Inténtalo nuevamente.', 'error');
+            } finally {
+                form.dataset.submitting = 'false';
+                if (submit) submit.disabled = false;
+            }
+        });
     });
 
     // Normaliza contactos visibles y enlaces telefónicos desde la configuración central.

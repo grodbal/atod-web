@@ -6,9 +6,9 @@ Las reglas generales están en AGENTS.md y son obligatorias. Este archivo solo a
 
 ## Autorizaciones
 
-- Trabajar en local sobre `staging`, salvo que el responsable indique otra rama. Comprobar la rama antes de editar.
+- Desde el 20 de diciembre de 2026 `staging` ya no existe: se trabaja directamente sobre `main`, y lo que se integre en `main` se publica en producción (autorizado por el responsable). Comprobar la rama antes de editar.
 - No ejecutar `commit`, `push`, merge ni despliegues sin autorización expresa. Una autorización vale solo para esa acción.
-- `main` es producción: no modificarla.
+- `main` es producción: los cambios se hacen sobre ella con cuidado y se prueban en local antes de subirlos.
 - Si aparece un problema fuera de lo solicitado, informarlo en lugar de corregirlo por cuenta propia.
 
 ## Arquitectura
@@ -38,7 +38,7 @@ En `contacto`, conservar:
 
 En `libro-reclamaciones`, conservar los mismos atributos de Netlify, `form-name`, el campo trampa y los campos ocultos `subject`, `numero_hoja`, `fecha` y `menor_de_edad`. Todo campo que se envíe debe existir en el HTML. La copia para el consumidor solo se muestra tras una respuesta 2xx.
 
-El newsletter está desactivado a propósito. No activarlo sin proveedor, consentimiento y destinatario confirmados.
+El newsletter usa Netlify Forms (formulario `newsletter`, con honeypot `bot-field`, `form-name` y el campo oculto `pagina_origen`). Está en el pie de todas las páginas y debe ser idéntico en todas. El aviso a `info@atod.com.pe` se configura en el panel de Netlify (Forms → Notifications), no en el código. Pendiente: crear esa notificación y actualizar la política de privacidad, que aún dice que la suscripción está deshabilitada.
 
 ## Datos corporativos
 
