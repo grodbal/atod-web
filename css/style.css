@@ -5284,6 +5284,7 @@ a, button {
   cursor: pointer;
   overflow: hidden;
   position: relative;
+  text-decoration: none;
 }
 .btn-contact::before {
   content: '';
