@@ -764,6 +764,12 @@ function trackNewsletterEvent(eventType, email) {
                 if (!response.ok) throw new Error(`Netlify Forms respondió ${response.status}`);
                 formContacto.style.display = 'none';
                 if (mensajeExito) mensajeExito.classList.add('activo');
+                if (typeof window.atodTrack === 'function') {
+                    window.atodTrack('generate_lead', {
+                        form_name: formContacto.getAttribute('name') || formContacto.id || 'contacto',
+                        lead_source: 'website'
+                    });
+                }
                 formContacto.reset();
             } catch (error) {
                 console.error('No fue posible enviar el formulario:', error);
